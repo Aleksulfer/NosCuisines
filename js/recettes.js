@@ -14,7 +14,7 @@ import {
 } from "./utils.js";
 import { analyserRecette } from "./analyse.js";
 import { resoudre } from "./referentiel.js";
-import { ajouterAuxCourses } from "./courses.js";
+import { ajouterAuxCourses, ajouterManquantsDe } from "./courses.js";
 import { brancherFiche } from "./fiche.js";
 
 const colRecettes = () => collection(db, "foyers", state.foyerId, "recettes");
@@ -484,7 +484,7 @@ export function ouvrirFormulaire(r = null) {
         avis: deleteField(),
         avisPrecedent: r.avis || r.avisPrecedent || deleteField()
       }));
-      toast("Recette modifiée et reproposée 📨");
+      toast("Recette modifiée et reproposée 📨" + ajouterManquantsDe(donnees));
     } else {
       sauver(addDoc(colRecettes(), {
         ...donnees,
@@ -493,7 +493,7 @@ export function ouvrirFormulaire(r = null) {
         cuisineeLe: null,
         nbFoisCuisinee: 0
       }));
-      toast("Recette proposée ! 📨");
+      toast("Recette proposée ! 📨" + ajouterManquantsDe(donnees));
     }
     fermerModal();
     allerOnglet("propositions");

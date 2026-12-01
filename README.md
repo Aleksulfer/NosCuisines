@@ -126,7 +126,7 @@ Ton dossier est déjà relié au dépôt GitHub `Aleksulfer/NosCuisines`.
 5. Vous êtes maintenant ensemble : tout ce que l'un fait apparaît immédiatement chez les autres.
 
 ### Comment ça marche ensuite
-- **📝 Propositions** : « ＋ Proposer une recette ». Les autres reçoivent une pastille rouge. Le premier qui ouvre la recette choisit **Valider**, **Demander des changements** (en cochant les ingrédients qu'il ou elle ne veut pas, avec un commentaire) ou **Refuser**. L'auteur peut alors **modifier et reproposer**.
+- **📝 Propositions** : « ＋ Proposer une recette ». Les autres reçoivent une pastille rouge. Le premier qui ouvre la recette choisit **Valider**, **Demander des changements** (en cochant les ingrédients qu'il ou elle ne veut pas, avec un commentaire) ou **Refuser**. L'auteur peut alors **modifier et reproposer**. Quand une recette est proposée (ou reproposée), ses ingrédients manquants sont **ajoutés automatiquement à la liste de courses**.
 - **🍽️ On fait quoi ?** : les recettes validées, avec des badges :
   - ✅ *Faisable maintenant*
   - 🔧 *Ustensile manquant*

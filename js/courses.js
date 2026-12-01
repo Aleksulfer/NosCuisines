@@ -4,6 +4,7 @@ import { updateDoc, arrayUnion, arrayRemove } from "https://www.gstatic.com/fire
 import { state, refFoyer } from "./state.js";
 import { resoudre } from "./referentiel.js";
 import { memeNom, sauver } from "./utils.js";
+import { analyserRecette } from "./analyse.js";
 
 const cle = (entree) => resoudre(entree)?.id || entree;
 
@@ -19,6 +20,13 @@ export function ajouterAuxCourses(elements) {
   }
   if (nouveaux.length) sauver(updateDoc(refFoyer(), { courses: arrayUnion(...nouveaux) }));
   return nouveaux.length;
+}
+
+// Ajoute à la liste de courses les ingrédients manquants d'une recette (hors basiques et optionnels).
+// Utilisé automatiquement quand une recette est proposée. Renvoie un petit texte pour le message affiché.
+export function ajouterManquantsDe(recette) {
+  const n = ajouterAuxCourses(analyserRecette(recette, state.foyer).manquants);
+  return n ? ` · 🛒 ${n} ingrédient${n > 1 ? "s" : ""} ajouté${n > 1 ? "s" : ""} aux courses` : "";
 }
 
 export function retirerDesCourses(entree) {

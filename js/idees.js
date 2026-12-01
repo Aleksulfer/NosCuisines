@@ -4,7 +4,7 @@ import { db } from "./firebase.js";
 import { state, moi, prenomDe, nomsAutres } from "./state.js";
 import { ref } from "./referentiel.js";
 import { analyserRecette } from "./analyse.js";
-import { ajouterAuxCourses } from "./courses.js";
+import { ajouterAuxCourses, ajouterManquantsDe } from "./courses.js";
 import { ouvrirDetail } from "./recettes.js";
 import { brancherFiche } from "./fiche.js";
 import { esc, normaliser, formaterTemps, toast, ouvrirModal, fermerModal, sauver } from "./utils.js";
@@ -248,7 +248,7 @@ function ouvrirIdee(id) {
         nbFoisCuisinee: 0
       }));
       fermerModal();
-      toast(`Proposée à ${nomAutre} ! 📨`);
+      toast(`Proposée à ${nomAutre} ! 📨` + ajouterManquantsDe(r));
     }
   });
 }

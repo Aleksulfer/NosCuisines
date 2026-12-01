@@ -18,7 +18,9 @@ const TEMPS = [[0, "Peu importe le temps"], [15, "15 min max"], [30, "30 min max
 const STATUTS = { proposee: "en attente d'avis", a_revoir: "changements demandés", refusee: "refusée", validee: "validée" };
 
 // Les filtres sont gardés quand on change d'onglet
-const filtres = { recherche: "", categorie: "", tempsMax: 0, vege: false, avecUstensiles: false };
+const filtres = { recherche: "", categorie: "", origine: "", tempsMax: 0, vege: false, avecUstensiles: false };
+const ORIGINES = [["Française", "🇫🇷"], ["Asiatique", "🥢"], ["Italienne", "🇮🇹"], ["Méditerranée & Orient", "🫒"], ["Amériques", "🌮"], ["Espagnole", "🇪🇸"]];
+const drapeau = (o) => (ORIGINES.find(([n]) => n === o) || [, ""])[1];
 let nbAutres = 20;
 let racine = null;
 
@@ -48,6 +50,12 @@ export function mount(el) {
         ${TEMPS.map(([v, l]) => `<option value="${v}" ${filtres.tempsMax === v ? "selected" : ""}>${l}</option>`).join("")}
       </select>
     </div>
+    <div class="filtres">
+      <select id="i-origine" aria-label="Cuisine">
+        <option value="">Toutes les cuisines</option>
+        ${ORIGINES.map(([o, d]) => `<option value="${o}" ${filtres.origine === o ? "selected" : ""}>${d} ${o}</option>`).join("")}
+      </select>
+    </div>
     <div class="filtres-bascules">
       <label class="interrupteur">
         <input type="checkbox" id="i-vege" ${filtres.vege ? "checked" : ""}>
@@ -64,6 +72,7 @@ export function mount(el) {
   el.querySelector("#i-recherche").addEventListener("input", changer((t) => { filtres.recherche = t.value; }));
   el.querySelector("#i-cat").addEventListener("change", changer((t) => { filtres.categorie = t.value; }));
   el.querySelector("#i-temps").addEventListener("change", changer((t) => { filtres.tempsMax = Number(t.value); }));
+  el.querySelector("#i-origine").addEventListener("change", changer((t) => { filtres.origine = t.value; }));
   el.querySelector("#i-vege").addEventListener("change", changer((t) => { filtres.vege = t.checked; }));
   el.querySelector("#i-ust").addEventListener("change", changer((t) => { filtres.avecUstensiles = t.checked; }));
 
@@ -94,6 +103,7 @@ export function update() {
   const items = [];
   for (const r of ref.recettes) {
     if (filtres.categorie && r.categorie !== filtres.categorie) continue;
+    if (filtres.origine && r.origine !== filtres.origine) continue;
     if (filtres.tempsMax && r.temps > filtres.tempsMax) continue;
     if (filtres.vege && !r.vegetarien) continue;
     if (q && !normaliser(r.titre).includes(q) && !r.ingredients.some((i) => normaliser(i.nom).includes(q))) continue;
@@ -154,7 +164,8 @@ function htmlBadges(a) {
 }
 
 function htmlMeta(r) {
-  return `⏱ ${formaterTemps(r.temps)} · ${esc(r.difficulte)} · 👥 ${r.personnes} pers.`;
+  const o = r.origine && r.origine !== "Française" ? ` · ${drapeau(r.origine)} ${esc(r.origine)}` : "";
+  return `⏱ ${formaterTemps(r.temps)} · ${esc(r.difficulte)} · 👥 ${r.personnes} pers.${o}`;
 }
 
 function htmlCarte({ r, a }) {

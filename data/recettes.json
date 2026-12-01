@@ -3,6 +3,7 @@
   "id": "salade-nicoise",
   "titre": "Salade niçoise",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -91,6 +92,7 @@
   "id": "carottes-rapees-au-citron",
   "titre": "Carottes râpées au citron",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 10,
   "difficulte": "facile",
   "personnes": 4,
@@ -145,6 +147,7 @@
   "id": "celeri-remoulade",
   "titre": "Céleri rémoulade",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 15,
   "difficulte": "facile",
   "personnes": 4,
@@ -195,6 +198,7 @@
   "id": "taboule-a-la-menthe",
   "titre": "Taboulé à la menthe",
   "categorie": "Entrée",
+  "origine": "Méditerranée & Orient",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 4,
@@ -263,6 +267,7 @@
   "id": "salade-de-lentilles",
   "titre": "Salade de lentilles",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -341,6 +346,7 @@
   "id": "oeufs-mimosa",
   "titre": "Œufs mimosa",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 25,
   "difficulte": "facile",
   "personnes": 4,
@@ -392,6 +398,7 @@
   "id": "tomates-mozzarella",
   "titre": "Tomates mozzarella",
   "categorie": "Entrée",
+  "origine": "Italienne",
   "temps": 10,
   "difficulte": "facile",
   "personnes": 4,
@@ -444,6 +451,7 @@
   "id": "salade-de-chevre-chaud",
   "titre": "Salade de chèvre chaud",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 4,
@@ -511,6 +519,7 @@
   "id": "avocats-aux-crevettes",
   "titre": "Avocats aux crevettes",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 15,
   "difficulte": "facile",
   "personnes": 4,
@@ -569,6 +578,7 @@
   "id": "poireaux-vinaigrette",
   "titre": "Poireaux vinaigrette",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -631,6 +641,7 @@
   "id": "tzatziki-concombre-au-yaourt",
   "titre": "Tzatziki (concombre au yaourt)",
   "categorie": "Entrée",
+  "origine": "Méditerranée & Orient",
   "temps": 15,
   "difficulte": "facile",
   "personnes": 4,
@@ -696,6 +707,7 @@
   "id": "houmous",
   "titre": "Houmous",
   "categorie": "Entrée",
+  "origine": "Méditerranée & Orient",
   "temps": 10,
   "difficulte": "facile",
   "personnes": 4,
@@ -756,6 +768,7 @@
   "id": "guacamole",
   "titre": "Guacamole",
   "categorie": "Entrée",
+  "origine": "Amériques",
   "temps": 10,
   "difficulte": "facile",
   "personnes": 4,
@@ -808,6 +821,7 @@
   "id": "salade-de-pates-tomates-mozzarella",
   "titre": "Salade de pâtes tomates mozzarella",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 25,
   "difficulte": "facile",
   "personnes": 4,
@@ -875,6 +889,7 @@
   "id": "salade-de-riz-au-thon",
   "titre": "Salade de riz au thon",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -947,6 +962,7 @@
   "id": "cake-sale-jambon-olives",
   "titre": "Cake salé jambon olives",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 6,
@@ -1020,6 +1036,7 @@
   "id": "gougeres-au-comte",
   "titre": "Gougères au comté",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 45,
   "difficulte": "moyenne",
   "personnes": 6,
@@ -1079,6 +1096,7 @@
   "id": "feuilletes-a-la-saucisse",
   "titre": "Feuilletés à la saucisse",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -1120,6 +1138,7 @@
   "id": "rillettes-de-thon",
   "titre": "Rillettes de thon",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 10,
   "difficulte": "facile",
   "personnes": 4,
@@ -1168,6 +1187,7 @@
   "id": "salade-de-pommes-de-terre",
   "titre": "Salade de pommes de terre",
   "categorie": "Entrée",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -1235,6 +1255,7 @@
   "id": "salade-grecque",
   "titre": "Salade grecque",
   "categorie": "Entrée",
+  "origine": "Méditerranée & Orient",
   "temps": 15,
   "difficulte": "facile",
   "personnes": 4,
@@ -1303,6 +1324,7 @@
   "id": "bruschettas-a-la-tomate",
   "titre": "Bruschettas à la tomate",
   "categorie": "Entrée",
+  "origine": "Italienne",
   "temps": 15,
   "difficulte": "facile",
   "personnes": 4,
@@ -1360,6 +1382,7 @@
   "id": "soupe-a-l-oignon-gratinee",
   "titre": "Soupe à l'oignon gratinée",
   "categorie": "Soupe",
+  "origine": "Française",
   "temps": 50,
   "difficulte": "moyenne",
   "personnes": 4,
@@ -1433,6 +1456,7 @@
   "id": "veloute-de-potiron",
   "titre": "Velouté de potiron",
   "categorie": "Soupe",
+  "origine": "Française",
   "temps": 40,
   "difficulte": "facile",
   "personnes": 4,
@@ -1505,6 +1529,7 @@
   "id": "potage-poireaux-pommes-de-terre",
   "titre": "Potage poireaux pommes de terre",
   "categorie": "Soupe",
+  "origine": "Française",
   "temps": 40,
   "difficulte": "facile",
   "personnes": 4,
@@ -1567,6 +1592,7 @@
   "id": "veloute-de-carottes-au-cumin",
   "titre": "Velouté de carottes au cumin",
   "categorie": "Soupe",
+  "origine": "Française",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -1634,6 +1660,7 @@
   "id": "soupe-de-legumes-maison",
   "titre": "Soupe de légumes maison",
   "categorie": "Soupe",
+  "origine": "Française",
   "temps": 50,
   "difficulte": "facile",
   "personnes": 4,
@@ -1706,6 +1733,7 @@
   "id": "gaspacho",
   "titre": "Gaspacho",
   "categorie": "Soupe",
+  "origine": "Espagnole",
   "temps": 15,
   "difficulte": "facile",
   "personnes": 4,
@@ -1781,6 +1809,7 @@
   "id": "veloute-de-champignons",
   "titre": "Velouté de champignons",
   "categorie": "Soupe",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -1848,6 +1877,7 @@
   "id": "soupe-de-lentilles-corail-au-lait-de-coco",
   "titre": "Soupe de lentilles corail au lait de coco",
   "categorie": "Soupe",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -1920,6 +1950,7 @@
   "id": "minestrone",
   "titre": "Minestrone",
   "categorie": "Soupe",
+  "origine": "Italienne",
   "temps": 50,
   "difficulte": "facile",
   "personnes": 4,
@@ -2017,6 +2048,7 @@
   "id": "veloute-de-courgettes-au-fromage-frais",
   "titre": "Velouté de courgettes au fromage frais",
   "categorie": "Soupe",
+  "origine": "Française",
   "temps": 25,
   "difficulte": "facile",
   "personnes": 4,
@@ -2074,6 +2106,7 @@
   "id": "veloute-de-butternut",
   "titre": "Velouté de butternut",
   "categorie": "Soupe",
+  "origine": "Française",
   "temps": 40,
   "difficulte": "facile",
   "personnes": 4,
@@ -2141,6 +2174,7 @@
   "id": "soupe-de-nouilles-au-poulet",
   "titre": "Soupe de nouilles au poulet",
   "categorie": "Soupe",
+  "origine": "Asiatique",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -2207,6 +2241,7 @@
   "id": "gratin-dauphinois",
   "titre": "Gratin dauphinois",
   "categorie": "Accompagnement",
+  "origine": "Française",
   "temps": 90,
   "difficulte": "facile",
   "personnes": 6,
@@ -2271,6 +2306,7 @@
   "id": "puree-de-pommes-de-terre-maison",
   "titre": "Purée de pommes de terre maison",
   "categorie": "Accompagnement",
+  "origine": "Française",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -2323,6 +2359,7 @@
   "id": "frites-maison-a-la-friteuse-a-air",
   "titre": "Frites maison à la friteuse à air",
   "categorie": "Accompagnement",
+  "origine": "Française",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -2363,6 +2400,7 @@
   "id": "haricots-verts-persilles",
   "titre": "Haricots verts persillés",
   "categorie": "Accompagnement",
+  "origine": "Française",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 4,
@@ -2416,6 +2454,7 @@
   "id": "riz-pilaf",
   "titre": "Riz pilaf",
   "categorie": "Accompagnement",
+  "origine": "Française",
   "temps": 25,
   "difficulte": "facile",
   "personnes": 4,
@@ -2472,6 +2511,7 @@
   "id": "legumes-rotis-au-four",
   "titre": "Légumes rôtis au four",
   "categorie": "Accompagnement",
+  "origine": "Française",
   "temps": 50,
   "difficulte": "facile",
   "personnes": 4,
@@ -2543,6 +2583,7 @@
   "id": "carottes-vichy",
   "titre": "Carottes Vichy",
   "categorie": "Accompagnement",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -2589,6 +2630,7 @@
   "id": "pommes-de-terre-sautees",
   "titre": "Pommes de terre sautées",
   "categorie": "Accompagnement",
+  "origine": "Française",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -2640,6 +2682,7 @@
   "id": "poulet-roti-et-pommes-de-terre",
   "titre": "Poulet rôti et pommes de terre",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 90,
   "difficulte": "facile",
   "personnes": 4,
@@ -2702,6 +2745,7 @@
   "id": "poulet-basquaise",
   "titre": "Poulet basquaise",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 4,
@@ -2783,6 +2827,7 @@
   "id": "poulet-au-curry-et-lait-de-coco",
   "titre": "Poulet au curry et lait de coco",
   "categorie": "Plat",
+  "origine": "Asiatique",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -2861,6 +2906,7 @@
   "id": "blanquette-de-veau",
   "titre": "Blanquette de veau",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 150,
   "difficulte": "moyenne",
   "personnes": 6,
@@ -2961,6 +3007,7 @@
   "id": "boeuf-bourguignon",
   "titre": "Bœuf bourguignon",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 210,
   "difficulte": "moyenne",
   "personnes": 6,
@@ -3043,6 +3090,7 @@
   "id": "pot-au-feu",
   "titre": "Pot-au-feu",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 210,
   "difficulte": "facile",
   "personnes": 6,
@@ -3131,6 +3179,7 @@
   "id": "hachis-parmentier",
   "titre": "Hachis parmentier",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 75,
   "difficulte": "facile",
   "personnes": 6,
@@ -3212,6 +3261,7 @@
   "id": "lasagnes-a-la-bolognaise",
   "titre": "Lasagnes à la bolognaise",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 120,
   "difficulte": "moyenne",
   "personnes": 6,
@@ -3313,6 +3363,7 @@
   "id": "spaghetti-bolognaise",
   "titre": "Spaghetti bolognaise",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 50,
   "difficulte": "facile",
   "personnes": 4,
@@ -3397,6 +3448,7 @@
   "id": "chili-con-carne",
   "titre": "Chili con carne",
   "categorie": "Plat",
+  "origine": "Amériques",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 4,
@@ -3485,6 +3537,7 @@
   "id": "steak-frites",
   "titre": "Steak frites",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 2,
@@ -3537,6 +3590,7 @@
   "id": "escalopes-de-dinde-a-la-creme-et-aux-champignons",
   "titre": "Escalopes de dinde à la crème et aux champignons",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -3603,6 +3657,7 @@
   "id": "roti-de-porc-au-four",
   "titre": "Rôti de porc au four",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 75,
   "difficulte": "facile",
   "personnes": 6,
@@ -3665,6 +3720,7 @@
   "id": "filet-mignon-a-la-moutarde",
   "titre": "Filet mignon à la moutarde",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 40,
   "difficulte": "facile",
   "personnes": 4,
@@ -3726,6 +3782,7 @@
   "id": "saucisses-aux-lentilles",
   "titre": "Saucisses aux lentilles",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 50,
   "difficulte": "facile",
   "personnes": 4,
@@ -3789,6 +3846,7 @@
   "id": "tartiflette",
   "titre": "Tartiflette",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 70,
   "difficulte": "facile",
   "personnes": 6,
@@ -3855,6 +3913,7 @@
   "id": "raclette",
   "titre": "Raclette",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -3907,6 +3966,7 @@
   "id": "croque-monsieur",
   "titre": "Croque-monsieur",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 4,
@@ -3959,6 +4019,7 @@
   "id": "quiche-lorraine",
   "titre": "Quiche lorraine",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 55,
   "difficulte": "facile",
   "personnes": 6,
@@ -4029,6 +4090,7 @@
   "id": "pates-a-la-carbonara",
   "titre": "Pâtes à la carbonara",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 4,
@@ -4083,6 +4145,7 @@
   "id": "gratin-de-coquillettes-au-jambon",
   "titre": "Gratin de coquillettes au jambon",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -4137,6 +4200,7 @@
   "id": "endives-au-jambon",
   "titre": "Endives au jambon",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 4,
@@ -4208,6 +4272,7 @@
   "id": "poulet-a-la-moutarde",
   "titre": "Poulet à la moutarde",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -4274,6 +4339,7 @@
   "id": "brochettes-de-poulet-marinees",
   "titre": "Brochettes de poulet marinées",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 40,
   "difficulte": "facile",
   "personnes": 4,
@@ -4344,6 +4410,7 @@
   "id": "burgers-maison",
   "titre": "Burgers maison",
   "categorie": "Plat",
+  "origine": "Amériques",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -4421,6 +4488,7 @@
   "id": "fajitas-au-poulet",
   "titre": "Fajitas au poulet",
   "categorie": "Plat",
+  "origine": "Amériques",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -4503,6 +4571,7 @@
   "id": "couscous-poulet-merguez",
   "titre": "Couscous poulet merguez",
   "categorie": "Plat",
+  "origine": "Méditerranée & Orient",
   "temps": 90,
   "difficulte": "moyenne",
   "personnes": 6,
@@ -4596,6 +4665,7 @@
   "id": "tajine-de-poulet-au-citron-et-aux-olives",
   "titre": "Tajine de poulet au citron et aux olives",
   "categorie": "Plat",
+  "origine": "Méditerranée & Orient",
   "temps": 75,
   "difficulte": "facile",
   "personnes": 4,
@@ -4678,6 +4748,7 @@
   "id": "gigot-d-agneau-au-four",
   "titre": "Gigot d'agneau au four",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 90,
   "difficulte": "facile",
   "personnes": 6,
@@ -4740,6 +4811,7 @@
   "id": "magret-de-canard-au-miel",
   "titre": "Magret de canard au miel",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -4787,6 +4859,7 @@
   "id": "lapin-a-la-moutarde",
   "titre": "Lapin à la moutarde",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 90,
   "difficulte": "moyenne",
   "personnes": 4,
@@ -4854,6 +4927,7 @@
   "id": "porc-au-caramel",
   "titre": "Porc au caramel",
   "categorie": "Plat",
+  "origine": "Asiatique",
   "temps": 50,
   "difficulte": "facile",
   "personnes": 4,
@@ -4922,6 +4996,7 @@
   "id": "boulettes-de-boeuf-a-la-sauce-tomate",
   "titre": "Boulettes de bœuf à la sauce tomate",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 45,
   "difficulte": "facile",
   "personnes": 4,
@@ -4999,6 +5074,7 @@
   "id": "riz-cantonais",
   "titre": "Riz cantonais",
   "categorie": "Plat",
+  "origine": "Asiatique",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -5062,6 +5138,7 @@
   "id": "nouilles-sautees-au-poulet",
   "titre": "Nouilles sautées au poulet",
   "categorie": "Plat",
+  "origine": "Asiatique",
   "temps": 25,
   "difficulte": "facile",
   "personnes": 4,
@@ -5135,6 +5212,7 @@
   "id": "pizza-jambon-champignons",
   "titre": "Pizza jambon champignons",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -5197,6 +5275,7 @@
   "id": "tarte-flambee",
   "titre": "Tarte flambée",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -5259,6 +5338,7 @@
   "id": "galettes-completes",
   "titre": "Galettes complètes",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 4,
@@ -5305,6 +5385,7 @@
   "id": "courgettes-farcies",
   "titre": "Courgettes farcies",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 4,
@@ -5379,6 +5460,7 @@
   "id": "tomates-farcies",
   "titre": "Tomates farcies",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 70,
   "difficulte": "facile",
   "personnes": 4,
@@ -5458,6 +5540,7 @@
   "id": "saumon-en-papillote",
   "titre": "Saumon en papillote",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -5514,6 +5597,7 @@
   "id": "saumon-poele-a-la-creme-d-aneth",
   "titre": "Saumon poêlé à la crème d'aneth",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 4,
@@ -5575,6 +5659,7 @@
   "id": "cabillaud-a-la-provencale",
   "titre": "Cabillaud à la provençale",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -5642,6 +5727,7 @@
   "id": "brandade-de-cabillaud",
   "titre": "Brandade de cabillaud",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 4,
@@ -5712,6 +5798,7 @@
   "id": "moules-marinieres",
   "titre": "Moules marinières",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -5768,6 +5855,7 @@
   "id": "moules-frites",
   "titre": "Moules-frites",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 40,
   "difficulte": "facile",
   "personnes": 4,
@@ -5832,6 +5920,7 @@
   "id": "crevettes-sautees-a-l-ail",
   "titre": "Crevettes sautées à l'ail",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 15,
   "difficulte": "facile",
   "personnes": 4,
@@ -5888,6 +5977,7 @@
   "id": "tagliatelles-au-saumon",
   "titre": "Tagliatelles au saumon",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 25,
   "difficulte": "facile",
   "personnes": 4,
@@ -5952,6 +6042,7 @@
   "id": "pates-au-thon-et-a-la-tomate",
   "titre": "Pâtes au thon et à la tomate",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 25,
   "difficulte": "facile",
   "personnes": 4,
@@ -6030,6 +6121,7 @@
   "id": "quiche-saumon-poireaux",
   "titre": "Quiche saumon poireaux",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 6,
@@ -6100,6 +6192,7 @@
   "id": "saint-jacques-et-fondue-de-poireaux",
   "titre": "Saint-Jacques et fondue de poireaux",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 40,
   "difficulte": "moyenne",
   "personnes": 4,
@@ -6158,6 +6251,7 @@
   "id": "curry-de-crevettes-au-lait-de-coco",
   "titre": "Curry de crevettes au lait de coco",
   "categorie": "Plat",
+  "origine": "Asiatique",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -6231,6 +6325,7 @@
   "id": "sardines-grillees",
   "titre": "Sardines grillées",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 4,
@@ -6276,6 +6371,7 @@
   "id": "paella",
   "titre": "Paëlla",
   "categorie": "Plat",
+  "origine": "Espagnole",
   "temps": 70,
   "difficulte": "moyenne",
   "personnes": 6,
@@ -6383,6 +6479,7 @@
   "id": "ratatouille",
   "titre": "Ratatouille",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 75,
   "difficulte": "facile",
   "personnes": 4,
@@ -6460,6 +6557,7 @@
   "id": "gratin-de-courgettes",
   "titre": "Gratin de courgettes",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 45,
   "difficulte": "facile",
   "personnes": 4,
@@ -6529,6 +6627,7 @@
   "id": "risotto-aux-champignons",
   "titre": "Risotto aux champignons",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 40,
   "difficulte": "moyenne",
   "personnes": 4,
@@ -6612,6 +6711,7 @@
   "id": "lasagnes-epinards-ricotta",
   "titre": "Lasagnes épinards ricotta",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 75,
   "difficulte": "moyenne",
   "personnes": 6,
@@ -6691,6 +6791,7 @@
   "id": "curry-de-pois-chiches",
   "titre": "Curry de pois chiches",
   "categorie": "Plat",
+  "origine": "Asiatique",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -6773,6 +6874,7 @@
   "id": "dahl-de-lentilles-corail",
   "titre": "Dahl de lentilles corail",
   "categorie": "Plat",
+  "origine": "Asiatique",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -6854,6 +6956,7 @@
   "id": "chili-sin-carne",
   "titre": "Chili sin carne",
   "categorie": "Plat",
+  "origine": "Amériques",
   "temps": 45,
   "difficulte": "facile",
   "personnes": 4,
@@ -6936,6 +7039,7 @@
   "id": "tarte-aux-poireaux",
   "titre": "Tarte aux poireaux",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 6,
@@ -7006,6 +7110,7 @@
   "id": "tarte-a-la-tomate-et-a-la-moutarde",
   "titre": "Tarte à la tomate et à la moutarde",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 50,
   "difficulte": "facile",
   "personnes": 6,
@@ -7068,6 +7173,7 @@
   "id": "quiche-courgette-et-chevre",
   "titre": "Quiche courgette et chèvre",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 55,
   "difficulte": "facile",
   "personnes": 6,
@@ -7143,6 +7249,7 @@
   "id": "omelette-aux-fines-herbes",
   "titre": "Omelette aux fines herbes",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 10,
   "difficulte": "facile",
   "personnes": 2,
@@ -7194,6 +7301,7 @@
   "id": "tortilla-espagnole",
   "titre": "Tortilla espagnole",
   "categorie": "Plat",
+  "origine": "Espagnole",
   "temps": 45,
   "difficulte": "facile",
   "personnes": 4,
@@ -7246,6 +7354,7 @@
   "id": "shakshuka",
   "titre": "Shakshuka",
   "categorie": "Plat",
+  "origine": "Méditerranée & Orient",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 4,
@@ -7328,6 +7437,7 @@
   "id": "aubergines-a-la-parmigiana",
   "titre": "Aubergines à la parmigiana",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 75,
   "difficulte": "moyenne",
   "personnes": 4,
@@ -7397,6 +7507,7 @@
   "id": "pates-au-pesto",
   "titre": "Pâtes au pesto",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 15,
   "difficulte": "facile",
   "personnes": 4,
@@ -7449,6 +7560,7 @@
   "id": "spaghetti-a-la-tomate-et-au-basilic",
   "titre": "Spaghetti à la tomate et au basilic",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 25,
   "difficulte": "facile",
   "personnes": 4,
@@ -7517,6 +7629,7 @@
   "id": "gratin-de-chou-fleur",
   "titre": "Gratin de chou-fleur",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 50,
   "difficulte": "facile",
   "personnes": 4,
@@ -7583,6 +7696,7 @@
   "id": "falafels",
   "titre": "Falafels",
   "categorie": "Plat",
+  "origine": "Méditerranée & Orient",
   "temps": 40,
   "difficulte": "moyenne",
   "personnes": 4,
@@ -7656,6 +7770,7 @@
   "id": "buddha-bowl",
   "titre": "Buddha bowl",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 35,
   "difficulte": "facile",
   "personnes": 2,
@@ -7740,6 +7855,7 @@
   "id": "galettes-de-courgettes",
   "titre": "Galettes de courgettes",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -7807,6 +7923,7 @@
   "id": "pizza-margherita",
   "titre": "Pizza margherita",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -7864,6 +7981,7 @@
   "id": "risotto-a-la-courge",
   "titre": "Risotto à la courge",
   "categorie": "Plat",
+  "origine": "Italienne",
   "temps": 45,
   "difficulte": "moyenne",
   "personnes": 4,
@@ -7942,6 +8060,7 @@
   "id": "tofu-saute-aux-legumes",
   "titre": "Tofu sauté aux légumes",
   "categorie": "Plat",
+  "origine": "Asiatique",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -8020,6 +8139,7 @@
   "id": "parmentier-de-lentilles",
   "titre": "Parmentier de lentilles",
   "categorie": "Plat",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 4,
@@ -8101,6 +8221,7 @@
   "id": "mousse-au-chocolat",
   "titre": "Mousse au chocolat",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 6,
@@ -8143,6 +8264,7 @@
   "id": "crepes",
   "titre": "Crêpes",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 6,
@@ -8205,6 +8327,7 @@
   "id": "gaufres",
   "titre": "Gaufres",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 4,
@@ -8266,6 +8389,7 @@
   "id": "gateau-au-yaourt",
   "titre": "Gâteau au yaourt",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 45,
   "difficulte": "facile",
   "personnes": 8,
@@ -8327,6 +8451,7 @@
   "id": "fondant-au-chocolat",
   "titre": "Fondant au chocolat",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 40,
   "difficulte": "facile",
   "personnes": 8,
@@ -8374,6 +8499,7 @@
   "id": "tarte-aux-pommes",
   "titre": "Tarte aux pommes",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 8,
@@ -8426,6 +8552,7 @@
   "id": "crumble-aux-pommes",
   "titre": "Crumble aux pommes",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 50,
   "difficulte": "facile",
   "personnes": 6,
@@ -8472,6 +8599,7 @@
   "id": "clafoutis-aux-cerises",
   "titre": "Clafoutis aux cerises",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 55,
   "difficulte": "facile",
   "personnes": 6,
@@ -8529,6 +8657,7 @@
   "id": "flan-patissier",
   "titre": "Flan pâtissier",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 70,
   "difficulte": "moyenne",
   "personnes": 8,
@@ -8584,6 +8713,7 @@
   "id": "creme-caramel",
   "titre": "Crème caramel",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "moyenne",
   "personnes": 6,
@@ -8629,6 +8759,7 @@
   "id": "riz-au-lait",
   "titre": "Riz au lait",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 50,
   "difficulte": "facile",
   "personnes": 6,
@@ -8675,6 +8806,7 @@
   "id": "tiramisu",
   "titre": "Tiramisu",
   "categorie": "Dessert",
+  "origine": "Italienne",
   "temps": 30,
   "difficulte": "moyenne",
   "personnes": 6,
@@ -8732,6 +8864,7 @@
   "id": "panna-cotta-aux-fruits-rouges",
   "titre": "Panna cotta aux fruits rouges",
   "categorie": "Dessert",
+  "origine": "Italienne",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 6,
@@ -8780,6 +8913,7 @@
   "id": "cookies-aux-pepites-de-chocolat",
   "titre": "Cookies aux pépites de chocolat",
   "categorie": "Dessert",
+  "origine": "Amériques",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 6,
@@ -8842,6 +8976,7 @@
   "id": "brownies",
   "titre": "Brownies",
   "categorie": "Dessert",
+  "origine": "Amériques",
   "temps": 45,
   "difficulte": "facile",
   "personnes": 8,
@@ -8895,6 +9030,7 @@
   "id": "cake-au-citron",
   "titre": "Cake au citron",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 8,
@@ -8954,6 +9090,7 @@
   "id": "banana-bread",
   "titre": "Banana bread",
   "categorie": "Dessert",
+  "origine": "Amériques",
   "temps": 70,
   "difficulte": "facile",
   "personnes": 8,
@@ -9017,6 +9154,7 @@
   "id": "pain-perdu",
   "titre": "Pain perdu",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 4,
@@ -9073,6 +9211,7 @@
   "id": "salade-de-fruits-frais",
   "titre": "Salade de fruits frais",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 20,
   "difficulte": "facile",
   "personnes": 6,
@@ -9131,6 +9270,7 @@
   "id": "compote-de-pommes-maison",
   "titre": "Compote de pommes maison",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 30,
   "difficulte": "facile",
   "personnes": 6,
@@ -9177,6 +9317,7 @@
   "id": "poires-belle-helene",
   "titre": "Poires Belle-Hélène",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 40,
   "difficulte": "facile",
   "personnes": 4,
@@ -9228,6 +9369,7 @@
   "id": "tarte-au-citron-meringuee",
   "titre": "Tarte au citron meringuée",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 90,
   "difficulte": "difficile",
   "personnes": 8,
@@ -9284,6 +9426,7 @@
   "id": "tarte-aux-fraises",
   "titre": "Tarte aux fraises",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "moyenne",
   "personnes": 8,
@@ -9344,6 +9487,7 @@
   "id": "far-breton-aux-pruneaux",
   "titre": "Far breton aux pruneaux",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 8,
@@ -9407,6 +9551,7 @@
   "id": "pancakes",
   "titre": "Pancakes",
   "categorie": "Dessert",
+  "origine": "Amériques",
   "temps": 25,
   "difficulte": "facile",
   "personnes": 4,
@@ -9470,6 +9615,7 @@
   "id": "mug-cake-au-chocolat",
   "titre": "Mug cake au chocolat",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 5,
   "difficulte": "facile",
   "personnes": 1,
@@ -9515,6 +9661,7 @@
   "id": "cheesecake",
   "titre": "Cheesecake",
   "categorie": "Dessert",
+  "origine": "Amériques",
   "temps": 75,
   "difficulte": "moyenne",
   "personnes": 8,
@@ -9578,6 +9725,7 @@
   "id": "galette-des-rois",
   "titre": "Galette des rois",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "moyenne",
   "personnes": 8,
@@ -9631,6 +9779,7 @@
   "id": "tarte-tatin",
   "titre": "Tarte Tatin",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 75,
   "difficulte": "moyenne",
   "personnes": 8,
@@ -9675,6 +9824,7 @@
   "id": "gateau-moelleux-aux-pommes",
   "titre": "Gâteau moelleux aux pommes",
   "categorie": "Dessert",
+  "origine": "Française",
   "temps": 60,
   "difficulte": "facile",
   "personnes": 8,
@@ -9727,6 +9877,5665 @@
    "Fouetter les œufs avec le sucre, ajouter le beurre, le lait, puis la farine et la levure.",
    "Ajouter les pommes coupées en petits morceaux.",
    "Verser dans le moule et cuire 40 min."
+  ]
+ },
+ {
+  "id": "pad-thai-aux-crevettes",
+  "titre": "Pad thaï aux crevettes",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 35,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "nouilles-riz",
+    "quantite": "250 g (plates)",
+    "optionnel": false
+   },
+   {
+    "id": "crevettes",
+    "quantite": "300 g (crues, décortiquées)",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "pousses-soja",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "cacahuetes",
+    "quantite": "50 g",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "nuoc-mam",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "pate-tamarin",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "cassonade",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "citron-vert",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "coriandre",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "piment",
+    "quantite": "1 pincée",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Wok"
+  ],
+  "etapes": [
+   "Faire tremper les nouilles 8 à 10 min dans de l'eau bouillante hors du feu, puis les égoutter.",
+   "Mélanger le nuoc-mâm, le tamarin et la cassonade pour faire la sauce.",
+   "Dans le wok bien chaud, faire sauter l'ail et les crevettes 2 min, les pousser sur le côté et brouiller les œufs.",
+   "Ajouter les nouilles et la sauce, faire sauter 3 min, puis les pousses de soja et les oignons nouveaux.",
+   "Servir avec les cacahuètes concassées, des quartiers de citron vert et la coriandre."
+  ]
+ },
+ {
+  "id": "curry-vert-de-poulet",
+  "titre": "Curry vert de poulet",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-blanc",
+    "quantite": "500 g",
+    "optionnel": false
+   },
+   {
+    "id": "pate-curry",
+    "quantite": "2 c. à s. (verte)",
+    "optionnel": false
+   },
+   {
+    "id": "lait-coco",
+    "quantite": "40 cl",
+    "optionnel": false
+   },
+   {
+    "id": "aubergine",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "haricots-verts",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "nuoc-mam",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "cassonade",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "basilic-thai",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "feuilles-kaffir",
+    "quantite": "3",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "riz-thai",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Wok",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire le riz.",
+   "Faire revenir la pâte de curry 1 min dans l'huile, puis ajouter la moitié du lait de coco et laisser frémir 2 min.",
+   "Ajouter le poulet en lamelles, l'aubergine en dés et les haricots coupés en deux, puis le reste du lait de coco et les feuilles de kaffir.",
+   "Laisser mijoter 12 min, assaisonner avec le nuoc-mâm et la cassonade.",
+   "Ajouter le basilic thaï au moment de servir, avec le riz."
+  ]
+ },
+ {
+  "id": "tom-kha-kai-soupe-coco-au-poulet",
+  "titre": "Tom kha kai (soupe coco au poulet)",
+  "categorie": "Soupe",
+  "origine": "Asiatique",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-blanc",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "lait-coco",
+    "quantite": "40 cl",
+    "optionnel": false
+   },
+   {
+    "id": "bouillon-volaille",
+    "quantite": "1 cube",
+    "optionnel": false
+   },
+   {
+    "id": "eau",
+    "quantite": "50 cl",
+    "optionnel": false
+   },
+   {
+    "id": "citronnelle",
+    "quantite": "2 tiges",
+    "optionnel": false
+   },
+   {
+    "id": "galanga",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "feuilles-kaffir",
+    "quantite": "4",
+    "optionnel": true
+   },
+   {
+    "id": "champignon",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "nuoc-mam",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "citron-vert",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "coriandre",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "piment",
+    "quantite": "1 pincée",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Écraser la citronnelle et la couper en tronçons, couper le galanga en lamelles.",
+   "Porter l'eau à frémissement avec le cube, la citronnelle, le galanga et le kaffir, laisser infuser 5 min.",
+   "Ajouter le lait de coco, le poulet en fines lamelles et les champignons émincés, cuire 10 min à petit feu.",
+   "Hors du feu, ajouter le nuoc-mâm et le jus des citrons verts. Servir avec la coriandre et le piment."
+  ]
+ },
+ {
+  "id": "larb-de-porc",
+  "titre": "Larb de porc",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 25,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "porc-hache",
+    "quantite": "500 g",
+    "optionnel": false
+   },
+   {
+    "id": "echalote",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "menthe",
+    "quantite": "1 bouquet",
+    "optionnel": false
+   },
+   {
+    "id": "coriandre",
+    "quantite": "1 bouquet",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "citron-vert",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "nuoc-mam",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "piment",
+    "quantite": "1 pincée",
+    "optionnel": true
+   },
+   {
+    "id": "salade",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "riz-gluant",
+    "quantite": "300 g",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle"
+  ],
+  "etapes": [
+   "Faire cuire le porc 6 à 8 min dans la poêle sans matière grasse, en l'émiettant, avec 2 c. à s. d'eau.",
+   "Hors du feu, ajouter les échalotes émincées, le jus des citrons verts, le nuoc-mâm et le piment.",
+   "Laisser tiédir, puis ajouter beaucoup de menthe, de coriandre et les oignons nouveaux.",
+   "Servir dans des feuilles de salade, avec du riz si vous le souhaitez."
+  ]
+ },
+ {
+  "id": "salade-thaie-au-boeuf",
+  "titre": "Salade thaïe au bœuf",
+  "categorie": "Entrée",
+  "origine": "Asiatique",
+  "temps": 25,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "steak",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "salade",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "concombre",
+    "quantite": "1/2",
+    "optionnel": false
+   },
+   {
+    "id": "tomate-cerise",
+    "quantite": "200 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-rouge",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "menthe",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "coriandre",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "citron-vert",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "nuoc-mam",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "piment",
+    "quantite": "1 pincée",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle"
+  ],
+  "etapes": [
+   "Saisir le bœuf 2 à 3 min par face dans la poêle très chaude, le laisser reposer puis le couper en fines lamelles.",
+   "Mélanger le jus de citron vert, le nuoc-mâm, le sucre et le piment.",
+   "Disposer la salade, le concombre en rondelles, les tomates coupées en deux et l'oignon émincé.",
+   "Ajouter le bœuf, arroser de sauce et parsemer d'herbes."
+  ]
+ },
+ {
+  "id": "curry-jaune-de-legumes",
+  "titre": "Curry jaune de légumes",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 35,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "pate-curry",
+    "quantite": "2 c. à s. (jaune)",
+    "optionnel": false
+   },
+   {
+    "id": "lait-coco",
+    "quantite": "40 cl",
+    "optionnel": false
+   },
+   {
+    "id": "patate-douce",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "courgette",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "poivron-rouge",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "tofu",
+    "quantite": "200 g",
+    "optionnel": true
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "citron-vert",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "basilic-thai",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "riz-thai",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire le riz.",
+   "Faire revenir la pâte de curry 1 min dans l'huile, ajouter le lait de coco.",
+   "Ajouter la patate douce en dés et cuire 10 min, puis la courgette, le poivron et le tofu en cubes.",
+   "Cuire encore 8 min, assaisonner avec la sauce soja et le jus de citron vert.",
+   "Servir avec le riz et le basilic thaï."
+  ]
+ },
+ {
+  "id": "poulet-satay-sauce-cacahuete",
+  "titre": "Poulet satay sauce cacahuète",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-blanc",
+    "quantite": "600 g",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "curry",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "miel",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "beurre-cacahuete",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "lait-coco",
+    "quantite": "20 cl",
+    "optionnel": false
+   },
+   {
+    "id": "citron-vert",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "1 gousse",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "riz-thai",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle",
+   "Casserole"
+  ],
+  "etapes": [
+   "Couper le poulet en lanières et le faire mariner 15 min avec la sauce soja, le curry et le miel.",
+   "Cuire le riz.",
+   "Dans une casserole, chauffer doucement le beurre de cacahuète, le lait de coco, l'ail écrasé et le jus de citron vert jusqu'à obtenir une sauce lisse.",
+   "Faire dorer le poulet à la poêle 6 à 8 min.",
+   "Servir le poulet nappé de sauce, avec le riz."
+  ]
+ },
+ {
+  "id": "rouleaux-de-printemps-aux-crevettes",
+  "titre": "Rouleaux de printemps aux crevettes",
+  "categorie": "Entrée",
+  "origine": "Asiatique",
+  "temps": 30,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "galettes-riz",
+    "quantite": "12",
+    "optionnel": false
+   },
+   {
+    "id": "crevettes",
+    "quantite": "12 (cuites)",
+    "optionnel": false
+   },
+   {
+    "id": "nouilles-riz",
+    "quantite": "80 g (vermicelles)",
+    "optionnel": false
+   },
+   {
+    "id": "salade",
+    "quantite": "1/2",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "menthe",
+    "quantite": "1 bouquet",
+    "optionnel": false
+   },
+   {
+    "id": "coriandre",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "sauce-hoisin",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "cacahuetes",
+    "quantite": "2 c. à s.",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire les vermicelles 3 min dans l'eau bouillante, les rincer à l'eau froide et les égoutter.",
+   "Râper la carotte, laver la salade et les herbes. Couper les crevettes en deux dans l'épaisseur.",
+   "Tremper une galette 2 secondes dans l'eau tiède et la poser sur un torchon humide.",
+   "Garnir de salade, vermicelles, carotte et herbes, puis de crevettes ; rouler en serrant et en repliant les côtés.",
+   "Servir avec la sauce hoisin mélangée à un peu d'eau et aux cacahuètes concassées."
+  ]
+ },
+ {
+  "id": "nems-au-porc",
+  "titre": "Nems au porc",
+  "categorie": "Entrée",
+  "origine": "Asiatique",
+  "temps": 60,
+  "difficulte": "difficile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "galettes-riz",
+    "quantite": "16",
+    "optionnel": false
+   },
+   {
+    "id": "porc-hache",
+    "quantite": "300 g",
+    "optionnel": false
+   },
+   {
+    "id": "nouilles-riz",
+    "quantite": "50 g (vermicelles)",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "shiitake",
+    "quantite": "4",
+    "optionnel": true
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "nuoc-mam",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "50 cl",
+    "optionnel": false
+   },
+   {
+    "id": "salade",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "menthe",
+    "quantite": "",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Poêle"
+  ],
+  "etapes": [
+   "Tremper les vermicelles 5 min dans l'eau chaude, les égoutter et les couper aux ciseaux.",
+   "Mélanger le porc, les vermicelles, la carotte râpée, l'oignon et les champignons hachés, l'œuf et le nuoc-mâm.",
+   "Humidifier une galette, déposer une cuillerée de farce, replier les côtés et rouler bien serré.",
+   "Faire chauffer 2 cm d'huile dans la poêle et cuire les nems 8 à 10 min en les retournant, jusqu'à ce qu'ils soient dorés.",
+   "Égoutter sur du papier absorbant et servir avec de la salade et de la menthe."
+  ]
+ },
+ {
+  "id": "pho-au-boeuf",
+  "titre": "Phở au bœuf",
+  "categorie": "Soupe",
+  "origine": "Asiatique",
+  "temps": 60,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "steak",
+    "quantite": "300 g (à couper très finement)",
+    "optionnel": false
+   },
+   {
+    "id": "nouilles-riz",
+    "quantite": "300 g",
+    "optionnel": false
+   },
+   {
+    "id": "bouillon-boeuf",
+    "quantite": "2 cubes",
+    "optionnel": false
+   },
+   {
+    "id": "eau",
+    "quantite": "2 L",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "badiane",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "cannelle",
+    "quantite": "1 bâton",
+    "optionnel": false
+   },
+   {
+    "id": "clou-girofle",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "nuoc-mam",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "pousses-soja",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "basilic-thai",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "coriandre",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "citron-vert",
+    "quantite": "1",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte",
+   "Casserole"
+  ],
+  "etapes": [
+   "Faire noircir l'oignon et le gingembre coupés en deux à sec dans la cocotte.",
+   "Ajouter l'eau, les cubes et les épices, laisser frémir 40 min puis filtrer et assaisonner avec le nuoc-mâm.",
+   "Cuire les nouilles selon le paquet et les répartir dans les bols.",
+   "Poser dessus le bœuf cru en tranches très fines et verser le bouillon bouillant : il cuit instantanément.",
+   "Servir avec pousses de soja, herbes, oignons nouveaux et citron vert."
+  ]
+ },
+ {
+  "id": "bo-bun",
+  "titre": "Bò bún",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 40,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "steak",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "nouilles-riz",
+    "quantite": "250 g (vermicelles)",
+    "optionnel": false
+   },
+   {
+    "id": "salade",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "concombre",
+    "quantite": "1/2",
+    "optionnel": false
+   },
+   {
+    "id": "pousses-soja",
+    "quantite": "100 g",
+    "optionnel": false
+   },
+   {
+    "id": "menthe",
+    "quantite": "1 bouquet",
+    "optionnel": false
+   },
+   {
+    "id": "cacahuetes",
+    "quantite": "50 g",
+    "optionnel": false
+   },
+   {
+    "id": "echalote",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "citronnelle",
+    "quantite": "1 tige",
+    "optionnel": true
+   },
+   {
+    "id": "nuoc-mam",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "citron-vert",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "1 gousse",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Poêle"
+  ],
+  "etapes": [
+   "Préparer la sauce : nuoc-mâm, jus de citron vert, sucre, ail écrasé et 6 c. à s. d'eau.",
+   "Cuire les vermicelles, les rincer à l'eau froide.",
+   "Couper le bœuf en lamelles et le faire sauter 3 min à feu vif avec les échalotes et la citronnelle hachée.",
+   "Répartir dans les bols la salade, les vermicelles, les légumes en bâtonnets et les pousses de soja.",
+   "Ajouter le bœuf chaud, la menthe, les cacahuètes, et arroser de sauce."
+  ]
+ },
+ {
+  "id": "poulet-a-la-citronnelle",
+  "titre": "Poulet à la citronnelle",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-blanc",
+    "quantite": "600 g",
+    "optionnel": false
+   },
+   {
+    "id": "citronnelle",
+    "quantite": "3 tiges",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "3 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "echalote",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "nuoc-mam",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "piment",
+    "quantite": "1 pincée",
+    "optionnel": true
+   },
+   {
+    "id": "coriandre",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Wok",
+   "Casserole"
+  ],
+  "etapes": [
+   "Hacher finement la citronnelle, l'ail et les échalotes.",
+   "Couper le poulet en morceaux et le mélanger avec la moitié du hachis et le nuoc-mâm.",
+   "Cuire le riz.",
+   "Faire sauter le poulet dans le wok à feu vif 6 min, ajouter le reste du hachis, le sucre et le piment, sauter encore 2 min.",
+   "Parsemer de coriandre et servir avec le riz."
+  ]
+ },
+ {
+  "id": "banh-mi-au-porc",
+  "titre": "Bánh mì au porc",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 35,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "pain",
+    "quantite": "2 baguettes",
+    "optionnel": false
+   },
+   {
+    "id": "porc-echine",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "radis-daikon",
+    "quantite": "1/4",
+    "optionnel": true
+   },
+   {
+    "id": "vinaigre-riz",
+    "quantite": "5 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "concombre",
+    "quantite": "1/2",
+    "optionnel": false
+   },
+   {
+    "id": "coriandre",
+    "quantite": "1 bouquet",
+    "optionnel": false
+   },
+   {
+    "id": "mayonnaise",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "nuoc-mam",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "miel",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "piment",
+    "quantite": "",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle"
+  ],
+  "etapes": [
+   "Couper la carotte et le radis en fins bâtonnets, les faire mariner 20 min dans le vinaigre de riz avec le sucre.",
+   "Couper le porc en fines tranches, le mariner avec la sauce soja, le nuoc-mâm et le miel.",
+   "Faire dorer le porc 5 min dans la poêle chaude.",
+   "Couper les baguettes en tronçons, les ouvrir et tartiner de mayonnaise.",
+   "Garnir de porc, de pickles égouttés, de concombre, de coriandre et de piment."
+  ]
+ },
+ {
+  "id": "che-chuoi-banane-au-lait-de-coco",
+  "titre": "Chè chuối (banane au lait de coco)",
+  "categorie": "Dessert",
+  "origine": "Asiatique",
+  "temps": 20,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "banane",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "lait-coco",
+    "quantite": "40 cl",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "50 g",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "1 pincée",
+    "optionnel": false
+   },
+   {
+    "id": "cacahuetes",
+    "quantite": "2 c. à s.",
+    "optionnel": true
+   },
+   {
+    "id": "sesame",
+    "quantite": "1 c. à s.",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole"
+  ],
+  "etapes": [
+   "Couper les bananes en tronçons.",
+   "Faire chauffer le lait de coco avec le sucre et le sel.",
+   "Ajouter les bananes et laisser mijoter 8 à 10 min à feu doux.",
+   "Servir tiède, parsemé de cacahuètes concassées et de sésame grillé."
+  ]
+ },
+ {
+  "id": "poulet-aux-noix-de-cajou",
+  "titre": "Poulet aux noix de cajou",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 25,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-blanc",
+    "quantite": "500 g",
+    "optionnel": false
+   },
+   {
+    "id": "noix-cajou",
+    "quantite": "80 g",
+    "optionnel": false
+   },
+   {
+    "id": "poivron-rouge",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-huitre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "maizena",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Wok",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire le riz.",
+   "Faire griller les noix de cajou à sec dans le wok, les réserver.",
+   "Faire sauter le poulet en dés dans l'huile 5 min à feu vif.",
+   "Ajouter l'oignon et le poivron en morceaux, l'ail, sauter 3 min.",
+   "Ajouter les sauces mélangées à la maïzena et 5 cl d'eau, puis les noix de cajou. Servir avec le riz."
+  ]
+ },
+ {
+  "id": "boeuf-saute-au-brocoli",
+  "titre": "Bœuf sauté au brocoli",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 25,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "steak",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "brocoli",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": true
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-huitre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "maizena",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Wok",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire le riz. Couper le bœuf en fines lamelles et le brocoli en petits bouquets.",
+   "Blanchir le brocoli 2 min à l'eau bouillante, l'égoutter.",
+   "Saisir le bœuf 2 min à feu très vif dans le wok, le réserver.",
+   "Faire sauter l'ail, le gingembre et le brocoli 2 min, remettre le bœuf.",
+   "Ajouter les sauces, le sucre et la maïzena délayée dans un peu d'eau, mélanger jusqu'à ce que ça nappe."
+  ]
+ },
+ {
+  "id": "porc-aigre-doux",
+  "titre": "Porc aigre-doux",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 40,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "porc-echine",
+    "quantite": "500 g",
+    "optionnel": false
+   },
+   {
+    "id": "ananas",
+    "quantite": "200 g",
+    "optionnel": false
+   },
+   {
+    "id": "poivron-rouge",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "poivron-vert",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "maizena",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "ketchup",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "vinaigre-riz",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "10 cl",
+    "optionnel": false
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Wok",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire le riz. Couper le porc en cubes, l'enrober d'œuf battu puis de 3 c. à s. de maïzena.",
+   "Faire frire le porc en plusieurs fois dans l'huile chaude du wok, jusqu'à ce qu'il soit doré ; l'égoutter.",
+   "Vider l'huile en en gardant un peu, faire sauter l'oignon et les poivrons en morceaux 3 min.",
+   "Ajouter l'ananas, le ketchup, le vinaigre, le sucre, la sauce soja et le reste de maïzena délayée dans 10 cl d'eau.",
+   "Quand la sauce épaissit, remettre le porc, mélanger et servir."
+  ]
+ },
+ {
+  "id": "poulet-general-tao",
+  "titre": "Poulet général Tao",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 40,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-blanc",
+    "quantite": "600 g",
+    "optionnel": false
+   },
+   {
+    "id": "maizena",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "vinaigre-riz",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-hoisin",
+    "quantite": "1 c. à s.",
+    "optionnel": true
+   },
+   {
+    "id": "piment",
+    "quantite": "1 pincée",
+    "optionnel": true
+   },
+   {
+    "id": "sesame",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "10 cl",
+    "optionnel": false
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Wok",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire le riz. Couper le poulet en morceaux, l'enrober d'œuf puis de maïzena.",
+   "Faire frire le poulet dans l'huile chaude jusqu'à ce qu'il soit croustillant, l'égoutter.",
+   "Dans le wok presque vidé, faire revenir l'ail et le gingembre hachés.",
+   "Ajouter la sauce soja, le vinaigre, le sucre, la sauce hoisin, le piment et 5 cl d'eau, laisser réduire en sirop.",
+   "Remettre le poulet, bien l'enrober et parsemer de sésame."
+  ]
+ },
+ {
+  "id": "mapo-tofu",
+  "titre": "Mapo tofu",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 25,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "tofu",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "porc-hache",
+    "quantite": "200 g",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "sambal",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "bouillon-volaille",
+    "quantite": "1/2 cube",
+    "optionnel": false
+   },
+   {
+    "id": "maizena",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-sesame",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Wok",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire le riz. Couper le tofu en cubes.",
+   "Faire dorer le porc dans le wok avec l'huile, ajouter l'ail, le gingembre et le sambal.",
+   "Verser 20 cl d'eau chaude avec le demi-cube et la sauce soja, ajouter le tofu délicatement.",
+   "Laisser mijoter 5 min, puis lier avec la maïzena délayée dans un peu d'eau.",
+   "Ajouter l'huile de sésame et les oignons nouveaux, servir avec le riz."
+  ]
+ },
+ {
+  "id": "aubergines-sautees-a-la-sichuanaise",
+  "titre": "Aubergines sautées à la sichuanaise",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "aubergine",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "3 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "vinaigre-riz",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "maizena",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "piment",
+    "quantite": "1 pincée",
+    "optionnel": true
+   },
+   {
+    "id": "porc-hache",
+    "quantite": "150 g",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Wok",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire le riz. Couper les aubergines en bâtonnets.",
+   "Les faire dorer 8 min dans le wok avec l'huile, puis les réserver.",
+   "Faire revenir l'ail, le gingembre (et le porc) 2 min.",
+   "Ajouter la sauce soja, le vinaigre, le sucre, le piment et la maïzena délayée dans 10 cl d'eau.",
+   "Remettre les aubergines, mélanger jusqu'à ce que la sauce nappe et parsemer d'oignons nouveaux."
+  ]
+ },
+ {
+  "id": "porc-laque-char-siu",
+  "titre": "Porc laqué (char siu)",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 60,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "porc-filet-mignon",
+    "quantite": "2 (800 g)",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-hoisin",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "miel",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "cinq-epices",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "sake",
+    "quantite": "1 c. à s.",
+    "optionnel": true
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Four",
+   "Plat à gratin"
+  ],
+  "etapes": [
+   "Mélanger la sauce hoisin, la sauce soja, 2 c. à s. de miel, les cinq-épices, l'ail écrasé et le saké.",
+   "Faire mariner la viande au moins 2 h (idéalement une nuit) au réfrigérateur.",
+   "Préchauffer le four à 200 °C et poser le porc dans le plat avec un fond d'eau.",
+   "Cuire 30 min en badigeonnant de marinade toutes les 10 min, puis badigeonner de miel et passer 3 min sous le gril.",
+   "Laisser reposer 5 min et couper en tranches."
+  ]
+ },
+ {
+  "id": "soupe-wonton",
+  "titre": "Soupe wonton",
+  "categorie": "Soupe",
+  "origine": "Asiatique",
+  "temps": 50,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "feuilles-gyoza",
+    "quantite": "24 (wonton)",
+    "optionnel": false
+   },
+   {
+    "id": "porc-hache",
+    "quantite": "250 g",
+    "optionnel": false
+   },
+   {
+    "id": "crevettes",
+    "quantite": "100 g",
+    "optionnel": true
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-sesame",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "bouillon-volaille",
+    "quantite": "2 cubes",
+    "optionnel": false
+   },
+   {
+    "id": "eau",
+    "quantite": "1,5 L",
+    "optionnel": false
+   },
+   {
+    "id": "pak-choi",
+    "quantite": "2",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Mélanger le porc, les crevettes hachées, un oignon nouveau, le gingembre râpé, 1 c. à s. de sauce soja et l'huile de sésame.",
+   "Déposer une cuillerée de farce au centre de chaque feuille, humidifier les bords et refermer.",
+   "Porter l'eau à ébullition avec les cubes et le reste de sauce soja.",
+   "Cuire les raviolis 4 à 5 min, ajouter le pak choï coupé en quatre les 2 dernières minutes.",
+   "Servir parsemé d'oignons nouveaux."
+  ]
+ },
+ {
+  "id": "nouilles-sautees-aux-legumes-chow-mein",
+  "titre": "Nouilles sautées aux légumes (chow mein)",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 25,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "nouilles",
+    "quantite": "250 g",
+    "optionnel": false
+   },
+   {
+    "id": "chou-chinois",
+    "quantite": "1/4",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "poivron-rouge",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "pousses-soja",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-sesame",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Wok"
+  ],
+  "etapes": [
+   "Cuire les nouilles, les égoutter et les rincer.",
+   "Faire sauter l'ail et les légumes coupés en lanières 4 min à feu vif dans le wok.",
+   "Ajouter les nouilles, la sauce soja, le sucre et l'huile de sésame.",
+   "Faire sauter 2 min, puis ajouter les pousses de soja et les oignons nouveaux."
+  ]
+ },
+ {
+  "id": "riz-frit-a-l-ananas",
+  "titre": "Riz frit à l'ananas",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 25,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "riz",
+    "quantite": "300 g (cuit la veille)",
+    "optionnel": false
+   },
+   {
+    "id": "ananas",
+    "quantite": "200 g",
+    "optionnel": false
+   },
+   {
+    "id": "crevettes",
+    "quantite": "200 g",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "petits-pois",
+    "quantite": "100 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "curry",
+    "quantite": "1 c. à c.",
+    "optionnel": true
+   },
+   {
+    "id": "cacahuetes",
+    "quantite": "30 g",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Wok"
+  ],
+  "etapes": [
+   "Faire sauter l'ail et les crevettes 2 min dans le wok, les réserver.",
+   "Brouiller les œufs dans le wok, puis ajouter le riz froid et le curry, sauter 3 min à feu vif.",
+   "Ajouter l'ananas en dés, les petits pois et les crevettes.",
+   "Assaisonner avec la sauce soja, ajouter les oignons nouveaux et les cacahuètes."
+  ]
+ },
+ {
+  "id": "ramen-au-porc",
+  "titre": "Ramen au porc",
+  "categorie": "Soupe",
+  "origine": "Asiatique",
+  "temps": 45,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "nouilles-ramen",
+    "quantite": "4 portions",
+    "optionnel": false
+   },
+   {
+    "id": "porc-echine",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "bouillon-volaille",
+    "quantite": "2 cubes",
+    "optionnel": false
+   },
+   {
+    "id": "eau",
+    "quantite": "1,5 L",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "mirin",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "miso",
+    "quantite": "2 c. à s.",
+    "optionnel": true
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "pak-choi",
+    "quantite": "2",
+    "optionnel": true
+   },
+   {
+    "id": "algues-nori",
+    "quantite": "2 feuilles",
+    "optionnel": true
+   },
+   {
+    "id": "huile-sesame",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte",
+   "Casserole",
+   "Poêle"
+  ],
+  "etapes": [
+   "Cuire les œufs 6 min 30 dans l'eau bouillante, les refroidir, les écaler et les faire mariner dans 2 c. à s. de sauce soja et le mirin.",
+   "Porter l'eau à frémissement avec les cubes, le gingembre et l'ail écrasés, le reste de sauce soja et le miso.",
+   "Couper le porc en tranches fines et le faire dorer à la poêle.",
+   "Cuire les nouilles selon le paquet (avec le pak choï les 2 dernières minutes) et les répartir dans les bols.",
+   "Verser le bouillon, ajouter le porc, les œufs coupés en deux, la nori, les oignons nouveaux et un filet d'huile de sésame."
+  ]
+ },
+ {
+  "id": "soupe-miso",
+  "titre": "Soupe miso",
+  "categorie": "Soupe",
+  "origine": "Asiatique",
+  "temps": 15,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "dashi",
+    "quantite": "1 sachet",
+    "optionnel": false
+   },
+   {
+    "id": "eau",
+    "quantite": "1 L",
+    "optionnel": false
+   },
+   {
+    "id": "miso",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "tofu",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "algues-wakame",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "2",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole"
+  ],
+  "etapes": [
+   "Porter l'eau à frémissement avec le dashi.",
+   "Ajouter le tofu en petits cubes et les algues, chauffer 2 min.",
+   "Hors du feu, délayer le miso dans une louche de bouillon puis le reverser (il ne doit pas bouillir).",
+   "Servir aussitôt, parsemé d'oignons nouveaux."
+  ]
+ },
+ {
+  "id": "makis-saumon-concombre",
+  "titre": "Makis saumon concombre",
+  "categorie": "Entrée",
+  "origine": "Asiatique",
+  "temps": 60,
+  "difficulte": "difficile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "riz-sushi",
+    "quantite": "300 g",
+    "optionnel": false
+   },
+   {
+    "id": "vinaigre-riz",
+    "quantite": "5 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "algues-nori",
+    "quantite": "5 feuilles",
+    "optionnel": false
+   },
+   {
+    "id": "saumon",
+    "quantite": "200 g (très frais, qualité sashimi)",
+    "optionnel": false
+   },
+   {
+    "id": "concombre",
+    "quantite": "1/2",
+    "optionnel": false
+   },
+   {
+    "id": "avocat",
+    "quantite": "1",
+    "optionnel": true
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "wasabi",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "gingembre-marine",
+    "quantite": "",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole"
+  ],
+  "etapes": [
+   "Rincer le riz jusqu'à ce que l'eau soit claire, le cuire avec 36 cl d'eau 12 min à couvert, puis le laisser reposer 10 min.",
+   "Mélanger le vinaigre, le sucre et le sel, l'incorporer au riz et laisser refroidir.",
+   "Couper le saumon, le concombre et l'avocat en bâtonnets.",
+   "Sur une feuille de nori, étaler une fine couche de riz en laissant 2 cm en haut, poser une ligne de garniture et rouler bien serré.",
+   "Couper chaque rouleau en 6 avec un couteau mouillé. Servir avec sauce soja, wasabi et gingembre."
+  ]
+ },
+ {
+  "id": "poke-bowl-au-saumon",
+  "titre": "Poke bowl au saumon",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 2,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "riz-sushi",
+    "quantite": "200 g",
+    "optionnel": false
+   },
+   {
+    "id": "vinaigre-riz",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "saumon",
+    "quantite": "250 g (très frais)",
+    "optionnel": false
+   },
+   {
+    "id": "avocat",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "edamame",
+    "quantite": "100 g",
+    "optionnel": false
+   },
+   {
+    "id": "concombre",
+    "quantite": "1/2",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "mangue",
+    "quantite": "1/2",
+    "optionnel": true
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-sesame",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sesame",
+    "quantite": "1 c. à s.",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire le riz, l'assaisonner avec le vinaigre et le sucre, le laisser tiédir.",
+   "Couper le saumon en cubes et le mariner 10 min avec la sauce soja et l'huile de sésame.",
+   "Cuire les edamame 4 min à l'eau bouillante.",
+   "Couper l'avocat, le concombre et la mangue, râper la carotte.",
+   "Répartir le riz dans les bols, disposer les garnitures et le saumon, parsemer de sésame."
+  ]
+ },
+ {
+  "id": "poulet-teriyaki",
+  "titre": "Poulet teriyaki",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 25,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-blanc",
+    "quantite": "600 g",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "6 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "mirin",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sake",
+    "quantite": "2 c. à s.",
+    "optionnel": true
+   },
+   {
+    "id": "sucre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sesame",
+    "quantite": "1 c. à s.",
+    "optionnel": true
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "2",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire le riz.",
+   "Mélanger la sauce soja, le mirin, le saké et le sucre.",
+   "Faire dorer le poulet coupé en morceaux 6 min dans l'huile.",
+   "Verser la sauce et laisser réduire 3 à 4 min en retournant le poulet, jusqu'à ce qu'il soit laqué.",
+   "Parsemer de sésame et d'oignons nouveaux, servir avec le riz."
+  ]
+ },
+ {
+  "id": "saumon-teriyaki",
+  "titre": "Saumon teriyaki",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 20,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "saumon",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "mirin",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "miel",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": true
+   },
+   {
+    "id": "sesame",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle",
+   "Casserole"
+  ],
+  "etapes": [
+   "Cuire le riz.",
+   "Mélanger la sauce soja, le mirin, le miel et le gingembre râpé.",
+   "Cuire le saumon côté peau 4 min dans l'huile, puis 2 min de l'autre côté.",
+   "Verser la sauce et laisser réduire 2 min en arrosant le poisson.",
+   "Servir avec le riz, parsemé de sésame."
+  ]
+ },
+ {
+  "id": "yakitori-brochettes-de-poulet",
+  "titre": "Yakitori (brochettes de poulet)",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-blanc",
+    "quantite": "600 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "5 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "mirin",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sake",
+    "quantite": "2 c. à s.",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle"
+  ],
+  "etapes": [
+   "Faire réduire de moitié à feu doux la sauce soja, le mirin, le sucre et le saké.",
+   "Couper le poulet en cubes et les oignons nouveaux en tronçons, les enfiler en alternance sur des piques.",
+   "Cuire les brochettes 8 à 10 min dans la poêle huilée en les retournant.",
+   "Badigeonner de sauce les 2 dernières minutes, plusieurs fois, pour les laquer."
+  ]
+ },
+ {
+  "id": "tonkatsu-porc-pane",
+  "titre": "Tonkatsu (porc pané)",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "porc-cote",
+    "quantite": "4 (désossées)",
+    "optionnel": false
+   },
+   {
+    "id": "panko",
+    "quantite": "100 g",
+    "optionnel": false
+   },
+   {
+    "id": "farine",
+    "quantite": "50 g",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "chou-blanc",
+    "quantite": "1/4",
+    "optionnel": false
+   },
+   {
+    "id": "ketchup",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-worcestershire",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "20 cl",
+    "optionnel": false
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle"
+  ],
+  "etapes": [
+   "Aplatir légèrement la viande, saler et poivrer.",
+   "Passer chaque côte dans la farine, puis l'œuf battu, puis le panko.",
+   "Faire frire 4 min de chaque côté dans 1 cm d'huile chaude, égoutter sur du papier absorbant.",
+   "Mélanger ketchup, sauce Worcestershire et sauce soja pour la sauce.",
+   "Couper en lamelles et servir avec le chou émincé très finement."
+  ]
+ },
+ {
+  "id": "gyozas-au-porc",
+  "titre": "Gyozas au porc",
+  "categorie": "Entrée",
+  "origine": "Asiatique",
+  "temps": 60,
+  "difficulte": "difficile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "feuilles-gyoza",
+    "quantite": "30",
+    "optionnel": false
+   },
+   {
+    "id": "porc-hache",
+    "quantite": "250 g",
+    "optionnel": false
+   },
+   {
+    "id": "chou-chinois",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "1 gousse",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-sesame",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "vinaigre-riz",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle"
+  ],
+  "etapes": [
+   "Hacher finement le chou, le saler et le presser pour retirer l'eau.",
+   "Mélanger le porc, le chou, les oignons, l'ail, le gingembre, 1 c. à s. de sauce soja et l'huile de sésame.",
+   "Garnir chaque feuille d'une petite cuillerée, humidifier le bord et fermer en faisant des plis.",
+   "Faire dorer les gyozas 2 min dans la poêle huilée, verser 10 cl d'eau, couvrir et cuire 6 min jusqu'à évaporation.",
+   "Servir avec la sauce soja mélangée au vinaigre de riz."
+  ]
+ },
+ {
+  "id": "okonomiyaki",
+  "titre": "Okonomiyaki",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 30,
+  "difficulte": "moyenne",
+  "personnes": 2,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "farine",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "dashi",
+    "quantite": "15 cl (ou eau)",
+    "optionnel": false
+   },
+   {
+    "id": "chou-blanc",
+    "quantite": "300 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "poitrine-fumee",
+    "quantite": "6 tranches",
+    "optionnel": false
+   },
+   {
+    "id": "mayonnaise",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-worcestershire",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "ketchup",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "algues-nori",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle"
+  ],
+  "etapes": [
+   "Mélanger la farine, les œufs et le dashi, puis ajouter le chou émincé finement et les oignons nouveaux.",
+   "Verser la moitié de la pâte dans la poêle huilée, former une galette épaisse et poser 3 tranches de poitrine dessus.",
+   "Cuire 5 min, retourner et cuire encore 5 min à feu moyen. Recommencer avec l'autre moitié.",
+   "Mélanger la sauce Worcestershire et le ketchup.",
+   "Napper de sauce, faire des zigzags de mayonnaise et parsemer de nori émiettée."
+  ]
+ },
+ {
+  "id": "yaki-udon",
+  "titre": "Yaki udon",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 20,
+  "difficulte": "facile",
+  "personnes": 2,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "nouilles-udon",
+    "quantite": "2 portions",
+    "optionnel": false
+   },
+   {
+    "id": "poulet-blanc",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "chou-blanc",
+    "quantite": "1/8",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1/2",
+    "optionnel": false
+   },
+   {
+    "id": "shiitake",
+    "quantite": "4",
+    "optionnel": true
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "mirin",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Wok"
+  ],
+  "etapes": [
+   "Couper le poulet en lamelles, les légumes en fines lanières.",
+   "Faire sauter le poulet 3 min dans le wok, ajouter les légumes et sauter 3 min.",
+   "Ajouter les nouilles détachées sous l'eau chaude.",
+   "Assaisonner avec la sauce soja et le mirin, sauter encore 2 min."
+  ]
+ },
+ {
+  "id": "curry-japonais-kare-raisu",
+  "titre": "Curry japonais (kare raisu)",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 50,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-blanc",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "pomme-de-terre",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "curry",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "farine",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "beurre",
+    "quantite": "30 g",
+    "optionnel": false
+   },
+   {
+    "id": "bouillon-volaille",
+    "quantite": "1 cube",
+    "optionnel": false
+   },
+   {
+    "id": "eau",
+    "quantite": "60 cl",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "ketchup",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "miel",
+    "quantite": "1 c. à c.",
+    "optionnel": true
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte",
+   "Casserole"
+  ],
+  "etapes": [
+   "Faire revenir les oignons émincés, puis le poulet en morceaux.",
+   "Ajouter les pommes de terre et les carottes en morceaux, l'eau et le cube, cuire 20 min.",
+   "Dans une petite casserole, faire un roux : beurre fondu, farine et curry, cuire 2 min.",
+   "Délayer le roux avec une louche de bouillon, le verser dans la cocotte et laisser épaissir 5 min.",
+   "Assaisonner avec la sauce soja, le ketchup et le miel. Servir avec le riz."
+  ]
+ },
+ {
+  "id": "edamame-au-sel",
+  "titre": "Edamame au sel",
+  "categorie": "Accompagnement",
+  "origine": "Asiatique",
+  "temps": 10,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "edamame",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "gros-sel",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sesame",
+    "quantite": "",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole"
+  ],
+  "etapes": [
+   "Porter une casserole d'eau salée à ébullition.",
+   "Cuire les edamame 4 à 5 min.",
+   "Les égoutter et les parsemer de gros sel (et de sésame). Se mangent en pressant la cosse entre les dents."
+  ]
+ },
+ {
+  "id": "bibimbap",
+  "titre": "Bibimbap",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 45,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   },
+   {
+    "id": "boeuf-hache",
+    "quantite": "300 g",
+    "optionnel": false
+   },
+   {
+    "id": "epinards",
+    "quantite": "200 g",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "courgette",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "pousses-soja",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "gochujang",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-sesame",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "sesame",
+    "quantite": "",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Poêle"
+  ],
+  "etapes": [
+   "Cuire le riz.",
+   "Faire revenir le bœuf avec l'ail, 2 c. à s. de sauce soja et le sucre.",
+   "Faire sauter séparément quelques minutes les épinards, les carottes et la courgette en bâtonnets, et blanchir les pousses de soja.",
+   "Cuire les œufs au plat.",
+   "Répartir le riz, disposer les légumes et le bœuf en couronne, l'œuf au centre. Servir avec le gochujang dilué dans l'huile de sésame et un peu d'eau."
+  ]
+ },
+ {
+  "id": "bulgogi-boeuf-marine-coreen",
+  "titre": "Bulgogi (bœuf mariné coréen)",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "steak",
+    "quantite": "500 g",
+    "optionnel": false
+   },
+   {
+    "id": "poire",
+    "quantite": "1/2",
+    "optionnel": true
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "3 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "5 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-sesame",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "sesame",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "riz",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle",
+   "Casserole"
+  ],
+  "etapes": [
+   "Couper le bœuf en tranches très fines (plus facile s'il est un peu congelé).",
+   "Le mélanger avec la poire râpée, l'ail, la sauce soja, le sucre et l'huile de sésame, laisser mariner 30 min.",
+   "Cuire le riz.",
+   "Faire sauter la viande et l'oignon émincé à feu très vif 3 à 4 min.",
+   "Parsemer d'oignons nouveaux et de sésame."
+  ]
+ },
+ {
+  "id": "riz-saute-au-kimchi",
+  "titre": "Riz sauté au kimchi",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 20,
+  "difficulte": "facile",
+  "personnes": 2,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "riz",
+    "quantite": "250 g (cuit)",
+    "optionnel": false
+   },
+   {
+    "id": "kimchi",
+    "quantite": "200 g",
+    "optionnel": false
+   },
+   {
+    "id": "lardons",
+    "quantite": "100 g",
+    "optionnel": true
+   },
+   {
+    "id": "oeuf",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "gochujang",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-sesame",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-nouveau",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle"
+  ],
+  "etapes": [
+   "Faire revenir les lardons et le kimchi coupé 3 min dans l'huile.",
+   "Ajouter le riz, le gochujang et la sauce soja, faire sauter 4 min.",
+   "Cuire les œufs au plat à côté.",
+   "Servir le riz avec l'œuf dessus, l'huile de sésame et les oignons nouveaux."
+  ]
+ },
+ {
+  "id": "japchae-vermicelles-sautes",
+  "titre": "Japchae (vermicelles sautés)",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 40,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "vermicelles",
+    "quantite": "250 g",
+    "optionnel": false
+   },
+   {
+    "id": "steak",
+    "quantite": "200 g",
+    "optionnel": true
+   },
+   {
+    "id": "epinards",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "shiitake",
+    "quantite": "6",
+    "optionnel": false
+   },
+   {
+    "id": "sauce-soja",
+    "quantite": "5 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-sesame",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "sesame",
+    "quantite": "",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Wok"
+  ],
+  "etapes": [
+   "Cuire les vermicelles, les rincer et les couper aux ciseaux.",
+   "Couper le bœuf, la carotte, l'oignon et les champignons en lanières.",
+   "Faire sauter chaque ingrédient rapidement dans le wok avec un peu d'huile de sésame, les épinards en dernier.",
+   "Mélanger le tout avec les vermicelles, la sauce soja, le sucre, l'ail écrasé et le reste d'huile de sésame.",
+   "Parsemer de sésame. Se mange chaud ou tiède."
+  ]
+ },
+ {
+  "id": "butter-chicken",
+  "titre": "Butter chicken",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 50,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-blanc",
+    "quantite": "700 g",
+    "optionnel": false
+   },
+   {
+    "id": "yaourt",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "garam-masala",
+    "quantite": "2 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "curcuma",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "cumin",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "3 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "coulis-tomate",
+    "quantite": "40 cl",
+    "optionnel": false
+   },
+   {
+    "id": "creme-liquide",
+    "quantite": "20 cl",
+    "optionnel": false
+   },
+   {
+    "id": "beurre",
+    "quantite": "50 g",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "coriandre",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "riz-basmati",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte",
+   "Casserole"
+  ],
+  "etapes": [
+   "Couper le poulet en morceaux et le mariner 30 min avec le yaourt, la moitié des épices, l'ail et le gingembre râpés.",
+   "Cuire le riz.",
+   "Faire dorer le poulet dans la moitié du beurre, le réserver.",
+   "Faire fondre l'oignon dans le reste du beurre, ajouter le reste des épices, le coulis et le sucre, laisser mijoter 10 min.",
+   "Ajouter la crème et le poulet, cuire encore 10 min. Servir avec le riz et la coriandre."
+  ]
+ },
+ {
+  "id": "poulet-tandoori",
+  "titre": "Poulet tandoori",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 45,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-cuisse",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "yaourt",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "tandoori",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "citron",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "riz-basmati",
+    "quantite": "300 g",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Four",
+   "Plat à gratin"
+  ],
+  "etapes": [
+   "Entailler les cuisses de poulet.",
+   "Les mélanger avec le yaourt, les épices, le jus de citron, l'ail et le gingembre râpés, et du sel. Laisser mariner au moins 2 h.",
+   "Préchauffer le four à 220 °C.",
+   "Disposer le poulet dans le plat et cuire 35 à 40 min, en finissant 3 min sous le gril."
+  ]
+ },
+ {
+  "id": "curry-d-agneau-rogan-josh",
+  "titre": "Curry d'agneau (rogan josh)",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 120,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "agneau-epaule",
+    "quantite": "800 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "3 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "yaourt",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "tomates-concassees",
+    "quantite": "1 boîte",
+    "optionnel": false
+   },
+   {
+    "id": "garam-masala",
+    "quantite": "2 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "paprika",
+    "quantite": "2 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "cumin",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "cardamome",
+    "quantite": "4 gousses",
+    "optionnel": true
+   },
+   {
+    "id": "cannelle",
+    "quantite": "1 bâton",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "coriandre",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "riz-basmati",
+    "quantite": "300 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Faire dorer la viande en cubes dans l'huile, la réserver.",
+   "Faire revenir les oignons émincés 10 min, puis l'ail, le gingembre et les épices 1 min.",
+   "Remettre la viande, ajouter le yaourt cuillerée par cuillerée, puis les tomates.",
+   "Couvrir et laisser mijoter 1 h 30 à feu doux, en ajoutant un peu d'eau si besoin.",
+   "Servir avec le riz et la coriandre."
+  ]
+ },
+ {
+  "id": "palak-paneer-epinards-au-fromage",
+  "titre": "Palak paneer (épinards au fromage)",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 35,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "paneer",
+    "quantite": "250 g",
+    "optionnel": false
+   },
+   {
+    "id": "epinards",
+    "quantite": "500 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "tomate",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "garam-masala",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "cumin",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "creme-liquide",
+    "quantite": "10 cl",
+    "optionnel": true
+   },
+   {
+    "id": "ghee",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "pain-naan",
+    "quantite": "4",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle",
+   "Mixeur plongeant"
+  ],
+  "etapes": [
+   "Faire tomber les épinards 3 min dans un peu d'eau, puis les mixer.",
+   "Faire dorer le paneer en cubes dans la moitié du ghee, le réserver.",
+   "Faire revenir l'oignon, l'ail, le gingembre et les épices dans le reste du ghee, ajouter la tomate en dés.",
+   "Ajouter les épinards mixés et la crème, cuire 5 min.",
+   "Remettre le paneer, saler et servir avec des naans."
+  ]
+ },
+ {
+  "id": "chana-masala-curry-de-pois-chiches",
+  "titre": "Chana masala (curry de pois chiches)",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 35,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "pois-chiches",
+    "quantite": "2 boîtes",
+    "optionnel": false
+   },
+   {
+    "id": "tomates-concassees",
+    "quantite": "1 boîte",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre",
+    "quantite": "1 morceau",
+    "optionnel": false
+   },
+   {
+    "id": "garam-masala",
+    "quantite": "2 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "cumin",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "curcuma",
+    "quantite": "1/2 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "citron",
+    "quantite": "1/2",
+    "optionnel": false
+   },
+   {
+    "id": "coriandre",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "riz-basmati",
+    "quantite": "300 g",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Faire revenir les oignons hachés 8 min dans l'huile.",
+   "Ajouter l'ail, le gingembre et les épices, mélanger 1 min.",
+   "Ajouter les tomates et les pois chiches égouttés, et 10 cl d'eau.",
+   "Laisser mijoter 20 min, puis ajouter le jus de citron et la coriandre."
+  ]
+ },
+ {
+  "id": "samoussas-aux-legumes",
+  "titre": "Samoussas aux légumes",
+  "categorie": "Entrée",
+  "origine": "Asiatique",
+  "temps": 50,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "pate-filo",
+    "quantite": "8 feuilles (brick)",
+    "optionnel": false
+   },
+   {
+    "id": "pomme-de-terre",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "petits-pois",
+    "quantite": "100 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "curry",
+    "quantite": "2 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "cumin",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "coriandre",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Poêle",
+   "Four",
+   "Plaque à pâtisserie"
+  ],
+  "etapes": [
+   "Cuire les pommes de terre en dés 10 min à l'eau salée, avec les petits pois les 3 dernières minutes, puis égoutter.",
+   "Faire revenir l'oignon et les épices, ajouter les légumes et écraser grossièrement. Ajouter la coriandre.",
+   "Préchauffer le four à 200 °C. Couper les feuilles en deux, les plier en bandes, garnir d'une cuillerée de farce et plier en triangles.",
+   "Badigeonner d'huile et cuire 15 min sur la plaque, en les retournant à mi-cuisson."
+  ]
+ },
+ {
+  "id": "mango-lassi",
+  "titre": "Mango lassi",
+  "categorie": "Dessert",
+  "origine": "Asiatique",
+  "temps": 5,
+  "difficulte": "facile",
+  "personnes": 2,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "mangue",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "yaourt",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "lait",
+    "quantite": "20 cl",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "cardamome",
+    "quantite": "1 pincée",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Blender"
+  ],
+  "etapes": [
+   "Éplucher la mangue et la couper en morceaux.",
+   "Mixer avec le yaourt, le lait, le sucre et la cardamome.",
+   "Servir très frais."
+  ]
+ },
+ {
+  "id": "nasi-goreng",
+  "titre": "Nasi goreng",
+  "categorie": "Plat",
+  "origine": "Asiatique",
+  "temps": 25,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "riz",
+    "quantite": "300 g (cuit la veille)",
+    "optionnel": false
+   },
+   {
+    "id": "poulet-blanc",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "crevettes",
+    "quantite": "150 g",
+    "optionnel": true
+   },
+   {
+    "id": "oeuf",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "echalote",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "kecap-manis",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sambal",
+    "quantite": "1 c. à c.",
+    "optionnel": true
+   },
+   {
+    "id": "carotte",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "concombre",
+    "quantite": "1/2",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Wok"
+  ],
+  "etapes": [
+   "Faire revenir les échalotes et l'ail émincés dans le wok.",
+   "Ajouter le poulet en dés et la carotte en petits dés, sauter 5 min, puis les crevettes.",
+   "Ajouter le riz froid, le kecap manis et le sambal, sauter 4 min à feu vif.",
+   "Cuire les œufs au plat.",
+   "Servir le riz surmonté d'un œuf, avec des rondelles de concombre."
+  ]
+ },
+ {
+  "id": "riz-gluant-a-la-mangue",
+  "titre": "Riz gluant à la mangue",
+  "categorie": "Dessert",
+  "origine": "Asiatique",
+  "temps": 60,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "riz-gluant",
+    "quantite": "250 g",
+    "optionnel": false
+   },
+   {
+    "id": "lait-coco",
+    "quantite": "40 cl",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "80 g",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "1 pincée",
+    "optionnel": false
+   },
+   {
+    "id": "mangue",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "sesame",
+    "quantite": "",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Cuiseur vapeur"
+  ],
+  "etapes": [
+   "Faire tremper le riz au moins 4 h (ou une nuit) dans l'eau froide, puis l'égoutter.",
+   "Le cuire 25 min au cuiseur vapeur, dans un linge propre.",
+   "Chauffer 30 cl de lait de coco avec 60 g de sucre et le sel, verser sur le riz chaud et laisser absorber 20 min.",
+   "Chauffer le reste du lait de coco avec le reste du sucre pour la sauce.",
+   "Servir le riz avec la mangue en tranches, nappé de sauce et parsemé de sésame."
+  ]
+ },
+ {
+  "id": "choucroute-garnie",
+  "titre": "Choucroute garnie",
+  "categorie": "Plat",
+  "origine": "Française",
+  "temps": 120,
+  "difficulte": "facile",
+  "personnes": 6,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "choucroute",
+    "quantite": "1,5 kg",
+    "optionnel": false
+   },
+   {
+    "id": "saucisse-strasbourg",
+    "quantite": "6",
+    "optionnel": false
+   },
+   {
+    "id": "saucisse-morteau",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "petit-sale",
+    "quantite": "600 g",
+    "optionnel": false
+   },
+   {
+    "id": "pomme-de-terre",
+    "quantite": "8",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "vin-blanc",
+    "quantite": "25 cl",
+    "optionnel": false
+   },
+   {
+    "id": "genievre",
+    "quantite": "8 baies",
+    "optionnel": false
+   },
+   {
+    "id": "laurier",
+    "quantite": "2 feuilles",
+    "optionnel": false
+   },
+   {
+    "id": "clou-girofle",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte",
+   "Casserole"
+  ],
+  "etapes": [
+   "Rincer la choucroute à l'eau froide et bien l'égoutter.",
+   "Faire fondre l'oignon émincé dans la cocotte, ajouter la choucroute, le vin, les épices et 20 cl d'eau.",
+   "Enfouir le petit salé et la saucisse de Morteau, couvrir et cuire 1 h 15 à feu doux.",
+   "Ajouter les pommes de terre épluchées 30 min avant la fin, et les saucisses de Strasbourg les 10 dernières minutes.",
+   "Servir avec de la moutarde."
+  ]
+ },
+ {
+  "id": "coq-au-vin",
+  "titre": "Coq au vin",
+  "categorie": "Plat",
+  "origine": "Française",
+  "temps": 150,
+  "difficulte": "moyenne",
+  "personnes": 6,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-cuisse",
+    "quantite": "6",
+    "optionnel": false
+   },
+   {
+    "id": "vin-rouge",
+    "quantite": "75 cl",
+    "optionnel": false
+   },
+   {
+    "id": "lardons",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "champignon",
+    "quantite": "250 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "farine",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "bouquet-garni",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "beurre",
+    "quantite": "30 g",
+    "optionnel": false
+   },
+   {
+    "id": "cognac",
+    "quantite": "4 c. à s.",
+    "optionnel": true
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Faire dorer le poulet dans le beurre, puis le réserver.",
+   "Faire revenir les lardons, les oignons et les carottes en rondelles.",
+   "Remettre le poulet, saupoudrer de farine, flamber au cognac si vous le souhaitez, puis verser le vin.",
+   "Ajouter l'ail et le bouquet garni, couvrir et laisser mijoter 1 h 30 à feu doux.",
+   "Ajouter les champignons 20 min avant la fin. Saler, poivrer."
+  ]
+ },
+ {
+  "id": "petit-sale-aux-lentilles",
+  "titre": "Petit salé aux lentilles",
+  "categorie": "Plat",
+  "origine": "Française",
+  "temps": 120,
+  "difficulte": "facile",
+  "personnes": 6,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "petit-sale",
+    "quantite": "1 kg",
+    "optionnel": false
+   },
+   {
+    "id": "lentilles-vertes",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "clou-girofle",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "bouquet-garni",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "saucisse-montbeliard",
+    "quantite": "1",
+    "optionnel": true
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Mettre le petit salé dans la cocotte, couvrir d'eau froide, porter à ébullition 5 min puis jeter l'eau (pour le dessaler).",
+   "Recouvrir d'eau, ajouter l'oignon piqué des clous de girofle et le bouquet garni, cuire 1 h à petit feu.",
+   "Ajouter les lentilles rincées, les carottes en rondelles et la saucisse.",
+   "Cuire encore 30 min. Poivrer (inutile de saler)."
+  ]
+ },
+ {
+  "id": "boeuf-carottes",
+  "titre": "Bœuf carottes",
+  "categorie": "Plat",
+  "origine": "Française",
+  "temps": 180,
+  "difficulte": "facile",
+  "personnes": 6,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "boeuf-braiser",
+    "quantite": "1,2 kg",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "1 kg",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "vin-blanc",
+    "quantite": "20 cl",
+    "optionnel": false
+   },
+   {
+    "id": "bouquet-garni",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "farine",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Couper la viande en gros cubes et la faire dorer dans l'huile.",
+   "Ajouter les oignons émincés, saupoudrer de farine et mélanger.",
+   "Verser le vin et 50 cl d'eau, ajouter l'ail et le bouquet garni, saler, poivrer.",
+   "Couvrir et cuire 1 h 30 à feu doux.",
+   "Ajouter les carottes en rondelles épaisses et cuire encore 1 h."
+  ]
+ },
+ {
+  "id": "poulet-vallee-d-auge",
+  "titre": "Poulet vallée d'Auge",
+  "categorie": "Plat",
+  "origine": "Française",
+  "temps": 50,
+  "difficulte": "moyenne",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-cuisse",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "pomme",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "champignon",
+    "quantite": "200 g",
+    "optionnel": false
+   },
+   {
+    "id": "echalote",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "cidre",
+    "quantite": "25 cl",
+    "optionnel": false
+   },
+   {
+    "id": "calvados",
+    "quantite": "5 cl",
+    "optionnel": true
+   },
+   {
+    "id": "creme-epaisse",
+    "quantite": "20 cl",
+    "optionnel": false
+   },
+   {
+    "id": "beurre",
+    "quantite": "30 g",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Faire dorer le poulet dans le beurre, ajouter les échalotes émincées.",
+   "Flamber au calvados si vous le souhaitez, puis verser le cidre.",
+   "Couvrir et cuire 30 min à feu doux.",
+   "Ajouter les champignons et les pommes en quartiers, cuire 10 min.",
+   "Ajouter la crème, laisser épaissir 5 min. Saler, poivrer."
+  ]
+ },
+ {
+  "id": "soupe-au-pistou",
+  "titre": "Soupe au pistou",
+  "categorie": "Soupe",
+  "origine": "Française",
+  "temps": 60,
+  "difficulte": "facile",
+  "personnes": 6,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "haricots-blancs",
+    "quantite": "1 boîte",
+    "optionnel": false
+   },
+   {
+    "id": "haricots-verts",
+    "quantite": "200 g",
+    "optionnel": false
+   },
+   {
+    "id": "courgette",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "pomme-de-terre",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "tomate",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "pates-courtes",
+    "quantite": "100 g (petites)",
+    "optionnel": false
+   },
+   {
+    "id": "basilic",
+    "quantite": "1 bouquet",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "3 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "parmesan",
+    "quantite": "50 g",
+    "optionnel": false
+   },
+   {
+    "id": "huile-olive",
+    "quantite": "6 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte",
+   "Mixeur plongeant"
+  ],
+  "etapes": [
+   "Couper tous les légumes en petits dés, les haricots verts en tronçons.",
+   "Les mettre dans la cocotte avec 2 L d'eau salée, cuire 30 min.",
+   "Ajouter les haricots blancs égouttés et les pâtes, cuire 10 min.",
+   "Mixer le basilic, l'ail, le parmesan et l'huile pour faire le pistou.",
+   "Servir la soupe avec une cuillerée de pistou dans chaque assiette."
+  ]
+ },
+ {
+  "id": "quiche-au-thon-et-a-la-tomate",
+  "titre": "Quiche au thon et à la tomate",
+  "categorie": "Plat",
+  "origine": "Française",
+  "temps": 50,
+  "difficulte": "facile",
+  "personnes": 6,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "pate-brisee",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "thon",
+    "quantite": "1 boîte (140 g)",
+    "optionnel": false
+   },
+   {
+    "id": "tomate",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "moutarde",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "creme-liquide",
+    "quantite": "20 cl",
+    "optionnel": false
+   },
+   {
+    "id": "gruyere-rape",
+    "quantite": "50 g",
+    "optionnel": true
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Four",
+   "Moule à tarte",
+   "Fouet"
+  ],
+  "etapes": [
+   "Préchauffer le four à 200 °C et garnir le moule avec la pâte.",
+   "Étaler la moutarde sur le fond, puis le thon émietté.",
+   "Fouetter les œufs avec la crème, saler et poivrer, verser sur le thon.",
+   "Disposer les tomates en rondelles et parsemer de fromage.",
+   "Cuire 35 min."
+  ]
+ },
+ {
+  "id": "tian-provencal",
+  "titre": "Tian provençal",
+  "categorie": "Accompagnement",
+  "origine": "Française",
+  "temps": 75,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "courgette",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "aubergine",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "tomate",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "thym",
+    "quantite": "2 branches",
+    "optionnel": false
+   },
+   {
+    "id": "huile-olive",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Four",
+   "Plat à gratin"
+  ],
+  "etapes": [
+   "Préchauffer le four à 180 °C.",
+   "Émincer l'oignon et l'étaler au fond du plat avec l'ail haché.",
+   "Couper les légumes en rondelles fines et les disposer en les alternant, bien serrés et debout.",
+   "Arroser d'huile, parsemer de thym, saler et poivrer.",
+   "Cuire 1 h, en couvrant de papier aluminium à mi-cuisson si ça dore trop."
+  ]
+ },
+ {
+  "id": "pissaladiere",
+  "titre": "Pissaladière",
+  "categorie": "Plat",
+  "origine": "Française",
+  "temps": 60,
+  "difficulte": "facile",
+  "personnes": 6,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "pate-pizza",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1 kg",
+    "optionnel": false
+   },
+   {
+    "id": "anchois",
+    "quantite": "12 filets",
+    "optionnel": false
+   },
+   {
+    "id": "olives-noires",
+    "quantite": "15",
+    "optionnel": false
+   },
+   {
+    "id": "thym",
+    "quantite": "2 branches",
+    "optionnel": false
+   },
+   {
+    "id": "huile-olive",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle",
+   "Four",
+   "Plaque à pâtisserie"
+  ],
+  "etapes": [
+   "Émincer finement les oignons et les faire fondre 30 min à feu doux dans l'huile, sans les colorer, avec le thym.",
+   "Préchauffer le four à 220 °C et étaler la pâte sur la plaque.",
+   "Étaler les oignons sur la pâte.",
+   "Disposer les anchois en croisillons et les olives.",
+   "Cuire 20 min."
+  ]
+ },
+ {
+  "id": "waterzoi-de-poulet",
+  "titre": "Waterzoï de poulet",
+  "categorie": "Plat",
+  "origine": "Française",
+  "temps": 60,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "poulet-blanc",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "poireau",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "carotte",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "celeri-branche",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "pomme-de-terre",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "bouillon-volaille",
+    "quantite": "1 cube",
+    "optionnel": false
+   },
+   {
+    "id": "eau",
+    "quantite": "1 L",
+    "optionnel": false
+   },
+   {
+    "id": "creme-liquide",
+    "quantite": "20 cl",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "1",
+    "optionnel": true
+   },
+   {
+    "id": "persil",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "beurre",
+    "quantite": "20 g",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Faire fondre les poireaux, les carottes et le céleri en julienne dans le beurre.",
+   "Ajouter l'eau, le cube et les pommes de terre en dés, cuire 15 min.",
+   "Ajouter le poulet coupé en morceaux et cuire 15 min à petit feu.",
+   "Hors du feu, ajouter la crème mélangée au jaune d'œuf.",
+   "Parsemer de persil et servir dans des assiettes creuses."
+  ]
+ },
+ {
+  "id": "carbonade-flamande",
+  "titre": "Carbonade flamande",
+  "categorie": "Plat",
+  "origine": "Française",
+  "temps": 180,
+  "difficulte": "moyenne",
+  "personnes": 6,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "boeuf-braiser",
+    "quantite": "1,2 kg",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "biere",
+    "quantite": "50 cl (brune)",
+    "optionnel": false
+   },
+   {
+    "id": "pain-epices",
+    "quantite": "3 tranches",
+    "optionnel": false
+   },
+   {
+    "id": "moutarde",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "cassonade",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "vinaigre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "bouquet-garni",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "beurre",
+    "quantite": "30 g",
+    "optionnel": false
+   },
+   {
+    "id": "farine",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Faire dorer la viande en cubes dans le beurre, la réserver.",
+   "Faire fondre les oignons émincés 10 min, saupoudrer de farine.",
+   "Remettre la viande, verser la bière, ajouter la cassonade, le vinaigre et le bouquet garni.",
+   "Tartiner le pain d'épices de moutarde et le poser sur le dessus.",
+   "Couvrir et laisser mijoter 2 h 30 à feu doux, en mélangeant de temps en temps."
+  ]
+ },
+ {
+  "id": "tagliatelles-aux-champignons-a-la-creme",
+  "titre": "Tagliatelles aux champignons à la crème",
+  "categorie": "Plat",
+  "origine": "Italienne",
+  "temps": 25,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "tagliatelles",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "champignon",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "echalote",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "1 gousse",
+    "optionnel": false
+   },
+   {
+    "id": "beurre",
+    "quantite": "20 g",
+    "optionnel": false
+   },
+   {
+    "id": "creme-liquide",
+    "quantite": "25 cl",
+    "optionnel": false
+   },
+   {
+    "id": "parmesan",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "persil",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Poêle",
+   "Passoire"
+  ],
+  "etapes": [
+   "Cuire les pâtes dans l'eau salée.",
+   "Faire revenir l'échalote et les champignons émincés dans le beurre 8 min, ajouter l'ail.",
+   "Verser la crème, saler, poivrer et laisser réduire 3 min.",
+   "Mélanger avec les pâtes égouttées, ajouter le persil et le parmesan."
+  ]
+ },
+ {
+  "id": "gnocchis-gratines-tomate-mozzarella",
+  "titre": "Gnocchis gratinés tomate mozzarella",
+  "categorie": "Plat",
+  "origine": "Italienne",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "gnocchis",
+    "quantite": "800 g",
+    "optionnel": false
+   },
+   {
+    "id": "coulis-tomate",
+    "quantite": "50 cl",
+    "optionnel": false
+   },
+   {
+    "id": "mozzarella",
+    "quantite": "1 boule",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "1 gousse",
+    "optionnel": false
+   },
+   {
+    "id": "basilic",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "huile-olive",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "parmesan",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Poêle",
+   "Four",
+   "Plat à gratin"
+  ],
+  "etapes": [
+   "Préchauffer le four à 220 °C.",
+   "Faire chauffer le coulis avec l'ail et l'huile 10 min.",
+   "Cuire les gnocchis dans l'eau bouillante salée : ils sont cuits quand ils remontent à la surface.",
+   "Les mélanger à la sauce dans le plat, couvrir de mozzarella et de parmesan.",
+   "Gratiner 10 min et ajouter le basilic."
+  ]
+ },
+ {
+  "id": "penne-all-arrabbiata",
+  "titre": "Penne all'arrabbiata",
+  "categorie": "Plat",
+  "origine": "Italienne",
+  "temps": 20,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "penne",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "tomates-concassees",
+    "quantite": "1 boîte",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "3 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "piment",
+    "quantite": "1 (ou 1 c. à c. de flocons)",
+    "optionnel": false
+   },
+   {
+    "id": "huile-olive",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "persil",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "parmesan",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Poêle",
+   "Passoire"
+  ],
+  "etapes": [
+   "Faire revenir l'ail émincé et le piment dans l'huile sans les brûler.",
+   "Ajouter les tomates, saler et laisser mijoter 15 min.",
+   "Cuire les pâtes al dente et les égoutter.",
+   "Les mélanger à la sauce, parsemer de persil et de parmesan."
+  ]
+ },
+ {
+  "id": "polenta-cremeuse-aux-champignons",
+  "titre": "Polenta crémeuse aux champignons",
+  "categorie": "Plat",
+  "origine": "Italienne",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "polenta",
+    "quantite": "250 g",
+    "optionnel": false
+   },
+   {
+    "id": "lait",
+    "quantite": "50 cl",
+    "optionnel": false
+   },
+   {
+    "id": "eau",
+    "quantite": "50 cl",
+    "optionnel": false
+   },
+   {
+    "id": "parmesan",
+    "quantite": "60 g",
+    "optionnel": false
+   },
+   {
+    "id": "beurre",
+    "quantite": "30 g",
+    "optionnel": false
+   },
+   {
+    "id": "champignon",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "1 gousse",
+    "optionnel": false
+   },
+   {
+    "id": "persil",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Poêle"
+  ],
+  "etapes": [
+   "Porter le lait et l'eau salés à ébullition, verser la polenta en pluie en fouettant.",
+   "Cuire à feu doux en remuant selon le paquet (5 à 10 min), puis ajouter le parmesan et la moitié du beurre.",
+   "Faire sauter les champignons émincés dans le reste du beurre avec l'ail.",
+   "Servir la polenta surmontée des champignons et du persil."
+  ]
+ },
+ {
+  "id": "moussaka",
+  "titre": "Moussaka",
+  "categorie": "Plat",
+  "origine": "Méditerranée & Orient",
+  "temps": 120,
+  "difficulte": "moyenne",
+  "personnes": 6,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "aubergine",
+    "quantite": "3",
+    "optionnel": false
+   },
+   {
+    "id": "boeuf-hache",
+    "quantite": "600 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "2 gousses",
+    "optionnel": false
+   },
+   {
+    "id": "tomates-concassees",
+    "quantite": "1 boîte",
+    "optionnel": false
+   },
+   {
+    "id": "cannelle",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "huile-olive",
+    "quantite": "6 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "beurre",
+    "quantite": "50 g",
+    "optionnel": false
+   },
+   {
+    "id": "farine",
+    "quantite": "50 g",
+    "optionnel": false
+   },
+   {
+    "id": "lait",
+    "quantite": "50 cl",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "parmesan",
+    "quantite": "50 g",
+    "optionnel": true
+   },
+   {
+    "id": "muscade",
+    "quantite": "1 pincée",
+    "optionnel": true
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle",
+   "Casserole",
+   "Fouet",
+   "Four",
+   "Plat à gratin"
+  ],
+  "etapes": [
+   "Couper les aubergines en tranches, les badigeonner d'huile et les faire dorer à la poêle.",
+   "Faire revenir les oignons et l'ail, ajouter la viande, puis les tomates et la cannelle ; laisser mijoter 20 min.",
+   "Préparer une béchamel avec le beurre, la farine et le lait, puis ajouter l'œuf hors du feu.",
+   "Préchauffer le four à 180 °C. Alterner aubergines et viande dans le plat, finir par la béchamel et le parmesan.",
+   "Cuire 45 min et laisser reposer 10 min avant de servir."
+  ]
+ },
+ {
+  "id": "harira",
+  "titre": "Harira",
+  "categorie": "Soupe",
+  "origine": "Méditerranée & Orient",
+  "temps": 75,
+  "difficulte": "moyenne",
+  "personnes": 6,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "agneau-epaule",
+    "quantite": "300 g",
+    "optionnel": false
+   },
+   {
+    "id": "lentilles-vertes",
+    "quantite": "100 g",
+    "optionnel": false
+   },
+   {
+    "id": "pois-chiches",
+    "quantite": "1 boîte",
+    "optionnel": false
+   },
+   {
+    "id": "tomates-concassees",
+    "quantite": "1 boîte",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "celeri-branche",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "coriandre",
+    "quantite": "1 bouquet",
+    "optionnel": false
+   },
+   {
+    "id": "persil",
+    "quantite": "1 bouquet",
+    "optionnel": false
+   },
+   {
+    "id": "gingembre-poudre",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "curcuma",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "cannelle",
+    "quantite": "1/2 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "vermicelles",
+    "quantite": "50 g",
+    "optionnel": false
+   },
+   {
+    "id": "farine",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "citron",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "huile-olive",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Faire revenir la viande en petits dés, l'oignon et le céleri hachés dans l'huile avec les épices.",
+   "Ajouter les lentilles rincées, les tomates, la moitié des herbes hachées et 2 L d'eau ; cuire 45 min.",
+   "Ajouter les pois chiches égouttés et les vermicelles, cuire 10 min.",
+   "Délayer la farine dans un peu d'eau et la verser en remuant pour épaissir la soupe.",
+   "Ajouter le reste des herbes et servir avec des quartiers de citron."
+  ]
+ },
+ {
+  "id": "tajine-d-agneau-aux-pruneaux",
+  "titre": "Tajine d'agneau aux pruneaux",
+  "categorie": "Plat",
+  "origine": "Méditerranée & Orient",
+  "temps": 120,
+  "difficulte": "moyenne",
+  "personnes": 6,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "agneau-epaule",
+    "quantite": "1,2 kg",
+    "optionnel": false
+   },
+   {
+    "id": "pruneaux",
+    "quantite": "250 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "miel",
+    "quantite": "2 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "cannelle",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "ras-el-hanout",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "amandes",
+    "quantite": "80 g",
+    "optionnel": true
+   },
+   {
+    "id": "sesame",
+    "quantite": "1 c. à s.",
+    "optionnel": true
+   },
+   {
+    "id": "huile-olive",
+    "quantite": "3 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Cocotte"
+  ],
+  "etapes": [
+   "Faire dorer la viande dans l'huile avec les oignons émincés et les épices.",
+   "Couvrir d'eau à mi-hauteur, saler, poivrer et laisser mijoter 1 h 30 à couvert.",
+   "Ajouter les pruneaux et le miel, cuire encore 20 min à découvert pour que la sauce réduise.",
+   "Faire griller les amandes à sec et les parsemer avec le sésame au moment de servir."
+  ]
+ },
+ {
+  "id": "tacos-au-boeuf",
+  "titre": "Tacos au bœuf",
+  "categorie": "Plat",
+  "origine": "Amériques",
+  "temps": 30,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": false,
+  "ingredients": [
+   {
+    "id": "tortillas",
+    "quantite": "8 (petites)",
+    "optionnel": false
+   },
+   {
+    "id": "boeuf-hache",
+    "quantite": "400 g",
+    "optionnel": false
+   },
+   {
+    "id": "oignon",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "cumin",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "paprika",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "tomate",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "salade",
+    "quantite": "1/4",
+    "optionnel": false
+   },
+   {
+    "id": "avocat",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "citron-vert",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "cheddar",
+    "quantite": "80 g",
+    "optionnel": true
+   },
+   {
+    "id": "creme-epaisse",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "coriandre",
+    "quantite": "",
+    "optionnel": true
+   },
+   {
+    "id": "huile-neutre",
+    "quantite": "1 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle"
+  ],
+  "etapes": [
+   "Faire revenir l'oignon haché, ajouter la viande et les épices, cuire 8 min. Saler.",
+   "Couper les tomates en dés, émincer la salade, écraser l'avocat avec le jus de citron vert.",
+   "Réchauffer les tortillas à sec dans la poêle.",
+   "Garnir de viande, tomates, salade, avocat, fromage, crème et coriandre."
+  ]
+ },
+ {
+  "id": "quesadillas-aux-haricots-et-fromage",
+  "titre": "Quesadillas aux haricots et fromage",
+  "categorie": "Plat",
+  "origine": "Amériques",
+  "temps": 20,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "tortillas",
+    "quantite": "8",
+    "optionnel": false
+   },
+   {
+    "id": "cheddar",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "haricots-rouges",
+    "quantite": "1 boîte",
+    "optionnel": false
+   },
+   {
+    "id": "poivron-rouge",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "oignon-rouge",
+    "quantite": "1/2",
+    "optionnel": false
+   },
+   {
+    "id": "mais",
+    "quantite": "1 petite boîte",
+    "optionnel": true
+   },
+   {
+    "id": "cumin",
+    "quantite": "1/2 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "creme-epaisse",
+    "quantite": "",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Poêle"
+  ],
+  "etapes": [
+   "Écraser grossièrement les haricots égouttés avec le cumin.",
+   "Étaler sur 4 tortillas, ajouter le poivron et l'oignon en petits dés, le maïs et le fromage râpé.",
+   "Couvrir avec les autres tortillas.",
+   "Cuire 3 min de chaque côté dans la poêle à sec, jusqu'à ce que le fromage fonde.",
+   "Couper en parts et servir avec de la crème."
+  ]
+ },
+ {
+  "id": "mac-and-cheese",
+  "titre": "Mac and cheese",
+  "categorie": "Plat",
+  "origine": "Amériques",
+  "temps": 35,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "macaronis",
+    "quantite": "300 g",
+    "optionnel": false
+   },
+   {
+    "id": "beurre",
+    "quantite": "30 g",
+    "optionnel": false
+   },
+   {
+    "id": "farine",
+    "quantite": "30 g",
+    "optionnel": false
+   },
+   {
+    "id": "lait",
+    "quantite": "50 cl",
+    "optionnel": false
+   },
+   {
+    "id": "cheddar",
+    "quantite": "150 g",
+    "optionnel": false
+   },
+   {
+    "id": "gruyere-rape",
+    "quantite": "50 g",
+    "optionnel": false
+   },
+   {
+    "id": "moutarde",
+    "quantite": "1 c. à c.",
+    "optionnel": true
+   },
+   {
+    "id": "chapelure",
+    "quantite": "2 c. à s.",
+    "optionnel": true
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Passoire",
+   "Fouet",
+   "Four",
+   "Plat à gratin"
+  ],
+  "etapes": [
+   "Préchauffer le four à 200 °C. Cuire les pâtes al dente et les égoutter.",
+   "Faire une béchamel : beurre fondu, farine, puis le lait en fouettant jusqu'à épaississement.",
+   "Hors du feu, ajouter le cheddar râpé et la moutarde, saler et poivrer.",
+   "Mélanger avec les pâtes, verser dans le plat, parsemer de gruyère et de chapelure.",
+   "Gratiner 15 min."
+  ]
+ },
+ {
+  "id": "patatas-bravas",
+  "titre": "Patatas bravas",
+  "categorie": "Accompagnement",
+  "origine": "Espagnole",
+  "temps": 45,
+  "difficulte": "facile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "pomme-de-terre",
+    "quantite": "800 g",
+    "optionnel": false
+   },
+   {
+    "id": "huile-olive",
+    "quantite": "4 c. à s.",
+    "optionnel": false
+   },
+   {
+    "id": "paprika-fume",
+    "quantite": "1 c. à c.",
+    "optionnel": false
+   },
+   {
+    "id": "coulis-tomate",
+    "quantite": "20 cl",
+    "optionnel": false
+   },
+   {
+    "id": "ail",
+    "quantite": "1 gousse",
+    "optionnel": false
+   },
+   {
+    "id": "piment",
+    "quantite": "1 pincée",
+    "optionnel": true
+   },
+   {
+    "id": "mayonnaise",
+    "quantite": "3 c. à s.",
+    "optionnel": true
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Four",
+   "Plaque à pâtisserie",
+   "Plaques de cuisson",
+   "Casserole"
+  ],
+  "etapes": [
+   "Préchauffer le four à 220 °C.",
+   "Couper les pommes de terre en cubes, les mélanger avec 3 c. à s. d'huile et du sel, et les rôtir 35 min sur la plaque.",
+   "Faire chauffer le coulis avec l'ail, le paprika fumé, le piment et le reste d'huile, 10 min.",
+   "Servir les pommes de terre nappées de sauce, avec un peu de mayonnaise à l'ail si vous aimez."
+  ]
+ },
+ {
+  "id": "souffle-au-fromage",
+  "titre": "Soufflé au fromage",
+  "categorie": "Plat",
+  "origine": "Française",
+  "temps": 50,
+  "difficulte": "difficile",
+  "personnes": 4,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "beurre",
+    "quantite": "50 g",
+    "optionnel": false
+   },
+   {
+    "id": "farine",
+    "quantite": "40 g",
+    "optionnel": false
+   },
+   {
+    "id": "lait",
+    "quantite": "30 cl",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "4",
+    "optionnel": false
+   },
+   {
+    "id": "comte",
+    "quantite": "100 g râpé",
+    "optionnel": false
+   },
+   {
+    "id": "muscade",
+    "quantite": "1 pincée",
+    "optionnel": false
+   },
+   {
+    "id": "sel",
+    "quantite": "",
+    "optionnel": false
+   },
+   {
+    "id": "poivre",
+    "quantite": "",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Plaques de cuisson",
+   "Casserole",
+   "Fouet",
+   "Batteur électrique",
+   "Four",
+   "Moule à gâteau"
+  ],
+  "etapes": [
+   "Préchauffer le four à 200 °C, beurrer généreusement le moule.",
+   "Faire une béchamel épaisse avec le beurre, la farine et le lait.",
+   "Hors du feu, ajouter les jaunes d'œufs un à un, le fromage, la muscade, le sel et le poivre.",
+   "Monter les blancs en neige ferme et les incorporer délicatement en trois fois.",
+   "Verser dans le moule et cuire 25 min sans ouvrir le four. Servir aussitôt."
+  ]
+ },
+ {
+  "id": "tarte-au-chocolat",
+  "titre": "Tarte au chocolat",
+  "categorie": "Dessert",
+  "origine": "Française",
+  "temps": 45,
+  "difficulte": "facile",
+  "personnes": 8,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "pate-sablee",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "chocolat-noir",
+    "quantite": "200 g",
+    "optionnel": false
+   },
+   {
+    "id": "creme-liquide",
+    "quantite": "20 cl",
+    "optionnel": false
+   },
+   {
+    "id": "lait",
+    "quantite": "10 cl",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "30 g",
+    "optionnel": false
+   }
+  ],
+  "ustensiles": [
+   "Four",
+   "Moule à tarte",
+   "Plaques de cuisson",
+   "Casserole"
+  ],
+  "etapes": [
+   "Préchauffer le four à 180 °C, garnir le moule avec la pâte, la piquer et la cuire à blanc 15 min.",
+   "Faire chauffer la crème et le lait, verser sur le chocolat en morceaux et mélanger.",
+   "Ajouter les œufs battus avec le sucre.",
+   "Verser sur le fond de tarte et cuire 15 min à 150 °C : le centre doit rester tremblotant.",
+   "Laisser refroidir avant de servir."
+  ]
+ },
+ {
+  "id": "tarte-bourdaloue-poires-amandine",
+  "titre": "Tarte Bourdaloue (poires amandine)",
+  "categorie": "Dessert",
+  "origine": "Française",
+  "temps": 60,
+  "difficulte": "moyenne",
+  "personnes": 8,
+  "vegetarien": true,
+  "ingredients": [
+   {
+    "id": "pate-sablee",
+    "quantite": "1",
+    "optionnel": false
+   },
+   {
+    "id": "poire",
+    "quantite": "4 (ou au sirop)",
+    "optionnel": false
+   },
+   {
+    "id": "beurre",
+    "quantite": "100 g (mou)",
+    "optionnel": false
+   },
+   {
+    "id": "sucre",
+    "quantite": "100 g",
+    "optionnel": false
+   },
+   {
+    "id": "amandes-poudre",
+    "quantite": "100 g",
+    "optionnel": false
+   },
+   {
+    "id": "oeuf",
+    "quantite": "2",
+    "optionnel": false
+   },
+   {
+    "id": "amandes-effilees",
+    "quantite": "2 c. à s.",
+    "optionnel": true
+   }
+  ],
+  "ustensiles": [
+   "Four",
+   "Moule à tarte",
+   "Fouet"
+  ],
+  "etapes": [
+   "Préchauffer le four à 180 °C et garnir le moule avec la pâte.",
+   "Fouetter le beurre mou avec le sucre, puis ajouter la poudre d'amandes et les œufs.",
+   "Étaler cette crème sur le fond de tarte.",
+   "Disposer les poires épluchées et coupées en lamelles en rosace, parsemer d'amandes effilées.",
+   "Cuire 35 à 40 min."
   ]
  }
 ]

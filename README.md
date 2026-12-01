@@ -20,8 +20,8 @@ On propose des recettes, les autres membres les valident, et l'appli vous dit ce
 | `sw.js` | Le « service worker » : permet d'ouvrir l'appli sans réseau |
 | `version.js` | Le numéro de version du site, affiché tout en bas de l'appli |
 | `css/style.css` | L'apparence |
-| `data/ingredients.json` | Le référentiel d'ingrédients (~530), avec leur catégorie, l'indication « basique » et parfois une équivalence (`remplace`) |
-| `data/recettes.json` | Le catalogue de 150 recettes de l'onglet « Idées » |
+| `data/ingredients.json` | Le référentiel d'ingrédients (~550), avec leur catégorie, l'indication « basique » et parfois une équivalence (`remplace`) |
+| `data/recettes.json` | Le catalogue de 225 recettes de l'onglet « Idées », de France et du monde (dont 59 asiatiques) |
 | `js/` | Le code de l'appli (un fichier par partie) |
 | `icons/` | Les icônes de l'appli |
 | `.nojekyll` | Fichier vide qui dit à GitHub Pages de servir les fichiers tels quels |
@@ -135,7 +135,7 @@ Ton dossier est déjà relié au dépôt GitHub `Aleksulfer/NosCuisines`.
 
   L'interrupteur **Faisable maintenant** ne garde que ce qu'on peut cuisiner tout de suite. Le bouton **🍳 J'ai cuisiné ça** note la date (« Cuisinée il y a 5 jours »).
 - **👥 Chacun sa cuisine** : chaque membre a son propre garde-manger et ses propres ustensiles. Partout, une **pastille ronde par personne** (sa couleur et son initiale) indique qui a quoi : pleine, la personne en a chez elle ; en pointillés, elle n'en a pas. Toucher une pastille change pour cette personne. En haut de « On fait quoi ? » et « Idées », le choix **Faisable chez : moi / Léa / … / tout en commun** décide de la cuisine utilisée pour les badges et les ingrédients à acheter.
-- **💡 Idées** : 150 recettes du catalogue, classées en trois groupes :
+- **💡 Idées** : 225 recettes du catalogue (cuisine française, asiatique, italienne…, avec un filtre « Cuisine »), classées en trois groupes :
   - ✅ *Faisable maintenant* : il ne manque rien ;
   - 🛒 *Il manque 1 ou 2 ingrédients* : l'appli affiche lesquels ;
   - 📋 *Les autres idées*.

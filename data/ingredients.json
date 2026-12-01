@@ -443,6 +443,15 @@
   ]
  },
  {
+  "id": "radis-daikon",
+  "nom": "Radis blanc (daikon)",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "daikon"
+  ]
+ },
+ {
   "id": "champignon",
   "nom": "Champignons de Paris",
   "categorie": "Légumes",
@@ -911,6 +920,12 @@
  {
   "id": "chair-saucisse",
   "nom": "Chair à saucisse",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "porc-hache",
+  "nom": "Porc haché",
   "categorie": "Viandes & volailles",
   "basique": false
  },
@@ -1549,6 +1564,28 @@
   "basique": false
  },
  {
+  "id": "feuilles-gyoza",
+  "nom": "Feuilles à raviolis (gyoza, wonton)",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "alias": [
+   "gyoza",
+   "wonton"
+  ]
+ },
+ {
+  "id": "kimchi",
+  "nom": "Kimchi",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "ghee",
+  "nom": "Ghee (beurre clarifié)",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
   "id": "gruyere-rape",
   "nom": "Gruyère râpé",
   "categorie": "Fromages",
@@ -1790,6 +1827,12 @@
   "basique": false
  },
  {
+  "id": "paneer",
+  "nom": "Paneer",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
   "id": "spaghetti",
   "nom": "Spaghetti",
   "categorie": "Pâtes, riz & céréales",
@@ -1888,6 +1931,39 @@
   "nom": "Nouilles de riz",
   "categorie": "Pâtes, riz & céréales",
   "basique": false
+ },
+ {
+  "id": "nouilles-udon",
+  "nom": "Nouilles udon",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "nouilles"
+ },
+ {
+  "id": "nouilles-soba",
+  "nom": "Nouilles soba",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "nouilles-ramen",
+  "nom": "Nouilles ramen",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "nouilles"
+ },
+ {
+  "id": "riz-gluant",
+  "nom": "Riz gluant",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "riz-sushi",
+  "nom": "Riz à sushi",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "riz"
  },
  {
   "id": "riz",
@@ -2324,9 +2400,12 @@
  },
  {
   "id": "pate-curry",
-  "nom": "Pâte de curry",
+  "nom": "Pâte de curry (rouge, verte ou jaune)",
   "categorie": "Huiles, sauces & condiments",
-  "basique": false
+  "basique": false,
+  "alias": [
+   "pate de curry"
+  ]
  },
  {
   "id": "tahini",
@@ -2354,6 +2433,57 @@
   "nom": "Mirin",
   "categorie": "Huiles, sauces & condiments",
   "basique": false
+ },
+ {
+  "id": "sauce-hoisin",
+  "nom": "Sauce hoisin",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "sauce-sweet-chili",
+  "nom": "Sauce chili douce (sweet chili)",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false,
+  "alias": [
+   "sweet chili"
+  ]
+ },
+ {
+  "id": "gochujang",
+  "nom": "Gochujang (piment coréen)",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "sambal",
+  "nom": "Sambal oelek",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "kecap-manis",
+  "nom": "Sauce soja sucrée (kecap manis)",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false,
+  "alias": [
+   "kecap manis"
+  ]
+ },
+ {
+  "id": "wasabi",
+  "nom": "Wasabi",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "pate-tamarin",
+  "nom": "Pâte de tamarin",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false,
+  "alias": [
+   "tamarin"
+  ]
  },
  {
   "id": "bouillon-volaille",
@@ -2423,6 +2553,37 @@
   "alias": [
    "nachos"
   ]
+ },
+ {
+  "id": "galettes-riz",
+  "nom": "Galettes de riz (feuilles de riz)",
+  "categorie": "Épicerie salée",
+  "basique": false,
+  "alias": [
+   "feuilles de riz",
+   "galette de riz"
+  ]
+ },
+ {
+  "id": "dashi",
+  "nom": "Dashi (bouillon japonais)",
+  "categorie": "Épicerie salée",
+  "basique": false
+ },
+ {
+  "id": "algues-wakame",
+  "nom": "Algues wakame",
+  "categorie": "Épicerie salée",
+  "basique": false,
+  "alias": [
+   "wakame"
+  ]
+ },
+ {
+  "id": "gingembre-marine",
+  "nom": "Gingembre mariné",
+  "categorie": "Épicerie salée",
+  "basique": false
  },
  {
   "id": "amandes",
@@ -2990,6 +3151,28 @@
   ]
  },
  {
+  "id": "feuilles-kaffir",
+  "nom": "Feuilles de citron kaffir",
+  "categorie": "Herbes aromatiques",
+  "basique": false,
+  "alias": [
+   "kaffir"
+  ]
+ },
+ {
+  "id": "basilic-thai",
+  "nom": "Basilic thaï",
+  "categorie": "Herbes aromatiques",
+  "basique": false,
+  "remplace": "basilic"
+ },
+ {
+  "id": "galanga",
+  "nom": "Galanga",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
   "id": "sel",
   "nom": "Sel",
   "categorie": "Épices",
@@ -3424,6 +3607,16 @@
   "nom": "Rhum",
   "categorie": "Boissons",
   "basique": false
+ },
+ {
+  "id": "sake",
+  "nom": "Saké (ou vin de riz)",
+  "categorie": "Boissons",
+  "basique": false,
+  "alias": [
+   "vin de riz",
+   "shaoxing"
+  ]
  },
  {
   "id": "calvados",

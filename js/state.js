@@ -20,6 +20,19 @@ export const monPrenom = () =>
 export const prenomDe = (uid) =>
   uid === moi() ? "Toi" : (state.foyer?.prenoms?.[uid] || "L'autre");
 
-export const autreMembre = () => (state.foyer?.membres || []).find((u) => u !== moi());
+// Nombre maximum de personnes dans un foyer.
+// ⚠️ Si tu le changes, change aussi le chiffre dans firestore.rules et republie les règles.
+export const MAX_MEMBRES = 3;
+
+export const autresMembres = () => (state.foyer?.membres || []).filter((u) => u !== moi());
+export const autreMembre = () => autresMembres()[0];
+
+// « Tom », « Tom et Léa », « Tom, Léa et Sam » — ou « les autres » s'il n'y a encore personne
+export function nomsAutres() {
+  const noms = autresMembres().map((u) => state.foyer?.prenoms?.[u] || "?");
+  if (!noms.length) return "les autres";
+  if (noms.length === 1) return noms[0];
+  return `${noms.slice(0, -1).join(", ")} et ${noms[noms.length - 1]}`;
+}
 
 export const refFoyer = () => doc(db, "foyers", state.foyerId);

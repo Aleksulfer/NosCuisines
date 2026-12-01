@@ -1,6 +1,6 @@
 // Service worker : garde une copie des fichiers de l'appli pour qu'elle s'ouvre même sans réseau.
 // 👉 Quand tu modifies l'appli, change le numéro de VERSION pour que les téléphones se mettent à jour.
-const VERSION = "noscuisines-v4";
+const VERSION = "noscuisines-v6";
 
 const FICHIERS = [
   "./",

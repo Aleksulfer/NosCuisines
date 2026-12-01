@@ -1,7 +1,7 @@
 {
   "name": "NosCuisines",
   "short_name": "NosCuisines",
-  "description": "Les recettes de votre foyer, à deux.",
+  "description": "Les recettes de votre foyer, ensemble.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",

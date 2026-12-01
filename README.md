@@ -1,7 +1,7 @@
 # 🍲 NosCuisines
 
-L'appli de recettes de votre foyer, pour deux.
-On propose des recettes, l'autre les valide, et l'appli vous dit ce que vous pouvez cuisiner **maintenant** avec ce que vous avez.
+L'appli de recettes de votre foyer (jusqu'à 3 personnes).
+On propose des recettes, les autres membres les valident, et l'appli vous dit ce que vous pouvez cuisiner **maintenant** avec ce que vous avez.
 
 - Fonctionne sur **Android** (Chrome) et sur **iPhone** (Safari), et s'installe comme une vraie appli.
 - Les données sont dans **Firebase** (Firestore + connexion par e-mail).
@@ -42,7 +42,7 @@ Ta base est en « mode production » : **tout est interdit tant que tu n'as pas 
 - chacun ne voit que **sa** fiche personnelle ;
 - seuls les **membres d'un foyer** voient ses recettes, son garde-manger et ses ustensiles ;
 - personne ne peut **lister** les foyers, donc personne ne peut découvrir le code des autres ;
-- pour rejoindre un foyer, il faut connaître son code, et un foyer accepte **2 membres maximum**.
+- pour rejoindre un foyer, il faut connaître son code, et un foyer accepte **3 membres maximum**.
 
 ---
 
@@ -116,16 +116,16 @@ Ton dossier est déjà relié au dépôt GitHub `Aleksulfer/NosCuisines`.
 
 ---
 
-## Étape 6 — Première utilisation à deux
+## Étape 6 — Première utilisation ensemble
 
 1. **La première personne** crée son compte (prénom, e-mail, mot de passe), puis appuie sur **Créer notre foyer**.
-2. Un **code à 6 caractères** s'affiche (par ex. `K7P2QX`). Appuie sur **📤 Partager** pour l'envoyer à l'autre.
+2. Un **code à 6 caractères** s'affiche (par ex. `K7P2QX`). Appuie sur **📤 Partager** pour l'envoyer aux autres membres.
 3. Elle coche les **ustensiles** de la cuisine, puis appuie sur **C'est parti !**
-4. **La deuxième personne** crée son compte, tape le code dans **On t'a donné un code ?**, puis **Rejoindre le foyer**.
-5. Vous êtes maintenant ensemble : tout ce que l'un fait apparaît immédiatement chez l'autre.
+4. **Chaque autre personne** (2 au maximum) crée son compte, tape le code dans **On t'a donné un code ?**, puis **Rejoindre le foyer**.
+5. Vous êtes maintenant ensemble : tout ce que l'un fait apparaît immédiatement chez les autres.
 
 ### Comment ça marche ensuite
-- **📝 Propositions** : « ＋ Proposer une recette ». L'autre reçoit une pastille rouge, ouvre la recette et choisit **Valider**, **Demander des changements** (en cochant les ingrédients qu'il ou elle ne veut pas, avec un commentaire) ou **Refuser**. L'auteur peut alors **modifier et reproposer**.
+- **📝 Propositions** : « ＋ Proposer une recette ». Les autres reçoivent une pastille rouge. Le premier qui ouvre la recette choisit **Valider**, **Demander des changements** (en cochant les ingrédients qu'il ou elle ne veut pas, avec un commentaire) ou **Refuser**. L'auteur peut alors **modifier et reproposer**.
 - **🍽️ On fait quoi ?** : les recettes validées, avec des badges :
   - ✅ *Faisable maintenant*
   - 🔧 *Ustensile manquant*
@@ -138,7 +138,7 @@ Ton dossier est déjà relié au dépôt GitHub `Aleksulfer/NosCuisines`.
   - 🛒 *Il manque 1 ou 2 ingrédients* : l'appli affiche lesquels ;
   - 📋 *Les autres idées*.
 
-  Les recettes qui demandent un ustensile que vous n'avez pas sont masquées, sauf si tu coches « Afficher aussi… ». Les filtres permettent de choisir la catégorie, le temps maximum ou seulement les recettes végétariennes. Dans une recette, **📨 Proposer à l'autre** l'envoie dans les Propositions, et **🛒 Ajouter les manquants** les met sur la liste de courses.
+  Les recettes qui demandent un ustensile que vous n'avez pas sont masquées, sauf si tu coches « Afficher aussi… ». Les filtres permettent de choisir la catégorie, le temps maximum ou seulement les recettes végétariennes. Dans une recette, **📨 Proposer** l'envoie dans les Propositions, et **🛒 Ajouter les manquants** les met sur la liste de courses.
 - **🥕 Garde-manger** :
   - en haut, la **liste de courses** : touche ✓ quand c'est acheté, l'ingrédient passe dans le garde-manger ;
   - pour ajouter un ingrédient, tape son nom et choisis dans les suggestions, ou parcours les catégories ;
@@ -147,6 +147,14 @@ Ton dossier est déjà relié au dépôt GitHub `Aleksulfer/NosCuisines`.
 - **👤 Profil** : tes ingrédients « je n'aime pas », le code du foyer, la déconnexion.
 
 L'appli marche aussi **hors ligne**. Les changements faits sans réseau sont envoyés automatiquement quand la connexion revient.
+
+---
+
+## 👥 Changer le nombre maximum de personnes
+
+Le maximum est de 3 personnes. Pour le changer, il faut modifier **deux** endroits avec le même chiffre :
+1. `js/state.js` : la ligne `export const MAX_MEMBRES = 3;`
+2. `firestore.rules` : la ligne `&& resource.data.membres.size() < 3`, puis **republier les règles** dans la console Firebase (comme à l'étape 1).
 
 ---
 
@@ -179,7 +187,7 @@ Le catalogue est un simple fichier texte, et non une base de données. Tu peux l
 | Problème | Solution |
 |---|---|
 | « Impossible de créer le foyer » ou rien ne s'enregistre | Les règles Firestore ne sont pas publiées (étape 1). |
-| « Code introuvable, ou ce foyer a déjà deux membres » | Vérifie le code. Il ne contient jamais les caractères O, 0, I ou 1, pour éviter les confusions. |
+| « Code introuvable, ou ce foyer est déjà complet » | Vérifie le code. Il ne contient jamais les caractères O, 0, I ou 1, pour éviter les confusions. |
 | Page blanche en local | Utilise Live Server avec `localhost`, pas un double-clic sur le fichier. |
 | Page 404 sur GitHub Pages | Attends 2 minutes ; vérifie que `index.html` est bien à la racine du dépôt et que Pages utilise la branche `main` / `(root)`. |
 | L'appli ne se met pas à jour | Change la VERSION dans `sw.js`, puis ferme et rouvre l'appli. |

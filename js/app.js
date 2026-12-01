@@ -2,7 +2,7 @@
 // 1. écoute qui est connecté,
 // 2. écoute en temps réel (onSnapshot) la fiche de l'utilisateur, son foyer et les recettes,
 // 3. affiche le bon écran et le bon onglet.
-import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import { doc, collection, onSnapshot, updateDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { auth, db } from "./firebase.js";
 import { state, moi, refFoyer } from "./state.js";
@@ -16,6 +16,40 @@ import * as GardeManger from "./garde-manger.js";
 import * as Profil from "./profil.js";
 import * as Recettes from "./recettes.js";
 
+// ---------- Surveillance du chargement ----------
+// Si l'écran « Chargement… » dure trop longtemps, on explique où ça bloque au lieu d'attendre sans fin.
+window.__noscuisinesDemarree = true;
+const ETAPES = {
+  catalogue: "chargement du catalogue de recettes",
+  connexion: "vérification de la connexion au compte",
+  profil: "lecture de ton profil dans Firebase",
+  foyer: "lecture du foyer dans Firebase"
+};
+let etapeChargement = "catalogue";
+let minuteurChargement = null;
+
+function surveillerChargement(etape) {
+  etapeChargement = etape;
+  clearTimeout(minuteurChargement);
+  minuteurChargement = setTimeout(afficherAideChargement, 12000);
+}
+
+function afficherAideChargement() {
+  if (document.getElementById("ecran-chargement").hidden) return;
+  const zone = document.querySelector("#ecran-chargement .chargement");
+  zone.innerHTML = `
+    <img src="icons/icon-192.png" alt="">
+    <p><strong>Le chargement est anormalement long.</strong></p>
+    <p class="aide">Étape bloquée : ${ETAPES[etapeChargement] || etapeChargement}.</p>
+    <p class="aide">${navigator.onLine ? "" : "📵 Tu sembles hors ligne. "}Vérifie ta connexion internet.
+      Un bloqueur de publicités ou de traqueurs peut aussi empêcher l'accès à Firebase : essaie de le désactiver pour ce site.</p>
+    <button type="button" class="btn btn-principal" id="chargement-reessayer">Réessayer</button>
+    ${state.user ? `<button type="button" class="btn-lien" id="chargement-deco">Se déconnecter</button>` : ""}`;
+  zone.querySelector("#chargement-reessayer").addEventListener("click", () => location.reload());
+  zone.querySelector("#chargement-deco")?.addEventListener("click", () => signOut(auth).then(() => location.reload()));
+}
+surveillerChargement("catalogue");
+
 // ---------- Catalogue et référentiel d'ingrédients (fichiers du dossier data/) ----------
 // On les charge avant tout le reste, car ils servent à comparer les recettes au garde-manger.
 try {
@@ -26,6 +60,7 @@ try {
 } catch (e) {
   console.error("Référentiel non chargé", e);
 }
+surveillerChargement("connexion");
 
 // ---------- Onglets ----------
 const ONGLETS = {
@@ -80,6 +115,9 @@ function afficherEcran(nom) {
   for (const e of ECRANS) document.getElementById(`ecran-${e}`).hidden = e !== nom;
   const el = document.getElementById(`ecran-${nom}`);
   window.scrollTo(0, 0);
+  if (nom === "chargement") {
+    el.querySelector(".chargement").innerHTML = `<img src="icons/icon-192.png" alt=""><p>Chargement…</p>`;
+  }
   if (nom === "auth") Auth.mount(el);
   if (nom === "foyer") Foyer.mountChoix(el);
   if (nom === "mise-en-route") Foyer.mountMiseEnRoute(el);
@@ -113,6 +151,7 @@ function arreterFoyer() {
 function ecouterFoyer(foyerId) {
   state.foyerId = foyerId;
   afficherEcran("chargement");
+  surveillerChargement("foyer");
 
   ecoutesFoyer.push(onSnapshot(doc(db, "foyers", foyerId), (snap) => {
     if (!snap.exists()) {
@@ -165,6 +204,7 @@ onAuthStateChanged(auth, (user) => {
 
   if (!user) { afficherEcran("auth"); return; }
   afficherEcran("chargement");
+  surveillerChargement("profil");
 
   ecoutesUser.push(onSnapshot(doc(db, "users", user.uid), (snap) => {
     state.profil = snap.exists() ? snap.data() : null;

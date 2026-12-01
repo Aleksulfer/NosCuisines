@@ -27,7 +27,7 @@ export function mount(el) {
     <div class="accueil">
       <img class="logo" src="icons/icon-192.png" alt="">
       <h1>NosCuisines</h1>
-      <p class="sous-titre">Les recettes de votre foyer, à deux.</p>
+      <p class="sous-titre">Les recettes de votre foyer, ensemble.</p>
 
       <div class="segments" role="tablist">
         <button type="button" data-mode="connexion" class="actif">Se connecter</button>

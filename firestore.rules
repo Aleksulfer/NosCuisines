@@ -44,11 +44,12 @@ service cloud.firestore {
           && request.resource.data.membres == resource.data.membres
         )
         ||
-        // Cas 2 : quelqu'un qui connaît le code s'ajoute LUI-MÊME (2 membres maximum),
+        // Cas 2 : quelqu'un qui connaît le code s'ajoute LUI-MÊME (3 membres maximum),
         // et ne modifie rien d'autre que son prénom et sa liste « je n'aime pas ».
+        // (Le 3 doit correspondre à MAX_MEMBRES dans js/state.js.)
         (
           !(request.auth.uid in resource.data.membres)
-          && resource.data.membres.size() < 2
+          && resource.data.membres.size() < 3
           && request.resource.data.membres == resource.data.membres.concat([request.auth.uid])
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['membres', 'prenoms', 'nAimePas'])
           && request.resource.data.prenoms.diff(resource.data.prenoms).affectedKeys().hasOnly([request.auth.uid])

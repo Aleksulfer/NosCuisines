@@ -199,7 +199,7 @@ export function updatePropositions() {
   let html = "";
   if (!autreMembre()) {
     html += `<div class="carte info">
-      <p><strong>Tu es seul·e dans le foyer pour l'instant.</strong> Envoie ce code à l'autre pour qu'il ou elle puisse valider tes recettes :</p>
+      <p><strong>Tu es seul·e dans le foyer pour l'instant.</strong> Envoie ce code aux autres membres pour qu'ils puissent valider tes recettes :</p>
       ${htmlCode(state.foyerId)}</div>`;
   }
   html += section("👀 À toi de donner ton avis", "Touche une recette pour la valider, demander des changements ou la refuser.", aValider, { statut: false });

@@ -1,6 +1,6 @@
 // Onglet « Profil » : mes ingrédients non aimés, le code du foyer, la déconnexion.
 import { updateDoc, arrayUnion, arrayRemove } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-import { state, moi, monPrenom, autreMembre, refFoyer } from "./state.js";
+import { state, moi, monPrenom, autresMembres, refFoyer, MAX_MEMBRES } from "./state.js";
 import { esc, memeNom, sansDoublons, htmlCode, sauver, toast } from "./utils.js";
 import { deconnexion } from "./auth.js";
 
@@ -69,22 +69,25 @@ export function update() {
         <button type="button" class="chip-x" data-retirer="${esc(n)}" aria-label="Retirer ${esc(n)}">✕</button></span>`).join("")
     : `<p class="vide">Rien pour l'instant.</p>`;
 
-  const autre = autreMembre();
-  const blocAutre = racine.querySelector("#pf-autre");
-  if (autre) {
-    const prenom = state.foyer.prenoms?.[autre] || "L'autre";
-    const sesNon = state.foyer.nAimePas?.[autre] || [];
-    blocAutre.hidden = false;
-    blocAutre.innerHTML = `<h2>${esc(prenom)} n'aime pas</h2>
+  // Ce que les autres membres n'aiment pas (un bloc par personne)
+  const autres = autresMembres();
+  const blocAutres = racine.querySelector("#pf-autre");
+  blocAutres.hidden = autres.length === 0;
+  blocAutres.innerHTML = autres.map((uid) => {
+    const prenom = state.foyer.prenoms?.[uid] || "?";
+    const sesNon = state.foyer.nAimePas?.[uid] || [];
+    return `<h2>${esc(prenom)} n'aime pas</h2>
       <div class="chips">${sesNon.length
         ? sesNon.map((n) => `<span class="chip chip-refus">${esc(n)}</span>`).join("")
         : `<p class="vide">Rien pour l'instant.</p>`}</div>`;
-  } else {
-    blocAutre.hidden = true;
-  }
+  }).join("");
 
+  const nb = (state.foyer.membres || []).length;
+  const places = MAX_MEMBRES - nb;
   racine.querySelector("#pf-membres").innerHTML = (state.foyer.membres || [])
     .map((uid) => `<p>👤 ${esc(state.foyer.prenoms?.[uid] || "?")}${uid === moi() ? " (toi)" : ""}</p>`)
-    .join("") + (autre ? "" : `<p class="aide">En attente du deuxième membre… Envoie-lui le code !</p>`);
+    .join("") + `<p class="aide">${places > 0
+      ? `Encore ${places} place${places > 1 ? "s" : ""} : envoie le code pour inviter quelqu'un.`
+      : `Le foyer est complet (${MAX_MEMBRES} personnes maximum).`}</p>`;
   racine.querySelector("#pf-code").innerHTML = htmlCode(state.foyerId);
 }

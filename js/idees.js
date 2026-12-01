@@ -1,7 +1,7 @@
 // Onglet « Idées » : le catalogue de recettes, trié selon nos ustensiles et notre garde-manger.
 import { collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { db } from "./firebase.js";
-import { state, moi, prenomDe, autreMembre } from "./state.js";
+import { state, moi, prenomDe, nomsAutres } from "./state.js";
 import { ref } from "./referentiel.js";
 import { analyserRecette } from "./analyse.js";
 import { ajouterAuxCourses } from "./courses.js";
@@ -172,8 +172,7 @@ function ouvrirIdee(id) {
   if (!r) return;
   const a = analyserRecette(r, state.foyer);
   const existante = recetteExistante(r.id);
-  const autre = autreMembre();
-  const nomAutre = autre ? (state.foyer.prenoms?.[autre] || "l'autre") : "l'autre";
+  const nomAutre = nomsAutres(); // « Tom », « Tom et Léa »…
 
   const ustensilesHtml = r.ustensiles.map((u) =>
     `<span class="chip ${a.ustensilesManquants.includes(u) ? "chip-manquant" : ""}">${esc(u)}</span>`).join("");

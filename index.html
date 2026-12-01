@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>NosCuisines</title>
-  <meta name="description" content="Les recettes de votre foyer, à deux.">
+  <meta name="description" content="Les recettes de votre foyer, ensemble.">
   <meta name="theme-color" content="#E07A3F">
 
   <!-- PWA -->
@@ -50,6 +50,17 @@
   <div id="modal" hidden></div>
   <div id="toast" role="status" aria-live="polite"></div>
 
+  <!-- Filet de sécurité : si le code de l'appli n'a pas pu démarrer du tout, on l'explique -->
+  <script>
+    setTimeout(function () {
+      if (window.__noscuisinesDemarree) return;
+      var z = document.querySelector("#ecran-chargement .chargement");
+      if (z) z.innerHTML = "<p><strong>L'appli n'a pas pu démarrer.</strong></p>" +
+        "<p class='aide'>Vérifie ta connexion internet, désactive un éventuel bloqueur de publicités pour ce site, " +
+        "et mets ton navigateur à jour (iPhone : iOS 15 minimum).</p>" +
+        "<button class='btn btn-principal' onclick='location.reload()'>Réessayer</button>";
+    }, 15000);
+  </script>
   <noscript>NosCuisines a besoin de JavaScript pour fonctionner.</noscript>
 </body>
 </html>

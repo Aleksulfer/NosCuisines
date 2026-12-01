@@ -3,7 +3,7 @@ import {
   doc, setDoc, updateDoc, arrayUnion, serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { db } from "./firebase.js";
-import { state, moi, monPrenom, refFoyer } from "./state.js";
+import { state, moi, monPrenom, refFoyer, MAX_MEMBRES } from "./state.js";
 import { genererCode, htmlCode, sauver } from "./utils.js";
 import { deconnexion } from "./auth.js";
 import * as Cuisine from "./cuisine.js";
@@ -17,11 +17,11 @@ export function mountChoix(el) {
     <div class="accueil">
       <img class="logo" src="icons/icon-192.png" alt="">
       <h1>Bonjour <span id="foyer-prenom"></span> 👋</h1>
-      <p class="sous-titre">Pour commencer, il vous faut un <strong>foyer</strong> : c'est l'espace que vous partagez à deux.</p>
+      <p class="sous-titre">Pour commencer, il vous faut un <strong>foyer</strong> : c'est l'espace que vous partagez à la maison.</p>
 
       <div class="carte">
         <h2>C'est toi qui commences ?</h2>
-        <p class="aide">Crée le foyer, puis envoie le code à l'autre.</p>
+        <p class="aide">Crée le foyer, puis envoie le code aux autres membres.</p>
         <button class="btn btn-principal btn-large" id="btn-creer">Créer notre foyer</button>
       </div>
 
@@ -70,7 +70,7 @@ export function mountChoix(el) {
       console.error(err);
       afficherErreur(
         err.code === "permission-denied" || err.code === "not-found"
-          ? "Code introuvable, ou ce foyer a déjà deux membres."
+          ? `Code introuvable, ou ce foyer est déjà complet (${MAX_MEMBRES} personnes maximum).`
           : "Impossible de rejoindre le foyer. Vérifie ta connexion internet."
       );
       bouton.disabled = false;
@@ -132,7 +132,7 @@ export function mountMiseEnRoute(el) {
       <h1>Bienvenue dans votre cuisine ! 🍳</h1>
       <div class="carte">
         <h2>Le code de votre foyer</h2>
-        <p class="aide">Envoie-le à l'autre pour qu'il ou elle vous rejoigne.</p>
+        <p class="aide">Envoie-le aux personnes qui partagent ta cuisine (${MAX_MEMBRES} personnes maximum dans le foyer).</p>
         ${htmlCode(state.foyerId)}
       </div>
       <h2>Quels ustensiles avez-vous ?</h2>

@@ -4,7 +4,7 @@
 // - fiche détaillée d'une recette + avis (valider / demander des changements / refuser)
 // - formulaire pour proposer ou modifier une recette
 import {
-  collection, doc, addDoc, updateDoc, deleteDoc, serverTimestamp, deleteField, increment
+  collection, doc, addDoc, updateDoc, deleteDoc, serverTimestamp, deleteField, increment, arrayUnion
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { db } from "./firebase.js";
 import { state, moi, prenomDe, autreMembre } from "./state.js";
@@ -14,7 +14,7 @@ import {
 } from "./utils.js";
 import { analyserRecette } from "./analyse.js";
 import { resoudre } from "./referentiel.js";
-import { ajouterAuxCourses, ajouterManquantsDe } from "./courses.js";
+import { ajouterAuxCourses, ajouterManquantsDe, retirerCoursesDeRecette } from "./courses.js";
 import { brancherFiche } from "./fiche.js";
 
 const colRecettes = () => collection(db, "foyers", state.foyerId, "recettes");
@@ -328,13 +328,21 @@ export function ouvrirDetail(id) {
       toast("Coche un ingrédient ou écris un commentaire pour expliquer quoi changer.");
       return;
     }
-    sauver(updateDoc(refRecette(r.id), {
+    const modif = {
       statut: action,
       avis: { parId: me, decision: action, ingredientsRefuses: refus, commentaire, date: serverTimestamp() },
       modifieLe: serverTimestamp()
-    }));
+    };
+    // Refus : on retire de la liste de courses ce que cette recette y avait ajouté (si plus utile ailleurs)
+    let texteCourses = "";
+    if (action === "refusee") {
+      const n = retirerCoursesDeRecette(recetteAJour());
+      if (n) texteCourses = ` · 🛒 ${n} ingrédient${n > 1 ? "s retirés" : " retiré"} des courses`;
+      modif.coursesAjoutees = deleteField();
+    }
+    sauver(updateDoc(refRecette(r.id), modif));
     fermerModal();
-    toast({ validee: "Recette validée ! 🎉", a_revoir: "Demande envoyée ✏️", refusee: "Recette refusée" }[action]);
+    toast({ validee: "Recette validée ! 🎉", a_revoir: "Demande envoyée ✏️", refusee: "Recette refusée" }[action] + texteCourses);
   });
 }
 
@@ -478,22 +486,28 @@ export function ouvrirFormulaire(r = null) {
       modifieLe: serverTimestamp()
     };
 
+    // Ingrédients manquants → liste de courses ; la recette retient ce qu'elle a ajouté
+    const courses = ajouterManquantsDe(donnees);
+
     if (r) {
-      sauver(updateDoc(refRecette(r.id), {
+      const modif = {
         ...donnees,
         avis: deleteField(),
         avisPrecedent: r.avis || r.avisPrecedent || deleteField()
-      }));
-      toast("Recette modifiée et reproposée 📨" + ajouterManquantsDe(donnees));
+      };
+      if (courses.ajoutes.length) modif.coursesAjoutees = arrayUnion(...courses.ajoutes);
+      sauver(updateDoc(refRecette(r.id), modif));
+      toast("Recette modifiée et reproposée 📨" + courses.texte);
     } else {
       sauver(addDoc(colRecettes(), {
         ...donnees,
         auteurId: moi(),
         creeLe: serverTimestamp(),
         cuisineeLe: null,
-        nbFoisCuisinee: 0
+        nbFoisCuisinee: 0,
+        coursesAjoutees: courses.ajoutes
       }));
-      toast("Recette proposée ! 📨" + ajouterManquantsDe(donnees));
+      toast("Recette proposée ! 📨" + courses.texte);
     }
     fermerModal();
     allerOnglet("propositions");

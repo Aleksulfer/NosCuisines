@@ -227,6 +227,8 @@ function ouvrirIdee(id) {
     }
 
     if (action === "proposer") {
+      // Ingrédients manquants → liste de courses ; la recette retient ce qu'elle a ajouté
+      const courses = ajouterManquantsDe(r);
       sauver(addDoc(collection(db, "foyers", state.foyerId, "recettes"), {
         titre: r.titre,
         tempsMinutes: r.temps,
@@ -245,10 +247,11 @@ function ouvrirIdee(id) {
         creeLe: serverTimestamp(),
         modifieLe: serverTimestamp(),
         cuisineeLe: null,
-        nbFoisCuisinee: 0
+        nbFoisCuisinee: 0,
+        coursesAjoutees: courses.ajoutes
       }));
       fermerModal();
-      toast(`Proposée à ${nomAutre} ! 📨` + ajouterManquantsDe(r));
+      toast(`Proposée à ${nomAutre} ! 📨` + courses.texte);
     }
   });
 }

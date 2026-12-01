@@ -4,7 +4,15 @@ import { updateDoc, arrayUnion, arrayRemove } from "https://www.gstatic.com/fire
 import { state, refFoyer } from "./state.js";
 import { ref, resoudre, chercherIngredients, nomAffiche } from "./referentiel.js";
 import { analyserRecette } from "./analyse.js";
-import { ajouterAuxCourses, retirerDesCourses, marquerAchete } from "./courses.js";
+import { ajouterAuxCourses, retirerDesCourses, marquerAchete, recettesPourCourse } from "./courses.js";
+
+// « Quiche lorraine : 3 · Crêpes : 4 » sous un élément de la liste de courses
+function htmlPourRecettes(entree) {
+  const liste = recettesPourCourse(entree);
+  if (!liste.length) return "";
+  return `<small class="pour-recettes">${liste
+    .map((x) => `${esc(x.titre)}${x.quantite ? ` : ${esc(x.quantite)}` : ""}`).join(" · ")}</small>`;
+}
 import { esc, sauver, toast } from "./utils.js";
 
 let racine = null;
@@ -140,7 +148,7 @@ export function update() {
     ? [...courses].sort((a, b) => nomAffiche(a).localeCompare(nomAffiche(b), "fr")).map((c) => `
         <li>
           <button type="button" class="btn-coche" data-achete="${esc(c)}" aria-label="Acheté : ${esc(nomAffiche(c))}">✓</button>
-          <span>${esc(nomAffiche(c))}</span>
+          <span>${esc(nomAffiche(c))}${htmlPourRecettes(c)}</span>
           <button type="button" class="chip-x" data-retirer-course="${esc(c)}" aria-label="Retirer de la liste">✕</button>
         </li>`).join("")
     : `<li class="vide">La liste est vide. Ajoute les ingrédients manquants depuis l'onglet « Idées » ou depuis une recette.</li>`;

@@ -131,7 +131,7 @@ function afficherEcran(nom) {
 // Appelé à chaque changement de données : on remet à jour ce qui est affiché.
 function rafraichir() {
   if (ecranActuel === "foyer") Foyer.updateChoix();
-  if (ecranActuel === "mise-en-route") Cuisine.update();
+  if (ecranActuel === "mise-en-route") { Cuisine.update(); Foyer.updateMiseEnRoute(); }
   if (ecranActuel === "app") {
     ONGLETS[ongletActif].update();
     majPastille();

@@ -375,6 +375,13 @@ form[data-mode="inscription"] .seulement-connexion { display: none; }
 .ligne-foyer:last-child { border-bottom: none; }
 .ligne-foyer-off { opacity: .7; }
 
+/* Sortie possible depuis l'écran « Bienvenue dans votre cuisine » */
+.mer-sortie {
+  display: flex; flex-direction: column; align-items: center; gap: .3rem;
+  margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--bordure);
+}
+.mer-sortie .btn { width: 100%; }
+
 /* ===== Version du site ===== */
 .version-site {
   text-align: center; color: var(--texte-doux); font-size: .78rem;

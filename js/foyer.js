@@ -188,9 +188,15 @@ export async function supprimerFoyer() {
   if (!navigator.onLine) return toast("Il faut être connecté à internet pour supprimer le foyer.");
   const code = state.foyerId;
   const nb = state.recettes.length;
-  const saisie = prompt(`Supprimer DÉFINITIVEMENT ce foyer, son garde-manger et ses ${nb} recette${nb > 1 ? "s" : ""}, pour tous ses membres ?\n\nPour confirmer, tape le code du foyer : ${code}`);
-  if (saisie === null) return;
-  if (saisie.trim().toUpperCase() !== code) return toast("Code incorrect : rien n'a été supprimé.");
+  const seul = (state.foyer?.membres || []).length === 1;
+  if (seul && nb === 0) {
+    // Foyer vide où l'on est seul (par ex. juste créé) : une simple confirmation suffit
+    if (!confirm("Annuler et supprimer ce foyer ? Il est vide, rien d'autre ne sera perdu.")) return;
+  } else {
+    const saisie = prompt(`Supprimer DÉFINITIVEMENT ce foyer, son garde-manger et ses ${nb} recette${nb > 1 ? "s" : ""}, pour tous ses membres ?\n\nPour confirmer, tape le code du foyer : ${code}`);
+    if (saisie === null) return;
+    if (saisie.trim().toUpperCase() !== code) return toast("Code incorrect : rien n'a été supprimé.");
+  }
 
   const ids = state.recettes.map((r) => r.id);
   // On sort d'abord du foyer (l'appli arrête de l'écouter et revient à « Mes foyers »)
@@ -269,6 +275,13 @@ export function mountMiseEnRoute(el) {
       <h2>Quels ustensiles avez-vous ?</h2>
       <p class="aide">Coche ce que vous avez. Tu pourras changer cette liste plus tard dans l'onglet « Cuisine ».</p>
       <div id="mer-ustensiles"></div>
+
+      <div class="mer-sortie">
+        <button type="button" class="btn btn-secondaire" id="mer-supprimer">✖ Annuler et supprimer ce foyer</button>
+        <button type="button" class="btn btn-secondaire" id="mer-quitter">🚪 Quitter ce foyer</button>
+        <button type="button" class="btn-lien" id="mer-changer">🔄 Changer de foyer (mes foyers)</button>
+        <button type="button" class="btn-lien" id="mer-deco">Se déconnecter</button>
+      </div>
       <div class="barre-bas">
         <button class="btn btn-principal btn-large" id="btn-fini">C'est parti !</button>
       </div>
@@ -278,4 +291,18 @@ export function mountMiseEnRoute(el) {
   el.querySelector("#btn-fini").addEventListener("click", () => {
     sauver(updateDoc(refFoyer(), { miseEnRouteFaite: true }));
   });
+  el.querySelector("#mer-supprimer").addEventListener("click", supprimerFoyer);
+  el.querySelector("#mer-quitter").addEventListener("click", quitterFoyer);
+  el.querySelector("#mer-changer").addEventListener("click", changerDeFoyer);
+  el.querySelector("#mer-deco").addEventListener("click", deconnexion);
+  racineMiseEnRoute = el;
+  updateMiseEnRoute();
+}
+
+// Affiche « Quitter » ou « Supprimer » selon la situation (mis à jour si quelqu'un rejoint le foyer)
+let racineMiseEnRoute = null;
+export function updateMiseEnRoute() {
+  if (!racineMiseEnRoute || !state.foyer) return;
+  racineMiseEnRoute.querySelector("#mer-quitter").hidden = !peutQuitter();
+  racineMiseEnRoute.querySelector("#mer-supprimer").hidden = !peutSupprimer();
 }

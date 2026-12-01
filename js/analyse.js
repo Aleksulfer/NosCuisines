@@ -1,13 +1,14 @@
-// Compare une recette (de nous ou du catalogue) avec le foyer :
+// Compare une recette (de nous ou du catalogue) avec la cuisine choisie (« Faisable chez ») :
 // ustensiles manquants, ingrédients à acheter, ingrédients refusés.
 import { correspond, memeNom } from "./utils.js";
 import { ref, resoudre, nomCourt } from "./referentiel.js";
+import { gardeMangerActif, ustensilesActifs, cuisineActive } from "./possession.js";
 
 // Prépare le garde-manger une fois, pour pouvoir analyser beaucoup de recettes rapidement.
-function preparerGardeManger(foyer) {
+function preparerGardeManger() {
   const ids = new Set();
   const anciensTextes = []; // éléments saisis avant le référentiel et non reconnus
-  for (const e of foyer?.gardeManger || []) {
+  for (const e of gardeMangerActif()) {
     const ing = resoudre(e);
     if (ing) {
       ids.add(ing.id);
@@ -20,9 +21,11 @@ function preparerGardeManger(foyer) {
   return { ids, anciensTextes };
 }
 
-let memo = { foyer: null, gm: null };
+// Recalculé seulement quand le foyer change ou qu'on choisit une autre cuisine
+let memo = { foyer: null, cuisine: null, gm: null };
 function gardeMangerDe(foyer) {
-  if (memo.foyer !== foyer?.gardeManger) memo = { foyer: foyer?.gardeManger, gm: preparerGardeManger(foyer) };
+  const cuisine = cuisineActive();
+  if (memo.foyer !== foyer || memo.cuisine !== cuisine) memo = { foyer, cuisine, gm: preparerGardeManger() };
   return memo.gm;
 }
 
@@ -44,7 +47,7 @@ export function estBasique(ingr) {
 }
 
 export function analyserRecette(recette, foyer) {
-  const ustensilesFoyer = foyer?.ustensiles || [];
+  const ustensilesFoyer = ustensilesActifs();
   const ingredients = recette.ingredients || [];
 
   const ustensilesManquants = (recette.ustensiles || [])

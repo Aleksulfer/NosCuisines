@@ -7,6 +7,9 @@ import { analyserRecette } from "./analyse.js";
 import { ajouterAuxCourses, ajouterManquantsDe } from "./courses.js";
 import { ouvrirDetail } from "./recettes.js";
 import { brancherFiche } from "./fiche.js";
+import {
+  htmlChoixCuisine, htmlProprietaires, proprietairesUstensile, nomCuisineActive, tousLesUstensiles, gardeMangerActif
+} from "./possession.js";
 import { esc, normaliser, formaterTemps, toast, ouvrirModal, fermerModal, sauver } from "./utils.js";
 
 const CATEGORIES = ["Entrée", "Soupe", "Plat", "Accompagnement", "Dessert"];
@@ -32,6 +35,7 @@ export function mount(el) {
   racine = el;
   el.innerHTML = `
     <h1>Idées</h1>
+    ${htmlChoixCuisine()}
     <p class="aide">${ref.recettes.length} recettes, triées selon ce que vous avez dans vos placards.</p>
     <input type="search" class="recherche" id="i-recherche" placeholder="🔍 Chercher une recette ou un ingrédient"
            value="${esc(filtres.recherche)}" autocomplete="off">
@@ -112,7 +116,7 @@ export function update() {
     <div class="liste-cartes">${liste.map(htmlCarte).join("")}</div></section>` : "";
 
   let html = "";
-  if (!(state.foyer.gardeManger || []).length) {
+  if (!gardeMangerActif().length) {
     html += `<div class="carte info">
       <p>💡 Remplis votre <strong>garde-manger</strong> pour que les idées soient triées selon ce que vous avez.</p>
       <button type="button" class="btn btn-secondaire btn-petit" data-aller="garde">Aller au garde-manger</button></div>`;
@@ -120,7 +124,7 @@ export function update() {
   if (!items.length) {
     html += `<div class="vide-grand"><p>🔍</p><p>Aucune idée ne correspond à ces filtres.</p></div>`;
   }
-  html += section("✅ Faisable maintenant", faisables);
+  html += section(`✅ Faisable ${nomCuisineActive()}`, faisables);
   html += section("🛒 Il manque 1 ou 2 ingrédients", presque);
   html += section("📋 Les autres idées", autres.slice(0, nbAutres), autres.length);
   if (autres.length > nbAutres) {
@@ -134,7 +138,7 @@ export function update() {
 
 function htmlBadges(a) {
   const b = [];
-  if (a.faisable) b.push(`<span class="badge badge-ok">✅ Faisable maintenant</span>`);
+  if (a.faisable) b.push(`<span class="badge badge-ok">✅ Faisable ${nomCuisineActive()}</span>`);
   else if (a.manquants.length) {
     const noms = a.manquants.map((m) => court(m.nom));
     const texte = noms.length > 3 ? `${noms.slice(0, 3).join(", ")} +${noms.length - 3}` : noms.join(", ");
@@ -175,7 +179,7 @@ function ouvrirIdee(id) {
   const nomAutre = nomsAutres(); // « Tom », « Tom et Léa »…
 
   const ustensilesHtml = r.ustensiles.map((u) =>
-    `<span class="chip ${a.ustensilesManquants.includes(u) ? "chip-manquant" : ""}">${esc(u)}</span>`).join("");
+    `<span class="chip ${a.ustensilesManquants.includes(u) ? "chip-manquant" : ""}">${esc(u)}${htmlProprietaires(proprietairesUstensile(u))}</span>`).join("");
 
   let actions = "";
   if (existante && existante.statut !== "refusee") {
@@ -200,7 +204,7 @@ function ouvrirIdee(id) {
       <div data-zone="badges">${htmlBadges(a)}</div>
 
       <h2>Ingrédients <span class="aide">(pour ${r.personnes} pers.)</span></h2>
-      <p class="aide">Coche ce que vous avez : c'est ajouté au garde-manger.</p>
+      <p class="aide" data-zone="aide-ingredients"></p>
       <ul class="ingredients" data-zone="ingredients"></ul>
 
       ${ustensilesHtml ? `<h2>Ustensiles</h2><div class="chips">${ustensilesHtml}</div>` : ""}

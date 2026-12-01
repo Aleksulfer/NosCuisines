@@ -469,3 +469,85 @@ select {
 .chip-actif { background: var(--vert-clair); border-color: var(--vert); color: var(--vert); font-weight: 600; }
 .cat-titre { font-size: .85rem; color: var(--texte-doux); text-transform: uppercase; letter-spacing: .04em; margin: 1rem 0 .2rem; }
 .chip-manquant-simple { background: var(--jaune-clair); border-color: var(--jaune); }
+
+/* ===== Pastilles des membres (qui possède quoi) ===== */
+.pastilles { display: inline-flex; align-items: center; vertical-align: middle; margin-left: .35rem; }
+.pastille-m {
+  --c: #999;
+  display: inline-grid; place-items: center; flex: none;
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--c); color: #fff;
+  font: 800 .7rem/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: -.02em;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 3px rgba(60, 30, 10, .25);
+  margin-left: -7px;           /* légèrement superposées, comme des avatars */
+}
+.pastilles .pastille-m:first-child { margin-left: 0; }
+.pastille-vide {
+  background: #fff; color: var(--c);
+  border: 2px dashed color-mix(in srgb, var(--c) 55%, transparent);
+  box-shadow: none;
+}
+
+/* Version « boutons » : espacées et plus grandes pour le doigt */
+.pastilles-boutons { gap: 6px; margin-left: auto; }
+.pastilles-boutons .pastille-m { margin-left: 0; width: 34px; height: 34px; font-size: .8rem; }
+button.pastille-m { padding: 0; cursor: pointer; transition: transform .12s, box-shadow .12s, background .12s; }
+button.pastille-m:active { transform: scale(.88); }
+button.pastille-m:not(.pastille-vide):hover { box-shadow: 0 2px 6px rgba(60, 30, 10, .3); }
+button.pastille-m:focus-visible { outline: 3px solid color-mix(in srgb, var(--c) 40%, transparent); outline-offset: 2px; }
+.pastille-moi { position: relative; }
+.pastille-moi::after {          /* petit point sous sa propre pastille */
+  content: ""; position: absolute; bottom: -6px; left: 50%; width: 4px; height: 4px;
+  border-radius: 50%; background: var(--c); transform: translateX(-50%);
+}
+
+/* Légende : qui est qui */
+.legende-membres { display: flex; flex-wrap: wrap; gap: .4rem .9rem; margin: .4rem 0 .6rem; font-size: .9rem; color: var(--texte-doux); }
+.legende-membres > span { display: inline-flex; align-items: center; gap: .35rem; }
+.legende-membres .pastille-m { margin: 0; }
+
+/* Lignes « nom + pastilles » (ustensiles, placards) */
+.liste-poss { display: flex; flex-direction: column; gap: .4rem; margin: .3rem 0 .8rem; }
+.ligne-poss {
+  display: flex; align-items: center; gap: .6rem;
+  min-height: 52px; padding: .35rem .5rem .35rem .9rem;
+  background: #fff; border: 1.5px solid var(--bordure); border-radius: 14px;
+  transition: border-color .15s, background .15s;
+}
+.ligne-poss.a-moi { border-color: color-mix(in srgb, var(--orange) 45%, var(--bordure)); background: #FFFBF7; }
+.ligne-poss-nom {
+  flex: 1; min-width: 0; text-align: left;
+  font: inherit; font-size: .98rem; color: var(--texte);
+  background: none; border: none; padding: .4rem 0; cursor: pointer;
+}
+span.ligne-poss-nom { cursor: default; }
+.ligne-poss-inconnu { background: var(--jaune-clair); border-color: var(--jaune); }
+
+/* Pastilles dans les fiches recettes et les puces */
+.ingredients .pastilles-boutons { margin-left: auto; }
+.ingredients .pastilles-boutons .pastille-m { width: 30px; height: 30px; font-size: .74rem; }
+.chip .pastilles .pastille-m { width: 20px; height: 20px; font-size: .62rem; border-width: 1.5px; }
+.suggestion small .pastilles .pastille-m { width: 20px; height: 20px; font-size: .62rem; }
+
+/* Sélecteur « Faisable chez » */
+.choix-cuisine { margin: -.2rem 0 .8rem; }
+.choix-cuisine-titre { display: block; font-size: .82rem; font-weight: 700; color: var(--texte-doux); margin-bottom: .3rem; }
+.choix-cuisine-options { display: flex; gap: .4rem; overflow-x: auto; padding-bottom: .2rem; scrollbar-width: none; }
+.choix-cuisine-options::-webkit-scrollbar { display: none; }
+.choix-cuisine-btn {
+  display: inline-flex; align-items: center; gap: .4rem; flex: none;
+  min-height: 42px; padding: .3rem .85rem .3rem .4rem;
+  font: inherit; font-size: .92rem; font-weight: 600; color: var(--texte);
+  background: #fff; border: 1.5px solid var(--bordure); border-radius: 999px; cursor: pointer;
+}
+.choix-cuisine-btn .pastilles { margin-left: 0; }
+.choix-cuisine-btn .pastille-m { width: 26px; height: 26px; }
+.choix-cuisine-btn.actif {
+  border-color: var(--orange); background: var(--orange-clair); color: var(--orange-fonce);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--orange) 15%, transparent);
+}
+/* Ajustements : choix sur plusieurs lignes plutôt que coupés, pastilles sur la même ligne que l'ingrédient */
+.choix-cuisine-options { flex-wrap: wrap; overflow: visible; }
+.ingredients li .ligne-ing { min-width: 35%; }

@@ -134,6 +134,7 @@ Ton dossier est déjà relié au dépôt GitHub `Aleksulfer/NosCuisines`.
   - ⚠️ *Contient un ingrédient que quelqu'un n'aime pas ou a refusé*
 
   L'interrupteur **Faisable maintenant** ne garde que ce qu'on peut cuisiner tout de suite. Le bouton **🍳 J'ai cuisiné ça** note la date (« Cuisinée il y a 5 jours »).
+- **👥 Chacun sa cuisine** : chaque membre a son propre garde-manger et ses propres ustensiles. Partout, une **pastille ronde par personne** (sa couleur et son initiale) indique qui a quoi : pleine, la personne en a chez elle ; en pointillés, elle n'en a pas. Toucher une pastille change pour cette personne. En haut de « On fait quoi ? » et « Idées », le choix **Faisable chez : moi / Léa / … / tout en commun** décide de la cuisine utilisée pour les badges et les ingrédients à acheter.
 - **💡 Idées** : 150 recettes du catalogue, classées en trois groupes :
   - ✅ *Faisable maintenant* : il ne manque rien ;
   - 🛒 *Il manque 1 ou 2 ingrédients* : l'appli affiche lesquels ;

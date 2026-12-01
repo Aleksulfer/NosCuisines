@@ -5,7 +5,7 @@
 // retient lesquels elle a ajoutés (champ « coursesAjoutees »). Si elle est refusée, on retire
 // uniquement ceux-là, et seulement si aucune autre recette en cours n'en a encore besoin.
 import { updateDoc, arrayUnion, arrayRemove } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-import { state, refFoyer } from "./state.js";
+import { state, moi, refFoyer } from "./state.js";
 import { resoudre } from "./referentiel.js";
 import { memeNom, sauver } from "./utils.js";
 import { analyserRecette } from "./analyse.js";
@@ -84,11 +84,11 @@ export function retirerDesCourses(entree) {
   sauver(updateDoc(refFoyer(), { courses: arrayRemove(entree) }));
 }
 
-// « Acheté » : on le retire de la liste et on le met dans le garde-manger.
+// « Acheté » : on le retire de la liste et on le range dans la cuisine de celui qui l'a acheté.
 export function marquerAchete(...entrees) {
   if (!entrees.length) return;
   sauver(updateDoc(refFoyer(), {
     courses: arrayRemove(...entrees),
-    gardeManger: arrayUnion(...entrees.map(cle))
+    [`gardeMangers.${moi()}`]: arrayUnion(...entrees.map(cle))
   }));
 }

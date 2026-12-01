@@ -21,6 +21,7 @@ const FICHIERS = [
   "./js/fiche.js",
   "./js/firebase.js",
   "./js/foyer.js",
+  "./js/possession.js",
   "./js/garde-manger.js",
   "./js/idees.js",
   "./js/profil.js",

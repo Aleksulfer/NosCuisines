@@ -1,17 +1,26 @@
-// Liste d'ingrédients d'une fiche recette, avec une case « on l'a » par ingrédient.
-// Cocher = ajouter au garde-manger ; décocher = retirer. La fiche se met à jour en direct.
-import { updateDoc, arrayUnion, arrayRemove } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-import { state, refFoyer } from "./state.js";
-import { ref, resoudre, nomAffiche } from "./referentiel.js";
+// Liste d'ingrédients d'une fiche recette, avec une pastille par membre :
+// pleine = il en a chez lui, en pointillés = non. Toucher une pastille change pour ce membre.
+// La fiche se met à jour en direct (badges, « à acheter », bouton des courses).
+import { state, moi } from "./state.js";
+import { ref, resoudre } from "./referentiel.js";
 import { analyserRecette, estDisponible } from "./analyse.js";
-import { esc, correspond, sauver, toast, surMajModale } from "./utils.js";
+import {
+  membres, proprietairesIngredient, basculerIngredient, htmlPastillesBoutons, nomCuisineActive
+} from "./possession.js";
+import { esc, correspond, surMajModale } from "./utils.js";
 
 const court = (nom) => String(nom).replace(/\s*\(.*?\)/g, "");
-const cle = (entree) => resoudre(entree)?.id || entree;
 
 export function texteBoutonCourses(a) {
   const n = a.manquants.length;
   return `🛒 Ajouter ${n > 1 ? `les ${n} manquants` : "le manquant"} à la liste de courses`;
+}
+
+// Texte d'aide affiché au-dessus de la liste d'ingrédients
+export function aideIngredients() {
+  return membres().length > 1
+    ? `Touche une pastille pour dire qui en a chez soi. « À acheter » est calculé ${nomCuisineActive()}.`
+    : "Touche ta pastille pour dire si tu en as : c'est ajouté à ton garde-manger.";
 }
 
 export function htmlIngredients(recette, a) {
@@ -25,47 +34,20 @@ export function htmlIngredients(recette, a) {
     else if (!dispo && !i.optionnel) tags.push(`<span class="tag tag-courses">à acheter</span>`);
     if (refusAplat.some((n) => correspond(n, i.nom))) tags.push(`<span class="tag tag-refus">⚠️</span>`);
 
-    // Pas de case active pour les basiques (toujours là) ni pour un ingrédient inconnu du référentiel
-    const active = ing && !ing.basique;
-    const titre = !ing ? ` title="Ingrédient non reconnu : ajoute-le depuis le garde-manger"` : "";
+    // Pas de pastilles pour les basiques (toujours là) ni pour un ingrédient inconnu du référentiel
+    const pastilles = ing && !ing.basique
+      ? htmlPastillesBoutons(proprietairesIngredient(ing.id), `data-basculer-ing="${esc(ing.id)}"`)
+      : "";
     return `<li class="${dispo ? "ing-ok" : ""}">
-      <label class="ligne-ing"${titre}>
-        <input type="checkbox" class="case-ing" ${active ? `data-ing-id="${esc(ing.id)}"` : "disabled"} ${dispo ? "checked" : ""}
-               aria-label="On a : ${esc(court(i.nom))}">
-        <span><span class="qte">${esc(i.quantite)}</span> ${esc(court(i.nom))}</span>
-      </label>
+      <span class="ligne-ing"><span><span class="qte">${esc(i.quantite)}</span> ${esc(court(i.nom))}</span></span>
       ${tags.join(" ")}
+      ${pastilles}
     </li>`;
   });
   return lignes.join("") || "<li>—</li>";
 }
 
-// Ajoute ou retire un ingrédient du garde-manger depuis une fiche recette.
-export function basculerIngredient(id, present) {
-  const nom = court(nomAffiche(id));
-  if (present) {
-    // S'il était sur la liste de courses, on l'en retire (il vient d'être acheté)
-    const dansCourses = (state.foyer.courses || []).filter((e) => cle(e) === id);
-    const modif = { gardeManger: arrayUnion(id) };
-    if (dansCourses.length) modif.courses = arrayRemove(...dansCourses);
-    sauver(updateDoc(refFoyer(), modif));
-    toast(`« ${nom} » ajouté au garde-manger`);
-  } else {
-    // On retire aussi ce qui le remplace (ex. : décocher « pâtes courtes » retire les penne)
-    const aRetirer = (state.foyer.gardeManger || []).filter((e) => {
-      const ing = resoudre(e);
-      return e === id || ing?.id === id || ing?.remplace === id;
-    });
-    if (aRetirer.length) {
-      sauver(updateDoc(refFoyer(), { gardeManger: arrayRemove(...aRetirer) }));
-      toast(`« ${nom} » retiré du garde-manger`);
-    } else {
-      toast("Retire-le depuis l'onglet Garde-manger");
-    }
-  }
-}
-
-// Branche les cases d'une fiche ouverte et la met à jour à chaque changement du foyer.
+// Branche les pastilles d'une fiche ouverte et la met à jour à chaque changement du foyer.
 // - getRecette : fonction qui renvoie la recette à jour
 // - htmlBadges : fonction (analyse) → HTML des badges
 export function brancherFiche(feuille, getRecette, htmlBadges) {
@@ -75,6 +57,8 @@ export function brancherFiche(feuille, getRecette, htmlBadges) {
     const a = analyserRecette(recette, state.foyer);
     const zoneIng = feuille.querySelector("[data-zone=ingredients]");
     if (zoneIng) zoneIng.innerHTML = htmlIngredients(recette, a);
+    const zoneAide = feuille.querySelector("[data-zone=aide-ingredients]");
+    if (zoneAide) zoneAide.textContent = aideIngredients();
     const zoneBadges = feuille.querySelector("[data-zone=badges]");
     if (zoneBadges) zoneBadges.innerHTML = htmlBadges(a);
     const bouton = feuille.querySelector("[data-action=courses]");
@@ -84,9 +68,12 @@ export function brancherFiche(feuille, getRecette, htmlBadges) {
     }
   };
 
-  feuille.addEventListener("change", (e) => {
-    const c = e.target.closest(".case-ing[data-ing-id]");
-    if (c) basculerIngredient(c.dataset.ingId, c.checked);
+  feuille.addEventListener("click", (e) => {
+    const p = e.target.closest("[data-basculer-ing]");
+    if (!p) return;
+    const id = p.dataset.basculerIng;
+    const uid = p.dataset.membre || moi();
+    basculerIngredient(uid, id, !proprietairesIngredient(id).includes(uid));
   });
 
   surMajModale(maj);

@@ -11,6 +11,7 @@ import { state, moi, refFoyer } from "./state.js";
 import { esc, toast, fermerModal, partagerCode, sauver, majModale } from "./utils.js";
 import { ref, chargerReferentiel, resoudre } from "./referentiel.js";
 import * as Idees from "./idees.js";
+import { choisirCuisine } from "./possession.js";
 import * as Auth from "./auth.js";
 import * as Foyer from "./foyer.js";
 import * as Cuisine from "./cuisine.js";
@@ -110,6 +111,19 @@ document.querySelectorAll(".onglets [data-onglet]").forEach((b) =>
   b.addEventListener("click", () => ouvrirOnglet(b.dataset.onglet)));
 document.addEventListener("aller-onglet", (e) => ouvrirOnglet(e.detail));
 
+// « Faisable chez : moi / Léa / tout en commun » : on recalcule l'onglet et la fiche ouverte
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-choix-cuisine]");
+  if (b) choisirCuisine(b.dataset.choixCuisine);
+});
+document.addEventListener("cuisine-changee", () => {
+  if (ecranActuel !== "app") return;
+  const y = window.scrollY;
+  ouvrirOnglet(ongletActif);
+  window.scrollTo(0, y);
+  majModale();
+});
+
 // Pastille rouge sur « Propositions » : nombre de recettes qui attendent MON avis.
 function majPastille() {
   const n = state.recettes.filter((r) => r.statut === "proposee" && r.auteurId !== moi()).length;
@@ -205,22 +219,29 @@ function ecouterFoyer(foyerId) {
   }, (err) => console.error(err)));
 }
 
-// Compatibilité : les éléments du garde-manger saisis en texte libre (« Œufs », « Pommes de terre »)
-// sont remplacés par l'id du référentiel quand on les reconnaît. Une fois par foyer et par session,
-// et seulement avec des données fraîches du serveur.
+// Compatibilité : avant, le garde-manger et les ustensiles étaient communs à tout le foyer.
+// Maintenant chacun a les siens (gardeMangers / ustensilesMembres). Au premier passage, tout ce qui
+// existait est attribué à tous les membres actuels (les textes libres reconnus deviennent des ids).
+// Une fois par foyer et par session, et seulement avec des données fraîches du serveur.
 let migrationFaitePour = null;
 function migrerGardeManger(snap) {
   if (!ref.charge || snap.metadata.fromCache || snap.metadata.hasPendingWrites) return;
   if (migrationFaitePour === state.foyerId) return;
   migrationFaitePour = state.foyerId;
-  const actuel = state.foyer.gardeManger || [];
-  const nouveau = [];
-  for (const e of actuel) {
-    const valeur = resoudre(e)?.id || e;
-    if (!nouveau.includes(valeur)) nouveau.push(valeur);
+  if (state.foyer.gardeMangers && state.foyer.ustensilesMembres) return; // déjà fait
+
+  const ids = [...new Set((state.foyer.gardeManger || []).map((e) => resoudre(e)?.id || e))];
+  const ustensiles = state.foyer.ustensiles || [];
+  const gardeMangers = {};
+  const ustensilesMembres = {};
+  for (const uid of state.foyer.membres || []) {
+    gardeMangers[uid] = ids;
+    ustensilesMembres[uid] = ustensiles;
   }
-  const change = nouveau.length !== actuel.length || nouveau.some((v, i) => v !== actuel[i]);
-  if (change) sauver(updateDoc(refFoyer(), { gardeManger: nouveau }));
+  const modif = {};
+  if (!state.foyer.gardeMangers) modif.gardeMangers = gardeMangers;
+  if (!state.foyer.ustensilesMembres) modif.ustensilesMembres = ustensilesMembres;
+  sauver(updateDoc(refFoyer(), modif));
 }
 
 onAuthStateChanged(auth, (user) => {

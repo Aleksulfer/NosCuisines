@@ -16,6 +16,9 @@ import { analyserRecette } from "./analyse.js";
 import { resoudre } from "./referentiel.js";
 import { ajouterAuxCourses, ajouterManquantsDe, retirerCoursesDeRecette } from "./courses.js";
 import { brancherFiche } from "./fiche.js";
+import {
+  htmlChoixCuisine, htmlProprietaires, proprietairesUstensile, nomCuisineActive, tousLesUstensiles, gardeMangerActif
+} from "./possession.js";
 
 const colRecettes = () => collection(db, "foyers", state.foyerId, "recettes");
 const refRecette = (id) => doc(db, "foyers", state.foyerId, "recettes", id);
@@ -32,7 +35,7 @@ const STATUTS = {
 
 function htmlBadges(a, { avecFaisable = true } = {}) {
   const b = [];
-  if (avecFaisable && a.faisable) b.push(`<span class="badge badge-ok">✅ Faisable maintenant</span>`);
+  if (avecFaisable && a.faisable) b.push(`<span class="badge badge-ok">✅ Faisable ${nomCuisineActive()}</span>`);
   if (a.ustensilesManquants.length)
     b.push(`<span class="badge badge-alerte">🔧 Ustensile manquant : ${esc(a.ustensilesManquants.join(", "))}</span>`);
   if (a.aAcheter.length)
@@ -120,6 +123,7 @@ export function mountQuoi(el) {
   racineQuoi = el;
   el.innerHTML = `
     <h1>On fait quoi ?</h1>
+    ${htmlChoixCuisine()}
     <input type="search" class="recherche" id="q-recherche" placeholder="🔍 Chercher une recette ou un ingrédient"
            value="${esc(recherche)}" autocomplete="off">
     <label class="interrupteur">
@@ -224,7 +228,7 @@ export function ouvrirDetail(id) {
   const badges = (an) => htmlBadges(an, { avecFaisable: r.statut === "validee" });
 
   const ustensilesHtml = (r.ustensiles || []).map((u) =>
-    `<span class="chip ${a.ustensilesManquants.includes(u) ? "chip-manquant" : ""}">${esc(u)}</span>`).join("");
+    `<span class="chip ${a.ustensilesManquants.includes(u) ? "chip-manquant" : ""}">${esc(u)}${htmlProprietaires(proprietairesUstensile(u))}</span>`).join("");
 
   const etapesHtml = (r.etapes || []).map((e) => `<li>${esc(e)}</li>`).join("");
 
@@ -281,7 +285,7 @@ export function ouvrirDetail(id) {
       ${r.statut === "proposee" ? htmlAvis(r.avisPrecedent, "Remarque précédente") : ""}
 
       <h2>Ingrédients</h2>
-      <p class="aide">Coche ce que vous avez : c'est ajouté au garde-manger.</p>
+      <p class="aide" data-zone="aide-ingredients"></p>
       <ul class="ingredients" data-zone="ingredients"></ul>
 
       ${ustensilesHtml ? `<h2>Ustensiles</h2><div class="chips">${ustensilesHtml}</div>` : ""}
@@ -370,7 +374,7 @@ export function ouvrirFormulaire(r = null) {
   const ingredients = r?.ingredients?.length ? r.ingredients : [{}, {}, {}];
   const etapes = r?.etapes?.length ? r.etapes : [""];
   const choisis = r?.ustensiles || [];
-  const proposes = sansDoublons([...(state.foyer.ustensiles || []), ...choisis, ...USTENSILES_COURANTS]);
+  const proposes = sansDoublons([...tousLesUstensiles(), ...choisis, ...USTENSILES_COURANTS]);
 
   const feuille = ouvrirModal(`
     <form id="form-recette" novalidate>

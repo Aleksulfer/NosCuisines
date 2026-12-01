@@ -233,8 +233,9 @@ async function creerFoyer() {
         membres: [uid],
         prenoms: { [uid]: prenom },
         miseEnRouteFaite: false,
-        ustensiles: [],
-        gardeManger: [],
+        // Chacun sa cuisine : garde-manger et ustensiles par membre
+        gardeMangers: { [uid]: [] },
+        ustensilesMembres: { [uid]: [] },
         nAimePas: { [uid]: [] },
         creeLe: serverTimestamp()
       });
@@ -272,8 +273,8 @@ export function mountMiseEnRoute(el) {
         <p class="aide">Envoie-le aux personnes qui partagent ta cuisine (${MAX_MEMBRES} personnes maximum dans le foyer).</p>
         ${htmlCode(state.foyerId)}
       </div>
-      <h2>Quels ustensiles avez-vous ?</h2>
-      <p class="aide">Coche ce que vous avez. Tu pourras changer cette liste plus tard dans l'onglet « Cuisine ».</p>
+      <h2>Quels ustensiles as-tu chez toi ?</h2>
+      <p class="aide">Touche ceux que tu as. Chacun indique les siens : tu pourras changer cette liste plus tard dans l'onglet « Cuisine ».</p>
       <div id="mer-ustensiles"></div>
 
       <div class="mer-sortie">

@@ -4,7 +4,7 @@
 // 3. affiche le bon écran et le bon onglet.
 import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import {
-  doc, collection, onSnapshot, updateDoc, setDoc, arrayUnion
+  doc, collection, onSnapshot, updateDoc, setDoc, arrayUnion, terminate, clearIndexedDbPersistence
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { auth, db } from "./firebase.js";
 import { state, moi, refFoyer } from "./state.js";
@@ -46,11 +46,26 @@ function afficherAideChargement() {
     <p class="aide">${navigator.onLine ? "" : "📵 Tu sembles hors ligne. "}Vérifie ta connexion internet.
       Un bloqueur de publicités ou de traqueurs peut aussi empêcher l'accès à Firebase : essaie de le désactiver pour ce site.</p>
     <button type="button" class="btn btn-principal" id="chargement-reessayer">Réessayer</button>
+    <button type="button" class="btn btn-secondaire" id="chargement-reparer">🧹 Vider les données locales et réessayer</button>
+    <p class="aide">(Tes recettes et ton foyer ne sont pas effacés : ils sont en ligne, dans Firebase.)</p>
     ${state.user ? `<button type="button" class="btn-lien" id="chargement-deco">Se déconnecter</button>` : ""}`;
   zone.querySelector("#chargement-reessayer").addEventListener("click", () => location.reload());
+  zone.querySelector("#chargement-reparer").addEventListener("click", viderDonneesLocales);
   zone.querySelector("#chargement-deco")?.addEventListener("click", () => signOut(auth).then(() => location.reload()));
 }
 surveillerChargement("catalogue");
+
+// Efface la copie hors ligne de Firestore, le service worker et ses fichiers en cache, puis recharge.
+// La connexion au compte est conservée (elle est stockée à part).
+async function viderDonneesLocales(e) {
+  if (e?.target) { e.target.disabled = true; e.target.textContent = "Nettoyage…"; }
+  try { await terminate(db); await clearIndexedDbPersistence(db); } catch (err) { console.warn(err); }
+  try {
+    for (const r of (await navigator.serviceWorker?.getRegistrations()) || []) await r.unregister();
+  } catch (err) { console.warn(err); }
+  try { for (const k of await caches.keys()) await caches.delete(k); } catch (err) { console.warn(err); }
+  location.reload();
+}
 
 // ---------- Catalogue et référentiel d'ingrédients (fichiers du dossier data/) ----------
 // On les charge avant tout le reste, car ils servent à comparer les recettes au garde-manger.

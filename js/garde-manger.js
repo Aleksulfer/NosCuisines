@@ -38,7 +38,10 @@ export function mount(el) {
       <h2>🛒 Liste de courses <span class="compte" id="gm-nb-courses"></span></h2>
       <p class="aide">Commune à tout le foyer. Touche ✓ quand c'est acheté : ça passe dans <strong>ta</strong> cuisine.</p>
       <ul id="gm-courses" class="liste-courses"></ul>
-      <button type="button" class="btn btn-secondaire btn-petit" id="gm-tout-achete">✓ Tout est acheté</button>
+      <div class="boutons-courses">
+        <button type="button" class="btn btn-secondaire btn-petit" id="gm-partager">📤 Partager la liste</button>
+        <button type="button" class="btn btn-secondaire btn-petit" id="gm-tout-achete">✓ Tout est acheté</button>
+      </div>
     </section>
 
     <h2>Ajouter un ingrédient chez toi</h2>
@@ -103,6 +106,8 @@ export function mount(el) {
       toast(`« ${nomAffiche(b.dataset.achete)} » rangé dans ta cuisine`);
     } else if ((b = t("[data-retirer-course]"))) {
       retirerDesCourses(b.dataset.retirerCourse);
+    } else if (t("#gm-partager")) {
+      partagerCourses();
     } else if (t("#gm-tout-achete")) {
       const courses = state.foyer.courses || [];
       if (courses.length && confirm(`Ranger les ${courses.length} ingrédients dans ta cuisine ?`)) {
@@ -114,6 +119,37 @@ export function mount(el) {
       toast(n ? "Ajouté à la liste de courses 🛒" : "Déjà dans la liste de courses");
     }
   });
+}
+
+// Envoie la liste de courses vers une autre appli (Google Keep, Samsung Notes, WhatsApp…)
+// grâce au menu de partage du téléphone. Sinon (ordinateur), la copie pour la coller où on veut.
+// Une ligne par ingrédient : dans Google Keep, « Afficher les cases à cocher » en fait une liste à cocher.
+async function partagerCourses() {
+  const courses = [...(state.foyer.courses || [])]
+    .sort((a, b) => nomAffiche(a).localeCompare(nomAffiche(b), "fr"));
+  if (!courses.length) return toast("La liste de courses est vide");
+  const lignes = courses.map((c) => {
+    const nom = nomAffiche(c).replace(/\s*\(.*?\)/g, "");
+    const pour = recettesPourCourse(c)
+      .map((x) => (x.quantite ? `${x.quantite} (${x.titre})` : x.titre)).join(" + ");
+    return pour ? `${nom} : ${pour}` : nom;
+  });
+  const texte = lignes.join("\n");
+
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: "Liste de courses", text: texte });
+      return;
+    } catch (e) {
+      if (e.name === "AbortError") return; // partage annulé
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(`Liste de courses\n${texte}`);
+    toast("Liste copiée : colle-la dans ton bloc-notes 📋");
+  } catch {
+    toast("Impossible de partager la liste sur cet appareil");
+  }
 }
 
 function afficherSuggestions() {
@@ -143,6 +179,7 @@ export function update() {
   const courses = state.foyer.courses || [];
   racine.querySelector("#gm-nb-courses").textContent = courses.length || "";
   racine.querySelector("#gm-tout-achete").hidden = courses.length < 2;
+  racine.querySelector("#gm-partager").hidden = courses.length === 0;
   racine.querySelector("#gm-courses").innerHTML = courses.length
     ? [...courses].sort((a, b) => nomAffiche(a).localeCompare(nomAffiche(b), "fr")).map((c) => `
         <li>

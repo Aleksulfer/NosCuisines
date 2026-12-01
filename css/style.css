@@ -551,3 +551,6 @@ span.ligne-poss-nom { cursor: default; }
 /* Ajustements : choix sur plusieurs lignes plutôt que coupés, pastilles sur la même ligne que l'ingrédient */
 .choix-cuisine-options { flex-wrap: wrap; overflow: visible; }
 .ingredients li .ligne-ing { min-width: 35%; }
+
+/* Boutons sous la liste de courses */
+.boutons-courses { display: flex; flex-wrap: wrap; gap: .5rem; }

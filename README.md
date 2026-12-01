@@ -18,6 +18,7 @@ On propose des recettes, les autres membres les valident, et l'appli vous dit ce
 | `firestore.rules` | Les règles de sécurité (qui a le droit de lire et d'écrire) |
 | `manifest.json` | Nom, icônes et couleurs : rend l'appli installable |
 | `sw.js` | Le « service worker » : permet d'ouvrir l'appli sans réseau |
+| `version.js` | Le numéro de version du site, affiché tout en bas de l'appli |
 | `css/style.css` | L'apparence |
 | `data/ingredients.json` | Le référentiel d'ingrédients (~530), avec leur catégorie, l'indication « basique » et parfois une équivalence (`remplace`) |
 | `data/recettes.json` | Le catalogue de 150 recettes de l'onglet « Idées » |
@@ -144,7 +145,10 @@ Ton dossier est déjà relié au dépôt GitHub `Aleksulfer/NosCuisines`.
   - pour ajouter un ingrédient, tape son nom et choisis dans les suggestions, ou parcours les catégories ;
   - les **basiques** (sel, poivre, huile, eau, sucre, farine, vinaigre) sont toujours considérés comme disponibles.
 - **🍳 Cuisine** : vos ustensiles.
-- **👤 Profil** : tes ingrédients « je n'aime pas », le code du foyer, la déconnexion.
+- **👤 Profil** : tes ingrédients « je n'aime pas », le code du foyer, la déconnexion, et la gestion du foyer :
+  - **🔄 Changer de foyer** : revenir à « Mes foyers » sans quitter celui-ci (on peut faire partie de plusieurs foyers) ;
+  - **🚪 Quitter ce foyer** : tu n'en fais plus partie (tu pourras revenir avec le code) ;
+  - **🗑️ Supprimer ce foyer** : efface ses recettes et son garde-manger pour tout le monde. C'est réservé à la personne qui l'a créé, ou au dernier membre restant, et il faut taper le code pour confirmer.
 
 L'appli marche aussi **hors ligne**. Les changements faits sans réseau sont envoyés automatiquement quand la connexion revient.
 
@@ -169,14 +173,14 @@ Le catalogue est un simple fichier texte, et non une base de données. Tu peux l
   Si l'ingrédient peut remplacer un ingrédient plus général utilisé par les recettes, ajoute `"remplace"`. Par exemple, `"remplace": "pates-courtes"` pour des penne : une recette qui demande des « pâtes courtes » sera alors considérée comme faisable.
 - **Une recette** : dans `data/recettes.json`, copie une recette existante. Dans `ingredients`, utilise les `id` du fichier d'ingrédients. Dans `ustensiles`, écris exactement les mêmes noms que dans l'onglet Cuisine (par exemple `"Four"`, `"Plat à gratin"`).
 - Attention aux virgules : une virgule entre chaque bloc, mais pas après le dernier. En cas d'erreur, l'onglet Idées affiche « Le catalogue n'a pas pu être chargé ».
-- Pense ensuite à changer la version dans `sw.js` (voir ci-dessous).
+- Pense ensuite à changer la version dans `version.js` (voir ci-dessous).
 
 ---
 
 ## 🔄 Mettre à jour l'appli après une modification
 
 1. Modifie les fichiers.
-2. Ouvre `sw.js` et augmente le numéro de version : `noscuisines-v2` → `noscuisines-v3`, et ainsi de suite.
+2. Ouvre `version.js` et augmente le numéro de version (`v7` → `v8`…) et la date. Elle s'affiche tout en bas de l'appli : c'est comme ça que tu vérifies, sur un téléphone, que la nouvelle version est bien arrivée.
 3. Envoie sur GitHub (Commit + Sync, comme à l'étape 4).
 4. Sur les téléphones, ferme complètement l'appli puis rouvre-la (parfois deux fois) pour récupérer la nouvelle version.
 
@@ -190,7 +194,7 @@ Le catalogue est un simple fichier texte, et non une base de données. Tu peux l
 | « Code introuvable, ou ce foyer est déjà complet » | Vérifie le code. Il ne contient jamais les caractères O, 0, I ou 1, pour éviter les confusions. |
 | Page blanche en local | Utilise Live Server avec `localhost`, pas un double-clic sur le fichier. |
 | Page 404 sur GitHub Pages | Attends 2 minutes ; vérifie que `index.html` est bien à la racine du dépôt et que Pages utilise la branche `main` / `(root)`. |
-| L'appli ne se met pas à jour | Change la VERSION dans `sw.js`, puis ferme et rouvre l'appli. |
+| L'appli ne se met pas à jour | Vérifie la version tout en bas de l'appli. Si c'est l'ancienne, ferme complètement l'appli et rouvre-la (parfois deux fois). |
 | Pas d'option « Sur l'écran d'accueil » sur iPhone | Il faut ouvrir le site dans **Safari**. |
 
 Pour voir les erreurs détaillées dans le navigateur de l'ordinateur : `F12` → onglet **Console**.

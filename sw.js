@@ -1,10 +1,13 @@
 // Service worker : garde une copie des fichiers de l'appli pour qu'elle s'ouvre même sans réseau.
-// 👉 Quand tu modifies l'appli, change le numéro de VERSION pour que les téléphones se mettent à jour.
-const VERSION = "noscuisines-v6";
+// 👉 Le numéro de version est dans version.js : change-le à chaque mise à jour
+//    pour que les téléphones téléchargent la nouvelle version.
+importScripts("./version.js");
+const VERSION = "noscuisines-" + self.NOSCUISINES_VERSION;
 
 const FICHIERS = [
   "./",
   "./index.html",
+  "./version.js",
   "./manifest.json",
   "./firebase-config.js",
   "./css/style.css",

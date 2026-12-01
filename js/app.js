@@ -3,7 +3,9 @@
 // 2. écoute en temps réel (onSnapshot) la fiche de l'utilisateur, son foyer et les recettes,
 // 3. affiche le bon écran et le bon onglet.
 import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-import { doc, collection, onSnapshot, updateDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import {
+  doc, collection, onSnapshot, updateDoc, setDoc, arrayUnion
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { auth, db } from "./firebase.js";
 import { state, moi, refFoyer } from "./state.js";
 import { esc, toast, fermerModal, partagerCode, sauver, majModale } from "./utils.js";
@@ -82,6 +84,8 @@ function ouvrirOnglet(nom) {
   const main = document.getElementById("contenu");
   main.innerHTML = "";
   ONGLETS[nom].mount(main);
+  // Version du site, tout en bas de l'onglet
+  main.insertAdjacentHTML("beforeend", `<p class="version-site">${esc(document.getElementById("version-site").textContent)}</p>`);
   ONGLETS[nom].update();
   majPastille();
   window.scrollTo(0, 0);
@@ -153,9 +157,18 @@ function ecouterFoyer(foyerId) {
   afficherEcran("chargement");
   surveillerChargement("foyer");
 
+  // Le foyer a été supprimé, ou on n'en fait plus partie : on revient à « Mes foyers »
+  // (il y restera affiché comme inaccessible, avec un bouton pour le retirer de la liste).
+  const foyerInaccessible = () => {
+    arreterFoyer();
+    afficherEcran("foyer");
+    toast("Ce foyer n'existe plus, ou tu n'en fais plus partie.");
+    sauver(setDoc(doc(db, "users", moi()), { foyerId: null }, { merge: true }));
+  };
+
   ecoutesFoyer.push(onSnapshot(doc(db, "foyers", foyerId), (snap) => {
     if (!snap.exists()) {
-      if (!snap.metadata.fromCache) { arreterFoyer(); afficherEcran("foyer"); }
+      if (!snap.metadata.fromCache) foyerInaccessible();
       return;
     }
     state.foyer = { id: snap.id, ...snap.data({ serverTimestamps: "estimate" }) };
@@ -164,6 +177,7 @@ function ecouterFoyer(foyerId) {
     migrerGardeManger(snap);
   }, (err) => {
     console.error(err);
+    if (err.code === "permission-denied") return foyerInaccessible();
     toast("Impossible d'ouvrir le foyer.");
     arreterFoyer();
     afficherEcran("foyer");
@@ -209,6 +223,10 @@ onAuthStateChanged(auth, (user) => {
   ecoutesUser.push(onSnapshot(doc(db, "users", user.uid), (snap) => {
     state.profil = snap.exists() ? snap.data() : null;
     const foyerId = state.profil?.foyerId || null;
+    // Compatibilité : les comptes créés avant « Mes foyers » n'ont pas encore la liste de leurs foyers
+    if (foyerId && !(state.profil.foyers || []).includes(foyerId) && !snap.metadata.hasPendingWrites) {
+      sauver(setDoc(doc(db, "users", user.uid), { foyers: arrayUnion(foyerId) }, { merge: true }));
+    }
     if (foyerId !== state.foyerId) {
       arreterFoyer();
       if (foyerId) ecouterFoyer(foyerId);

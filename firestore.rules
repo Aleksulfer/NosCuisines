@@ -55,9 +55,22 @@ service cloud.firestore {
           && request.resource.data.prenoms.diff(resource.data.prenoms).affectedKeys().hasOnly([request.auth.uid])
           && request.resource.data.nAimePas.diff(resource.data.nAimePas).affectedKeys().hasOnly([request.auth.uid])
         )
+        ||
+        // Cas 3 : un membre QUITTE le foyer : il ne retire que lui-même (et sa liste « je n'aime pas »).
+        // Le dernier membre ne peut pas quitter : il doit supprimer le foyer.
+        (
+          request.auth.uid in resource.data.membres
+          && resource.data.membres.size() > 1
+          && request.resource.data.membres == resource.data.membres.removeAll([request.auth.uid])
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['membres', 'nAimePas'])
+          && request.resource.data.nAimePas.diff(resource.data.nAimePas).affectedKeys().hasOnly([request.auth.uid])
+        )
       );
 
-      allow delete: if false;
+      // Supprimer le foyer : la personne qui l'a créé (premier de la liste) ou le dernier membre restant.
+      allow delete: if connecte()
+        && request.auth.uid in resource.data.membres
+        && (resource.data.membres[0] == request.auth.uid || resource.data.membres.size() == 1);
 
       // ---------- Recettes du foyer : réservées aux membres ----------
       match /recettes/{recetteId} {

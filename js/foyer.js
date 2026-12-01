@@ -1,23 +1,34 @@
-// Créer un foyer, rejoindre un foyer avec un code, et l'écran de mise en route.
+// Foyers : créer, rejoindre avec un code, « Mes foyers », changer, quitter, supprimer,
+// et l'écran de mise en route.
 import {
-  doc, setDoc, updateDoc, arrayUnion, serverTimestamp
+  doc, getDoc, setDoc, updateDoc, writeBatch, arrayUnion, arrayRemove, deleteField, serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { db } from "./firebase.js";
 import { state, moi, monPrenom, refFoyer, MAX_MEMBRES } from "./state.js";
-import { genererCode, htmlCode, sauver } from "./utils.js";
+import { esc, genererCode, htmlCode, sauver, toast } from "./utils.js";
 import { deconnexion } from "./auth.js";
 import * as Cuisine from "./cuisine.js";
 
 let racineChoix = null;
+const refMoi = () => doc(db, "users", moi());
 
-// ---------- Écran « Créer ou rejoindre un foyer » ----------
+// Infos affichées dans « Mes foyers » (code → { ok, noms } ou { ok: false } si plus accessible)
+const infosFoyers = new Map();
+
+// ---------- Écran « Mes foyers / Créer / Rejoindre » ----------
 export function mountChoix(el) {
   racineChoix = el;
+  infosFoyers.clear();
   el.innerHTML = `
     <div class="accueil">
       <img class="logo" src="icons/icon-192.png" alt="">
       <h1>Bonjour <span id="foyer-prenom"></span> 👋</h1>
-      <p class="sous-titre">Pour commencer, il vous faut un <strong>foyer</strong> : c'est l'espace que vous partagez à la maison.</p>
+      <p class="sous-titre" id="foyer-intro"></p>
+
+      <div class="carte" id="mes-foyers" hidden>
+        <h2>🏠 Mes foyers</h2>
+        <div id="mes-foyers-liste"></div>
+      </div>
 
       <div class="carte">
         <h2>C'est toi qui commences ?</h2>
@@ -78,12 +89,130 @@ export function mountChoix(el) {
   });
 
   el.querySelector("#btn-deco").addEventListener("click", deconnexion);
+
+  el.querySelector("#mes-foyers-liste").addEventListener("click", (e) => {
+    const ouvrir = e.target.closest("[data-ouvrir-foyer]");
+    if (ouvrir) {
+      sauver(setDoc(refMoi(), { foyerId: ouvrir.dataset.ouvrirFoyer }, { merge: true }));
+      return;
+    }
+    const retirer = e.target.closest("[data-retirer-foyer]");
+    if (retirer) sauver(setDoc(refMoi(), { foyers: arrayRemove(retirer.dataset.retirerFoyer) }, { merge: true }));
+  });
+
   updateChoix();
 }
 
 export function updateChoix() {
-  const span = racineChoix?.querySelector("#foyer-prenom");
+  if (!racineChoix) return;
+  const span = racineChoix.querySelector("#foyer-prenom");
   if (span) span.textContent = monPrenom();
+
+  const codes = state.profil?.foyers || [];
+  racineChoix.querySelector("#foyer-intro").innerHTML = codes.length
+    ? "Choisis un de tes foyers, ou crée-en / rejoins-en un autre."
+    : "Pour commencer, il vous faut un <strong>foyer</strong> : c'est l'espace que vous partagez à la maison.";
+  racineChoix.querySelector("#mes-foyers").hidden = codes.length === 0;
+  afficherMesFoyers();
+  chargerInfosFoyers(codes);
+}
+
+function afficherMesFoyers() {
+  const liste = racineChoix?.querySelector("#mes-foyers-liste");
+  if (!liste) return;
+  const codes = state.profil?.foyers || [];
+  liste.innerHTML = codes.map((code) => {
+    const info = infosFoyers.get(code);
+    if (info && info.ok === false) {
+      return `<div class="ligne-foyer ligne-foyer-off">
+        <div><strong>${esc(code)}</strong><br><span class="aide">Supprimé, ou tu n'en fais plus partie.</span></div>
+        <button type="button" class="btn btn-secondaire btn-petit" data-retirer-foyer="${esc(code)}">Retirer</button>
+      </div>`;
+    }
+    const noms = info?.noms ? info.noms.join(", ") : (info?.erreur ? "Indisponible hors ligne" : "Chargement…");
+    return `<div class="ligne-foyer">
+      <div><strong>${esc(noms)}</strong><br><span class="aide">Code ${esc(code)}</span></div>
+      <button type="button" class="btn btn-principal btn-petit" data-ouvrir-foyer="${esc(code)}">Ouvrir</button>
+    </div>`;
+  }).join("");
+}
+
+async function chargerInfosFoyers(codes) {
+  for (const code of codes) {
+    if (infosFoyers.has(code)) continue;
+    infosFoyers.set(code, {});
+    try {
+      const snap = await getDoc(doc(db, "foyers", code));
+      if (snap.exists()) {
+        const d = snap.data();
+        infosFoyers.set(code, { ok: true, noms: (d.membres || []).map((u) => d.prenoms?.[u] || "?") });
+      } else {
+        infosFoyers.set(code, { ok: false });
+      }
+    } catch (e) {
+      // « permission refusée » = foyer supprimé ou quitté ; sinon, sans doute hors ligne
+      infosFoyers.set(code, e.code === "permission-denied" ? { ok: false } : { erreur: true });
+    }
+    afficherMesFoyers();
+  }
+}
+
+// ---------- Actions depuis le profil ----------
+
+// Revenir à « Mes foyers » sans quitter le foyer actuel
+export function changerDeFoyer() {
+  sauver(setDoc(refMoi(), { foyerId: null }, { merge: true }));
+}
+
+export const peutQuitter = () => (state.foyer?.membres || []).length > 1;
+export const peutSupprimer = () => {
+  const membres = state.foyer?.membres || [];
+  return membres[0] === moi() || membres.length === 1;
+};
+
+// Quitter définitivement le foyer (on pourra le rejoindre à nouveau avec le code)
+export function quitterFoyer() {
+  if (!peutQuitter()) return toast("Tu es le dernier membre : supprime plutôt le foyer.");
+  if (!confirm("Quitter ce foyer ? Tu ne verras plus ses recettes. Tu pourras revenir plus tard avec son code.")) return;
+  const code = state.foyerId;
+  const uid = moi();
+  // D'abord on se détache (l'appli arrête d'écouter ce foyer), puis on se retire de ses membres.
+  sauver(setDoc(refMoi(), { foyerId: null, foyers: arrayRemove(code) }, { merge: true }));
+  sauver(updateDoc(doc(db, "foyers", code), { membres: arrayRemove(uid), [`nAimePas.${uid}`]: deleteField() }));
+  toast("Tu as quitté le foyer");
+}
+
+// Supprimer définitivement le foyer et toutes ses recettes
+export async function supprimerFoyer() {
+  if (!peutSupprimer()) return toast("Seule la personne qui a créé le foyer peut le supprimer.");
+  if (!navigator.onLine) return toast("Il faut être connecté à internet pour supprimer le foyer.");
+  const code = state.foyerId;
+  const nb = state.recettes.length;
+  const saisie = prompt(`Supprimer DÉFINITIVEMENT ce foyer, son garde-manger et ses ${nb} recette${nb > 1 ? "s" : ""}, pour tous ses membres ?\n\nPour confirmer, tape le code du foyer : ${code}`);
+  if (saisie === null) return;
+  if (saisie.trim().toUpperCase() !== code) return toast("Code incorrect : rien n'a été supprimé.");
+
+  const ids = state.recettes.map((r) => r.id);
+  // On sort d'abord du foyer (l'appli arrête de l'écouter et revient à « Mes foyers »)
+  sauver(setDoc(refMoi(), { foyerId: null }, { merge: true }));
+  toast("Suppression en cours…");
+  try {
+    // 1. Les recettes (par paquets de 400, la limite d'un envoi groupé étant de 500)
+    for (let i = 0; i < ids.length; i += 400) {
+      const lot = writeBatch(db);
+      ids.slice(i, i + 400).forEach((id) => lot.delete(doc(db, "foyers", code, "recettes", id)));
+      await lot.commit();
+    }
+    // 2. Le foyer lui-même, et on le retire de « Mes foyers »
+    const fin = writeBatch(db);
+    fin.delete(doc(db, "foyers", code));
+    fin.set(refMoi(), { foyers: arrayRemove(code) }, { merge: true });
+    await fin.commit();
+    toast("Foyer supprimé");
+  } catch (e) {
+    console.error(e);
+    toast("La suppression a échoué : " + (e.code || e.message));
+  }
 }
 
 async function creerFoyer() {
@@ -107,7 +236,8 @@ async function creerFoyer() {
       if (e.code === "permission-denied") continue;
       throw e;
     }
-    await setDoc(doc(db, "users", uid), { foyerId: code, prenom, email: state.user.email }, { merge: true });
+    await setDoc(doc(db, "users", uid),
+      { foyerId: code, foyers: arrayUnion(code), prenom, email: state.user.email }, { merge: true });
     return;
   }
   throw new Error("Aucun code libre trouvé");
@@ -122,7 +252,8 @@ async function rejoindreFoyer(code) {
     [`prenoms.${uid}`]: prenom,
     [`nAimePas.${uid}`]: []
   });
-  await setDoc(doc(db, "users", uid), { foyerId: code, prenom, email: state.user.email }, { merge: true });
+  await setDoc(doc(db, "users", uid),
+    { foyerId: code, foyers: arrayUnion(code), prenom, email: state.user.email }, { merge: true });
 }
 
 // ---------- Écran « Mise en route » (premier lancement du foyer) ----------

@@ -3,6 +3,7 @@ import { updateDoc, arrayUnion, arrayRemove } from "https://www.gstatic.com/fire
 import { state, moi, monPrenom, autresMembres, refFoyer, MAX_MEMBRES } from "./state.js";
 import { esc, memeNom, sansDoublons, htmlCode, sauver, toast } from "./utils.js";
 import { deconnexion } from "./auth.js";
+import * as Foyer from "./foyer.js";
 
 let racine = null;
 
@@ -33,6 +34,12 @@ export function mount(el) {
       <div id="pf-membres"></div>
       <p class="aide">Code du foyer :</p>
       <div id="pf-code"></div>
+      <div class="actions">
+        <button type="button" class="btn btn-secondaire" id="pf-changer">🔄 Changer de foyer (mes foyers)</button>
+        <button type="button" class="btn btn-secondaire" id="pf-quitter">🚪 Quitter ce foyer</button>
+        <button type="button" class="btn btn-danger" id="pf-supprimer">🗑️ Supprimer ce foyer</button>
+      </div>
+      <p class="aide" id="pf-aide-foyer"></p>
     </div>
 
     <button class="btn btn-secondaire btn-large" id="pf-deco">Se déconnecter</button>
@@ -56,6 +63,9 @@ export function mount(el) {
   });
 
   el.querySelector("#pf-deco").addEventListener("click", deconnexion);
+  el.querySelector("#pf-changer").addEventListener("click", Foyer.changerDeFoyer);
+  el.querySelector("#pf-quitter").addEventListener("click", Foyer.quitterFoyer);
+  el.querySelector("#pf-supprimer").addEventListener("click", Foyer.supprimerFoyer);
 }
 
 export function update() {
@@ -90,4 +100,11 @@ export function update() {
       ? `Encore ${places} place${places > 1 ? "s" : ""} : envoie le code pour inviter quelqu'un.`
       : `Le foyer est complet (${MAX_MEMBRES} personnes maximum).`}</p>`;
   racine.querySelector("#pf-code").innerHTML = htmlCode(state.foyerId);
+
+  // Quitter : impossible pour le dernier membre. Supprimer : la personne qui a créé le foyer, ou le dernier membre.
+  racine.querySelector("#pf-quitter").hidden = !Foyer.peutQuitter();
+  racine.querySelector("#pf-supprimer").hidden = !Foyer.peutSupprimer();
+  racine.querySelector("#pf-aide-foyer").textContent = Foyer.peutSupprimer()
+    ? "Supprimer le foyer efface ses recettes et son garde-manger pour tout le monde."
+    : "Seule la personne qui a créé le foyer peut le supprimer.";
 }

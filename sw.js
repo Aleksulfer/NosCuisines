@@ -54,9 +54,11 @@ self.addEventListener("fetch", (event) => {
 
   // Nos propres fichiers : on essaie le réseau d'abord (pour avoir la dernière version),
   // et si on est hors ligne, on prend la copie en cache.
+  // « no-cache » : on demande toujours au serveur si le fichier a changé (sinon le navigateur
+  // peut réutiliser une ancienne copie pendant 10 minutes).
   if (url.origin === self.location.origin) {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: "no-cache" })
         .then((rep) => {
           if (rep.ok) {
             const copie = rep.clone();

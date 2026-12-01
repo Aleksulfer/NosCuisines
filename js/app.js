@@ -277,7 +277,27 @@ onAuthStateChanged(auth, (user) => {
 
 // ---------- Service worker (mode hors ligne + installation) ----------
 if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js").catch((e) => console.warn("Service worker non enregistré", e));
+  // Y avait-il déjà une version installée ? (sinon, c'est la toute première visite : pas besoin de recharger)
+  const avaitUneVersion = !!navigator.serviceWorker.controller;
+
+  window.addEventListener("load", async () => {
+    try {
+      // updateViaCache « none » : on vérifie toujours la version (version.js) directement sur le serveur
+      const enregistrement = await navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" });
+      // Quand on revient sur l'appli (elle restait ouverte en arrière-plan), on cherche une mise à jour
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "visible") enregistrement.update().catch(() => {});
+      });
+    } catch (e) {
+      console.warn("Service worker non enregistré", e);
+    }
+  });
+
+  // Une nouvelle version vient de s'installer : on recharge pour l'afficher (une seule fois)
+  let rechargee = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (!avaitUneVersion || rechargee) return;
+    rechargee = true;
+    location.reload();
   });
 }

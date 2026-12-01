@@ -1,0 +1,189 @@
+// Chef d'orchestre de l'appli :
+// 1. écoute qui est connecté,
+// 2. écoute en temps réel (onSnapshot) la fiche de l'utilisateur, son foyer et les recettes,
+// 3. affiche le bon écran et le bon onglet.
+import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { doc, collection, onSnapshot, updateDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { auth, db } from "./firebase.js";
+import { state, moi, refFoyer } from "./state.js";
+import { esc, toast, fermerModal, partagerCode, sauver, majModale } from "./utils.js";
+import { ref, chargerReferentiel, resoudre } from "./referentiel.js";
+import * as Idees from "./idees.js";
+import * as Auth from "./auth.js";
+import * as Foyer from "./foyer.js";
+import * as Cuisine from "./cuisine.js";
+import * as GardeManger from "./garde-manger.js";
+import * as Profil from "./profil.js";
+import * as Recettes from "./recettes.js";
+
+// ---------- Catalogue et référentiel d'ingrédients (fichiers du dossier data/) ----------
+// On les charge avant tout le reste, car ils servent à comparer les recettes au garde-manger.
+try {
+  await chargerReferentiel();
+  // Liste de suggestions utilisée par les champs « ingrédient » (formulaire de recette, profil)
+  document.body.insertAdjacentHTML("beforeend",
+    `<datalist id="dl-ingredients">${ref.ingredients.map((i) => `<option value="${esc(i.nom)}">`).join("")}</datalist>`);
+} catch (e) {
+  console.error("Référentiel non chargé", e);
+}
+
+// ---------- Onglets ----------
+const ONGLETS = {
+  quoi: { mount: Recettes.mountQuoi, update: Recettes.updateQuoi },
+  idees: { mount: Idees.mount, update: Idees.update },
+  propositions: { mount: Recettes.mountPropositions, update: Recettes.updatePropositions },
+  garde: { mount: GardeManger.mount, update: GardeManger.update },
+  cuisine: { mount: (el) => Cuisine.mount(el), update: Cuisine.update },
+  profil: { mount: Profil.mount, update: Profil.update }
+};
+let ongletActif = localStorage.getItem("onglet") || "quoi";
+
+function ouvrirOnglet(nom) {
+  if (!ONGLETS[nom]) nom = "quoi";
+  ongletActif = nom;
+  localStorage.setItem("onglet", nom);
+  document.querySelectorAll(".onglets [data-onglet]").forEach((b) =>
+    b.setAttribute("aria-current", b.dataset.onglet === nom ? "page" : "false"));
+  const main = document.getElementById("contenu");
+  main.innerHTML = "";
+  ONGLETS[nom].mount(main);
+  ONGLETS[nom].update();
+  majPastille();
+  window.scrollTo(0, 0);
+}
+
+document.querySelectorAll(".onglets [data-onglet]").forEach((b) =>
+  b.addEventListener("click", () => ouvrirOnglet(b.dataset.onglet)));
+document.addEventListener("aller-onglet", (e) => ouvrirOnglet(e.detail));
+
+// Pastille rouge sur « Propositions » : nombre de recettes qui attendent MON avis.
+function majPastille() {
+  const n = state.recettes.filter((r) => r.statut === "proposee" && r.auteurId !== moi()).length;
+  const p = document.querySelector(".onglets .pastille");
+  p.textContent = n;
+  p.hidden = n === 0;
+}
+
+// Boutons « Partager le code » (présents à plusieurs endroits)
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-partager]");
+  if (b) partagerCode(b.dataset.partager);
+});
+
+// ---------- Écrans ----------
+const ECRANS = ["chargement", "auth", "foyer", "mise-en-route", "app"];
+let ecranActuel = "chargement";
+
+function afficherEcran(nom) {
+  if (nom === ecranActuel) return;
+  ecranActuel = nom;
+  for (const e of ECRANS) document.getElementById(`ecran-${e}`).hidden = e !== nom;
+  const el = document.getElementById(`ecran-${nom}`);
+  window.scrollTo(0, 0);
+  if (nom === "auth") Auth.mount(el);
+  if (nom === "foyer") Foyer.mountChoix(el);
+  if (nom === "mise-en-route") Foyer.mountMiseEnRoute(el);
+  if (nom === "app") ouvrirOnglet(ongletActif);
+}
+
+// Appelé à chaque changement de données : on remet à jour ce qui est affiché.
+function rafraichir() {
+  if (ecranActuel === "foyer") Foyer.updateChoix();
+  if (ecranActuel === "mise-en-route") Cuisine.update();
+  if (ecranActuel === "app") {
+    ONGLETS[ongletActif].update();
+    majPastille();
+    majModale(); // fiche recette ouverte : cases « on l'a » et badges à jour
+  }
+}
+
+// ---------- Écoutes en temps réel ----------
+let ecoutesUser = [];
+let ecoutesFoyer = [];
+
+function arreterFoyer() {
+  ecoutesFoyer.forEach((stop) => stop());
+  ecoutesFoyer = [];
+  state.foyerId = null;
+  state.foyer = null;
+  state.recettes = [];
+  state.recettesChargees = false;
+}
+
+function ecouterFoyer(foyerId) {
+  state.foyerId = foyerId;
+  afficherEcran("chargement");
+
+  ecoutesFoyer.push(onSnapshot(doc(db, "foyers", foyerId), (snap) => {
+    if (!snap.exists()) {
+      if (!snap.metadata.fromCache) { arreterFoyer(); afficherEcran("foyer"); }
+      return;
+    }
+    state.foyer = { id: snap.id, ...snap.data({ serverTimestamps: "estimate" }) };
+    afficherEcran(state.foyer.miseEnRouteFaite ? "app" : "mise-en-route");
+    rafraichir();
+    migrerGardeManger(snap);
+  }, (err) => {
+    console.error(err);
+    toast("Impossible d'ouvrir le foyer.");
+    arreterFoyer();
+    afficherEcran("foyer");
+  }));
+
+  ecoutesFoyer.push(onSnapshot(collection(db, "foyers", foyerId, "recettes"), (snap) => {
+    state.recettes = snap.docs.map((d) => ({ id: d.id, ...d.data({ serverTimestamps: "estimate" }) }));
+    state.recettesChargees = true;
+    rafraichir();
+  }, (err) => console.error(err)));
+}
+
+// Compatibilité : les éléments du garde-manger saisis en texte libre (« Œufs », « Pommes de terre »)
+// sont remplacés par l'id du référentiel quand on les reconnaît. Une fois par foyer et par session,
+// et seulement avec des données fraîches du serveur.
+let migrationFaitePour = null;
+function migrerGardeManger(snap) {
+  if (!ref.charge || snap.metadata.fromCache || snap.metadata.hasPendingWrites) return;
+  if (migrationFaitePour === state.foyerId) return;
+  migrationFaitePour = state.foyerId;
+  const actuel = state.foyer.gardeManger || [];
+  const nouveau = [];
+  for (const e of actuel) {
+    const valeur = resoudre(e)?.id || e;
+    if (!nouveau.includes(valeur)) nouveau.push(valeur);
+  }
+  const change = nouveau.length !== actuel.length || nouveau.some((v, i) => v !== actuel[i]);
+  if (change) sauver(updateDoc(refFoyer(), { gardeManger: nouveau }));
+}
+
+onAuthStateChanged(auth, (user) => {
+  ecoutesUser.forEach((stop) => stop());
+  ecoutesUser = [];
+  arreterFoyer();
+  fermerModal();
+  state.user = user;
+  state.profil = null;
+
+  if (!user) { afficherEcran("auth"); return; }
+  afficherEcran("chargement");
+
+  ecoutesUser.push(onSnapshot(doc(db, "users", user.uid), (snap) => {
+    state.profil = snap.exists() ? snap.data() : null;
+    const foyerId = state.profil?.foyerId || null;
+    if (foyerId !== state.foyerId) {
+      arreterFoyer();
+      if (foyerId) ecouterFoyer(foyerId);
+    }
+    if (!foyerId) afficherEcran("foyer");
+    rafraichir();
+  }, (err) => {
+    console.error(err);
+    afficherEcran("foyer");
+  }));
+});
+
+// ---------- Service worker (mode hors ligne + installation) ----------
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch((e) => console.warn("Service worker non enregistré", e));
+  });
+}

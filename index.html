@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NosCuisines</title>
+  <meta name="description" content="Les recettes de votre foyer, à deux.">
+  <meta name="theme-color" content="#E07A3F">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+
+  <!-- iPhone / iPad -->
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="NosCuisines">
+  <meta name="format-detection" content="telephone=no">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <!-- Chaque « écran » est une zone ; une seule est visible à la fois. -->
+  <div id="ecran-chargement" class="ecran">
+    <div class="chargement">
+      <img src="icons/icon-192.png" alt="">
+      <p>Chargement…</p>
+    </div>
+  </div>
+
+  <div id="ecran-auth" class="ecran" hidden></div>
+  <div id="ecran-foyer" class="ecran" hidden></div>
+  <div id="ecran-mise-en-route" class="ecran" hidden></div>
+
+  <div id="ecran-app" class="ecran" hidden>
+    <main id="contenu" class="page"></main>
+    <nav class="onglets" aria-label="Navigation principale">
+      <button type="button" data-onglet="quoi"><span class="ico">🍽️</span><span class="lib">On fait quoi ?</span></button>
+      <button type="button" data-onglet="idees"><span class="ico">💡</span><span class="lib">Idées</span></button>
+      <button type="button" data-onglet="propositions"><span class="ico">📝</span><span class="lib">Propositions</span><span class="pastille" hidden></span></button>
+      <button type="button" data-onglet="garde"><span class="ico">🥕</span><span class="lib">Garde-manger</span></button>
+      <button type="button" data-onglet="cuisine"><span class="ico">🍳</span><span class="lib">Cuisine</span></button>
+      <button type="button" data-onglet="profil"><span class="ico">👤</span><span class="lib">Profil</span></button>
+    </nav>
+  </div>
+
+  <div id="modal" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>NosCuisines a besoin de JavaScript pour fonctionner.</noscript>
+</body>
+</html>

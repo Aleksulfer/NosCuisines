@@ -1,0 +1,3486 @@
+[
+ {
+  "id": "ail",
+  "nom": "Ail",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "oignon",
+  "nom": "Oignon",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "oignon-rouge",
+  "nom": "Oignon rouge",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "oignon-blanc",
+  "nom": "Oignon blanc",
+  "categorie": "Légumes",
+  "basique": false,
+  "remplace": "oignon"
+ },
+ {
+  "id": "echalote",
+  "nom": "Échalote",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "oignon-nouveau",
+  "nom": "Oignon nouveau (cébette)",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "cebette"
+  ]
+ },
+ {
+  "id": "carotte",
+  "nom": "Carotte",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "pomme-de-terre",
+  "nom": "Pomme de terre",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "patate",
+   "pdt"
+  ]
+ },
+ {
+  "id": "patate-douce",
+  "nom": "Patate douce",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "courgette",
+  "nom": "Courgette",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "aubergine",
+  "nom": "Aubergine",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "poivron-rouge",
+  "nom": "Poivron rouge",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "poivron"
+  ]
+ },
+ {
+  "id": "poivron-vert",
+  "nom": "Poivron vert",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "poivron-jaune",
+  "nom": "Poivron jaune",
+  "categorie": "Légumes",
+  "basique": false,
+  "remplace": "poivron-rouge"
+ },
+ {
+  "id": "tomate",
+  "nom": "Tomate",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "tomate-cerise",
+  "nom": "Tomates cerises",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "concombre",
+  "nom": "Concombre",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "salade",
+  "nom": "Salade verte (laitue, batavia)",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "laitue",
+   "batavia",
+   "salade"
+  ]
+ },
+ {
+  "id": "laitue-romaine",
+  "nom": "Salade romaine",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "romaine"
+  ],
+  "remplace": "salade"
+ },
+ {
+  "id": "frisee",
+  "nom": "Salade frisée",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "frisee"
+  ],
+  "remplace": "salade"
+ },
+ {
+  "id": "scarole",
+  "nom": "Scarole",
+  "categorie": "Légumes",
+  "basique": false,
+  "remplace": "salade"
+ },
+ {
+  "id": "mesclun",
+  "nom": "Mesclun (jeunes pousses)",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "jeunes pousses"
+  ],
+  "remplace": "salade"
+ },
+ {
+  "id": "mache",
+  "nom": "Mâche",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "roquette",
+  "nom": "Roquette",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "cresson",
+  "nom": "Cresson",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "epinards",
+  "nom": "Épinards",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "pousses d'épinards"
+  ]
+ },
+ {
+  "id": "chou-fleur",
+  "nom": "Chou-fleur",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "brocoli",
+  "nom": "Brocoli",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "romanesco",
+  "nom": "Chou romanesco",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "chou-vert",
+  "nom": "Chou vert",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "chou-blanc",
+  "nom": "Chou blanc",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "chou-rouge",
+  "nom": "Chou rouge",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "chou-chinois",
+  "nom": "Chou chinois (pé-tsaï)",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "pak-choi",
+  "nom": "Pak choï",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "bok choy"
+  ]
+ },
+ {
+  "id": "chou-kale",
+  "nom": "Chou kale",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "chou-bruxelles",
+  "nom": "Choux de Bruxelles",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "chou-rave",
+  "nom": "Chou-rave",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "poireau",
+  "nom": "Poireau",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "celeri-branche",
+  "nom": "Céleri branche",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "celeri-rave",
+  "nom": "Céleri-rave",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "fenouil",
+  "nom": "Fenouil",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "navet",
+  "nom": "Navet",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "radis",
+  "nom": "Radis",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "radis-noir",
+  "nom": "Radis noir",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "betterave",
+  "nom": "Betterave cuite",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "betterave-crue",
+  "nom": "Betterave crue",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "haricots-verts",
+  "nom": "Haricots verts",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "haricots-beurre",
+  "nom": "Haricots beurre",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "pois-gourmands",
+  "nom": "Pois gourmands",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "feves",
+  "nom": "Fèves",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "asperge",
+  "nom": "Asperges vertes",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "asperge"
+  ]
+ },
+ {
+  "id": "asperge-blanche",
+  "nom": "Asperges blanches",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "artichaut",
+  "nom": "Artichaut",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "endive",
+  "nom": "Endive",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "avocat",
+  "nom": "Avocat",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "panais",
+  "nom": "Panais",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "topinambour",
+  "nom": "Topinambour",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "rutabaga",
+  "nom": "Rutabaga",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "salsifis",
+  "nom": "Salsifis",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "blette",
+  "nom": "Blettes",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "potiron",
+  "nom": "Potiron",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "courge",
+   "citrouille"
+  ]
+ },
+ {
+  "id": "potimarron",
+  "nom": "Potimarron",
+  "categorie": "Légumes",
+  "basique": false,
+  "remplace": "potiron"
+ },
+ {
+  "id": "butternut",
+  "nom": "Butternut",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "courge-spaghetti",
+  "nom": "Courge spaghetti",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "patisson",
+  "nom": "Pâtisson",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "pousses-soja",
+  "nom": "Pousses de soja",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "germes de soja"
+  ]
+ },
+ {
+  "id": "champignon",
+  "nom": "Champignons de Paris",
+  "categorie": "Légumes",
+  "basique": false,
+  "alias": [
+   "champignon"
+  ]
+ },
+ {
+  "id": "shiitake",
+  "nom": "Shiitakés",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "pleurotes",
+  "nom": "Pleurotes",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "girolles",
+  "nom": "Girolles",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "cepes",
+  "nom": "Cèpes",
+  "categorie": "Légumes",
+  "basique": false
+ },
+ {
+  "id": "citron",
+  "nom": "Citron",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "citron-vert",
+  "nom": "Citron vert",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "orange",
+  "nom": "Orange",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "pamplemousse",
+  "nom": "Pamplemousse",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "clementine",
+  "nom": "Clémentines",
+  "categorie": "Fruits",
+  "basique": false,
+  "alias": [
+   "mandarine"
+  ]
+ },
+ {
+  "id": "pomme",
+  "nom": "Pomme",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "poire",
+  "nom": "Poire",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "coing",
+  "nom": "Coing",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "banane",
+  "nom": "Banane",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "fraise",
+  "nom": "Fraises",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "framboise",
+  "nom": "Framboises",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "myrtille",
+  "nom": "Myrtilles",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "mure",
+  "nom": "Mûres",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "groseille",
+  "nom": "Groseilles",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "cassis",
+  "nom": "Cassis",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "cerise",
+  "nom": "Cerises",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "abricot",
+  "nom": "Abricots",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "peche",
+  "nom": "Pêches",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "nectarine",
+  "nom": "Nectarines",
+  "categorie": "Fruits",
+  "basique": false,
+  "alias": [
+   "brugnon"
+  ]
+ },
+ {
+  "id": "prune",
+  "nom": "Prunes (quetsches)",
+  "categorie": "Fruits",
+  "basique": false,
+  "alias": [
+   "quetsche"
+  ]
+ },
+ {
+  "id": "mirabelle",
+  "nom": "Mirabelles",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "raisin",
+  "nom": "Raisin",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "figue",
+  "nom": "Figues",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "kiwi",
+  "nom": "Kiwi",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "ananas",
+  "nom": "Ananas",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "mangue",
+  "nom": "Mangue",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "papaye",
+  "nom": "Papaye",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "fruit-passion",
+  "nom": "Fruit de la passion",
+  "categorie": "Fruits",
+  "basique": false,
+  "alias": [
+   "maracuja"
+  ]
+ },
+ {
+  "id": "litchi",
+  "nom": "Litchis",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "grenade",
+  "nom": "Grenade",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "kaki",
+  "nom": "Kaki",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "melon",
+  "nom": "Melon",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "pasteque",
+  "nom": "Pastèque",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "rhubarbe",
+  "nom": "Rhubarbe",
+  "categorie": "Fruits",
+  "basique": false
+ },
+ {
+  "id": "poulet-blanc",
+  "nom": "Blanc de poulet",
+  "categorie": "Viandes & volailles",
+  "basique": false,
+  "alias": [
+   "escalope de poulet",
+   "filet de poulet",
+   "poulet"
+  ]
+ },
+ {
+  "id": "poulet-cuisse",
+  "nom": "Cuisses de poulet",
+  "categorie": "Viandes & volailles",
+  "basique": false,
+  "alias": [
+   "pilon de poulet",
+   "pilons"
+  ]
+ },
+ {
+  "id": "poulet-entier",
+  "nom": "Poulet entier",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "dinde",
+  "nom": "Escalope de dinde",
+  "categorie": "Viandes & volailles",
+  "basique": false,
+  "alias": [
+   "dinde"
+  ]
+ },
+ {
+  "id": "pintade",
+  "nom": "Pintade",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "caille",
+  "nom": "Cailles",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "magret",
+  "nom": "Magret de canard",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "canard-confit",
+  "nom": "Cuisses de canard confites",
+  "categorie": "Viandes & volailles",
+  "basique": false,
+  "alias": [
+   "confit de canard"
+  ]
+ },
+ {
+  "id": "foies-volaille",
+  "nom": "Foies de volaille",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "gesiers",
+  "nom": "Gésiers confits",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "boeuf-hache",
+  "nom": "Viande hachée de bœuf",
+  "categorie": "Viandes & volailles",
+  "basique": false,
+  "alias": [
+   "steak haché",
+   "boeuf haché",
+   "viande hachée"
+  ]
+ },
+ {
+  "id": "steak",
+  "nom": "Steak de bœuf (rumsteck, bavette)",
+  "categorie": "Viandes & volailles",
+  "basique": false,
+  "alias": [
+   "bavette",
+   "rumsteck",
+   "entrecote",
+   "steak"
+  ]
+ },
+ {
+  "id": "boeuf-roti",
+  "nom": "Rôti de bœuf",
+  "categorie": "Viandes & volailles",
+  "basique": false,
+  "alias": [
+   "rosbif"
+  ]
+ },
+ {
+  "id": "boeuf-braiser",
+  "nom": "Bœuf à braiser (paleron, joue)",
+  "categorie": "Viandes & volailles",
+  "basique": false,
+  "alias": [
+   "paleron",
+   "boeuf bourguignon",
+   "joue de boeuf"
+  ]
+ },
+ {
+  "id": "veau-escalope",
+  "nom": "Escalope de veau",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "veau-blanquette",
+  "nom": "Veau pour blanquette (épaule, tendron)",
+  "categorie": "Viandes & volailles",
+  "basique": false,
+  "alias": [
+   "tendron"
+  ]
+ },
+ {
+  "id": "veau-roti",
+  "nom": "Rôti de veau",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "veau-jarret",
+  "nom": "Jarret de veau (osso buco)",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "porc-filet-mignon",
+  "nom": "Filet mignon de porc",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "porc-cote",
+  "nom": "Côtes de porc",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "porc-roti",
+  "nom": "Rôti de porc",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "porc-echine",
+  "nom": "Échine de porc (sauté de porc)",
+  "categorie": "Viandes & volailles",
+  "basique": false,
+  "alias": [
+   "sauté de porc"
+  ]
+ },
+ {
+  "id": "porc-travers",
+  "nom": "Travers de porc",
+  "categorie": "Viandes & volailles",
+  "basique": false,
+  "alias": [
+   "ribs"
+  ]
+ },
+ {
+  "id": "porc-poitrine",
+  "nom": "Poitrine de porc fraîche",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "agneau-gigot",
+  "nom": "Gigot d'agneau",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "agneau-epaule",
+  "nom": "Épaule d'agneau",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "agneau-cotelettes",
+  "nom": "Côtelettes d'agneau",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "agneau-souris",
+  "nom": "Souris d'agneau",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "lapin",
+  "nom": "Lapin",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "chair-saucisse",
+  "nom": "Chair à saucisse",
+  "categorie": "Viandes & volailles",
+  "basique": false
+ },
+ {
+  "id": "lardons",
+  "nom": "Lardons",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "bacon",
+  "nom": "Bacon",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "poitrine-fumee",
+  "nom": "Poitrine fumée (tranches)",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "jambon",
+  "nom": "Jambon blanc",
+  "categorie": "Charcuterie",
+  "basique": false,
+  "alias": [
+   "jambon de paris"
+  ]
+ },
+ {
+  "id": "jambon-cru",
+  "nom": "Jambon cru",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "blanc-dinde",
+  "nom": "Blanc de dinde (tranches)",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "chorizo",
+  "nom": "Chorizo",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "saucisson",
+  "nom": "Saucisson sec",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "salami",
+  "nom": "Salami",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "pancetta",
+  "nom": "Pancetta",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "coppa",
+  "nom": "Coppa",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "saucisse-toulouse",
+  "nom": "Saucisses de Toulouse",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "saucisse-strasbourg",
+  "nom": "Saucisses de Strasbourg (knacki)",
+  "categorie": "Charcuterie",
+  "basique": false,
+  "alias": [
+   "knacki",
+   "saucisse knack"
+  ]
+ },
+ {
+  "id": "saucisse-morteau",
+  "nom": "Saucisse de Morteau",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "saucisse-montbeliard",
+  "nom": "Saucisse de Montbéliard",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "saucisse-volaille",
+  "nom": "Saucisses de volaille",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "merguez",
+  "nom": "Merguez",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "chipolata",
+  "nom": "Chipolatas",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "boudin-noir",
+  "nom": "Boudin noir",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "boudin-blanc",
+  "nom": "Boudin blanc",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "andouillette",
+  "nom": "Andouillette",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "petit-sale",
+  "nom": "Petit salé",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "rillettes",
+  "nom": "Rillettes",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "pate-campagne",
+  "nom": "Pâté de campagne",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "foie-gras",
+  "nom": "Foie gras",
+  "categorie": "Charcuterie",
+  "basique": false
+ },
+ {
+  "id": "saumon",
+  "nom": "Pavés de saumon",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false,
+  "alias": [
+   "saumon"
+  ]
+ },
+ {
+  "id": "saumon-fume",
+  "nom": "Saumon fumé",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "truite",
+  "nom": "Filets de truite",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "truite-fumee",
+  "nom": "Truite fumée",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "cabillaud",
+  "nom": "Dos de cabillaud",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false,
+  "alias": [
+   "poisson blanc"
+  ]
+ },
+ {
+  "id": "lieu",
+  "nom": "Lieu noir",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false,
+  "remplace": "cabillaud"
+ },
+ {
+  "id": "merlu",
+  "nom": "Merlu (colin)",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false,
+  "alias": [
+   "colin"
+  ],
+  "remplace": "cabillaud"
+ },
+ {
+  "id": "merlan",
+  "nom": "Merlan",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false,
+  "remplace": "cabillaud"
+ },
+ {
+  "id": "eglefin",
+  "nom": "Haddock (églefin fumé)",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false,
+  "alias": [
+   "haddock"
+  ]
+ },
+ {
+  "id": "lotte",
+  "nom": "Lotte",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "bar",
+  "nom": "Bar (loup)",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false,
+  "alias": [
+   "loup"
+  ]
+ },
+ {
+  "id": "dorade",
+  "nom": "Dorade",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "sole",
+  "nom": "Sole",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "raie",
+  "nom": "Raie",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "morue",
+  "nom": "Morue salée",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "thon-frais",
+  "nom": "Thon frais",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "thon",
+  "nom": "Thon en boîte",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false,
+  "alias": [
+   "thon"
+  ]
+ },
+ {
+  "id": "sardines",
+  "nom": "Sardines fraîches",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "sardines-huile",
+  "nom": "Sardines à l'huile",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "maquereau-frais",
+  "nom": "Maquereaux frais",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "maquereau",
+  "nom": "Maquereaux en boîte",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "hareng",
+  "nom": "Harengs fumés",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "anchois",
+  "nom": "Anchois",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "crevettes",
+  "nom": "Crevettes",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "gambas",
+  "nom": "Gambas",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false,
+  "remplace": "crevettes"
+ },
+ {
+  "id": "langoustines",
+  "nom": "Langoustines",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "crabe",
+  "nom": "Miettes de crabe",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "moules",
+  "nom": "Moules",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "palourdes",
+  "nom": "Palourdes",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "coques",
+  "nom": "Coques",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "huitres",
+  "nom": "Huîtres",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "saint-jacques",
+  "nom": "Noix de Saint-Jacques",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "calamars",
+  "nom": "Calamars (encornets)",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false,
+  "alias": [
+   "encornets"
+  ]
+ },
+ {
+  "id": "poulpe",
+  "nom": "Poulpe",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "seiche",
+  "nom": "Seiche",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "surimi",
+  "nom": "Surimi",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "oeufs-lump",
+  "nom": "Œufs de lump",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "tarama",
+  "nom": "Tarama",
+  "categorie": "Poissons & fruits de mer",
+  "basique": false
+ },
+ {
+  "id": "oeuf",
+  "nom": "Œufs",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "alias": [
+   "oeuf"
+  ]
+ },
+ {
+  "id": "lait",
+  "nom": "Lait",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "beurre",
+  "nom": "Beurre",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "beurre-demi-sel",
+  "nom": "Beurre demi-sel",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "remplace": "beurre"
+ },
+ {
+  "id": "creme-epaisse",
+  "nom": "Crème fraîche épaisse",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "alias": [
+   "creme fraiche"
+  ]
+ },
+ {
+  "id": "creme-legere",
+  "nom": "Crème fraîche légère",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "remplace": "creme-epaisse"
+ },
+ {
+  "id": "creme-liquide",
+  "nom": "Crème liquide",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "alias": [
+   "creme fleurette"
+  ]
+ },
+ {
+  "id": "chantilly",
+  "nom": "Crème chantilly (bombe)",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "yaourt",
+  "nom": "Yaourt nature",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "alias": [
+   "yaourt"
+  ]
+ },
+ {
+  "id": "yaourt-grec",
+  "nom": "Yaourt à la grecque",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "remplace": "yaourt"
+ },
+ {
+  "id": "skyr",
+  "nom": "Skyr",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "fromage-blanc",
+  "nom": "Fromage blanc",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "faisselle",
+  "nom": "Faisselle",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "petits-suisses",
+  "nom": "Petits-suisses",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "mascarpone",
+  "nom": "Mascarpone",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "lait-ribot",
+  "nom": "Lait fermenté (lait ribot, babeurre)",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "alias": [
+   "babeurre"
+  ]
+ },
+ {
+  "id": "lait-amande",
+  "nom": "Boisson à l'amande",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "alias": [
+   "lait d'amande"
+  ]
+ },
+ {
+  "id": "lait-avoine",
+  "nom": "Boisson à l'avoine",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "alias": [
+   "lait d'avoine"
+  ]
+ },
+ {
+  "id": "lait-soja",
+  "nom": "Boisson au soja",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "alias": [
+   "lait de soja"
+  ]
+ },
+ {
+  "id": "creme-vegetale",
+  "nom": "Crème végétale (soja, avoine)",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "tofu",
+  "nom": "Tofu",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "tofu-fume",
+  "nom": "Tofu fumé",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "pate-brisee",
+  "nom": "Pâte brisée",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "pate-feuilletee",
+  "nom": "Pâte feuilletée",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "pate-sablee",
+  "nom": "Pâte sablée",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "pate-pizza",
+  "nom": "Pâte à pizza",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "pate-filo",
+  "nom": "Feuilles de brick ou filo",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "alias": [
+   "brick",
+   "filo"
+  ]
+ },
+ {
+  "id": "gnocchis",
+  "nom": "Gnocchis",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "raviolis",
+  "nom": "Raviolis frais",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "tortellini",
+  "nom": "Tortellini",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "pates-fraiches",
+  "nom": "Pâtes fraîches (tagliatelles, fettuccine)",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false,
+  "remplace": "tagliatelles"
+ },
+ {
+  "id": "houmous",
+  "nom": "Houmous tout prêt",
+  "categorie": "Crèmerie, œufs & frais",
+  "basique": false
+ },
+ {
+  "id": "gruyere-rape",
+  "nom": "Gruyère râpé",
+  "categorie": "Fromages",
+  "basique": false,
+  "alias": [
+   "fromage rapé",
+   "emmental rapé"
+  ]
+ },
+ {
+  "id": "emmental",
+  "nom": "Emmental",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "comte",
+  "nom": "Comté",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "beaufort",
+  "nom": "Beaufort",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "parmesan",
+  "nom": "Parmesan",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "pecorino",
+  "nom": "Pecorino",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "mozzarella",
+  "nom": "Mozzarella",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "burrata",
+  "nom": "Burrata",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "feta",
+  "nom": "Feta",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "halloumi",
+  "nom": "Halloumi",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "chevre",
+  "nom": "Bûche de chèvre",
+  "categorie": "Fromages",
+  "basique": false,
+  "alias": [
+   "chevre",
+   "fromage de chevre"
+  ]
+ },
+ {
+  "id": "chevre-frais",
+  "nom": "Chèvre frais",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "crottin",
+  "nom": "Crottin de chèvre",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "reblochon",
+  "nom": "Reblochon",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "raclette",
+  "nom": "Fromage à raclette",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "tomme",
+  "nom": "Tomme de Savoie",
+  "categorie": "Fromages",
+  "basique": false,
+  "alias": [
+   "tomme"
+  ]
+ },
+ {
+  "id": "saint-nectaire",
+  "nom": "Saint-nectaire",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "cantal",
+  "nom": "Cantal",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "morbier",
+  "nom": "Morbier",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "mont-d-or",
+  "nom": "Mont-d'or",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "camembert",
+  "nom": "Camembert",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "brie",
+  "nom": "Brie",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "coulommiers",
+  "nom": "Coulommiers",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "munster",
+  "nom": "Munster",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "maroilles",
+  "nom": "Maroilles",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "pont-leveque",
+  "nom": "Pont-l'évêque",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "saint-marcellin",
+  "nom": "Saint-marcellin",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "bleu",
+  "nom": "Roquefort (ou bleu)",
+  "categorie": "Fromages",
+  "basique": false,
+  "alias": [
+   "roquefort"
+  ]
+ },
+ {
+  "id": "fourme",
+  "nom": "Fourme d'Ambert",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "gorgonzola",
+  "nom": "Gorgonzola",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "cheddar",
+  "nom": "Cheddar",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "mimolette",
+  "nom": "Mimolette",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "gouda",
+  "nom": "Gouda",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "ricotta",
+  "nom": "Ricotta",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "fromage-frais-herbes",
+  "nom": "Fromage frais ail et fines herbes",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "fromage-frais-nature",
+  "nom": "Fromage frais à tartiner nature",
+  "categorie": "Fromages",
+  "basique": false,
+  "alias": [
+   "fromage frais",
+   "cream cheese",
+   "philadelphia"
+  ]
+ },
+ {
+  "id": "cancoillotte",
+  "nom": "Cancoillotte",
+  "categorie": "Fromages",
+  "basique": false
+ },
+ {
+  "id": "spaghetti",
+  "nom": "Spaghetti",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "linguine",
+  "nom": "Linguine",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "spaghetti"
+ },
+ {
+  "id": "tagliatelles",
+  "nom": "Tagliatelles",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "pates-courtes",
+  "nom": "Pâtes courtes",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "alias": [
+   "pates"
+  ]
+ },
+ {
+  "id": "penne",
+  "nom": "Penne",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "pates-courtes"
+ },
+ {
+  "id": "fusilli",
+  "nom": "Fusilli",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "pates-courtes"
+ },
+ {
+  "id": "farfalle",
+  "nom": "Farfalle",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "pates-courtes"
+ },
+ {
+  "id": "macaronis",
+  "nom": "Macaronis",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "pates-courtes"
+ },
+ {
+  "id": "coquillettes",
+  "nom": "Coquillettes",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "pates-courtes"
+ },
+ {
+  "id": "pates-completes",
+  "nom": "Pâtes complètes",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "pates-courtes"
+ },
+ {
+  "id": "lasagnes",
+  "nom": "Feuilles de lasagnes",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "alias": [
+   "lasagne"
+  ]
+ },
+ {
+  "id": "vermicelles",
+  "nom": "Vermicelles",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "nouilles",
+  "nom": "Nouilles chinoises",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "alias": [
+   "nouille"
+  ]
+ },
+ {
+  "id": "nouilles-riz",
+  "nom": "Nouilles de riz",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "riz",
+  "nom": "Riz",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "riz-basmati",
+  "nom": "Riz basmati",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "riz"
+ },
+ {
+  "id": "riz-thai",
+  "nom": "Riz thaï",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "riz"
+ },
+ {
+  "id": "riz-complet",
+  "nom": "Riz complet",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "riz"
+ },
+ {
+  "id": "riz-rond",
+  "nom": "Riz rond (pour riz au lait)",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "remplace": "riz"
+ },
+ {
+  "id": "riz-arborio",
+  "nom": "Riz à risotto (arborio)",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "alias": [
+   "riz arborio"
+  ]
+ },
+ {
+  "id": "semoule",
+  "nom": "Semoule",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "alias": [
+   "couscous"
+  ]
+ },
+ {
+  "id": "quinoa",
+  "nom": "Quinoa",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "boulgour",
+  "nom": "Boulgour",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "polenta",
+  "nom": "Polenta",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "epeautre",
+  "nom": "Petit épeautre",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "ble",
+  "nom": "Blé précuit (type Ebly)",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "alias": [
+   "ebly"
+  ]
+ },
+ {
+  "id": "sarrasin",
+  "nom": "Sarrasin (kasha)",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false,
+  "alias": [
+   "kasha"
+  ]
+ },
+ {
+  "id": "flocons-avoine",
+  "nom": "Flocons d'avoine",
+  "categorie": "Pâtes, riz & céréales",
+  "basique": false
+ },
+ {
+  "id": "lentilles-vertes",
+  "nom": "Lentilles vertes",
+  "categorie": "Légumes secs & conserves",
+  "basique": false,
+  "alias": [
+   "lentille"
+  ]
+ },
+ {
+  "id": "lentilles-corail",
+  "nom": "Lentilles corail",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "pois-casses",
+  "nom": "Pois cassés",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "pois-chiches",
+  "nom": "Pois chiches (conserve)",
+  "categorie": "Légumes secs & conserves",
+  "basique": false,
+  "alias": [
+   "pois chiche"
+  ]
+ },
+ {
+  "id": "haricots-rouges",
+  "nom": "Haricots rouges (conserve)",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "haricots-blancs",
+  "nom": "Haricots blancs (conserve)",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "flageolets",
+  "nom": "Flageolets",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "haricots-noirs",
+  "nom": "Haricots noirs",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "mais",
+  "nom": "Maïs (conserve)",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "tomates-concassees",
+  "nom": "Tomates concassées (conserve)",
+  "categorie": "Légumes secs & conserves",
+  "basique": false,
+  "alias": [
+   "pulpe de tomate"
+  ]
+ },
+ {
+  "id": "tomates-pelees",
+  "nom": "Tomates pelées (conserve)",
+  "categorie": "Légumes secs & conserves",
+  "basique": false,
+  "remplace": "tomates-concassees"
+ },
+ {
+  "id": "coulis-tomate",
+  "nom": "Coulis de tomate",
+  "categorie": "Légumes secs & conserves",
+  "basique": false,
+  "alias": [
+   "sauce tomate",
+   "passata"
+  ]
+ },
+ {
+  "id": "concentre-tomate",
+  "nom": "Concentré de tomate",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "tomates-sechees",
+  "nom": "Tomates séchées",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "poivrons-grilles",
+  "nom": "Poivrons grillés (bocal)",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "artichauts-coeurs",
+  "nom": "Cœurs d'artichaut",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "coeurs-palmier",
+  "nom": "Cœurs de palmier",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "champignons-boite",
+  "nom": "Champignons en conserve",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "petits-pois-carottes",
+  "nom": "Petits pois carottes (conserve)",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "choucroute",
+  "nom": "Choucroute cuite",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "marrons",
+  "nom": "Marrons cuits",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "olives-noires",
+  "nom": "Olives noires",
+  "categorie": "Légumes secs & conserves",
+  "basique": false,
+  "alias": [
+   "olive"
+  ]
+ },
+ {
+  "id": "olives-vertes",
+  "nom": "Olives vertes",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "cornichons",
+  "nom": "Cornichons",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "capres",
+  "nom": "Câpres",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "lait-coco",
+  "nom": "Lait de coco",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "creme-coco",
+  "nom": "Crème de coco",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "puree-flocons",
+  "nom": "Purée en flocons",
+  "categorie": "Légumes secs & conserves",
+  "basique": false
+ },
+ {
+  "id": "huile-olive",
+  "nom": "Huile d'olive",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": true,
+  "alias": [
+   "huile"
+  ]
+ },
+ {
+  "id": "huile-neutre",
+  "nom": "Huile neutre (tournesol, colza)",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": true,
+  "alias": [
+   "huile de tournesol",
+   "huile de colza"
+  ]
+ },
+ {
+  "id": "huile-sesame",
+  "nom": "Huile de sésame",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "huile-noix",
+  "nom": "Huile de noix",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "vinaigre",
+  "nom": "Vinaigre de vin",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": true,
+  "alias": [
+   "vinaigre"
+  ]
+ },
+ {
+  "id": "vinaigre-balsamique",
+  "nom": "Vinaigre balsamique",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "vinaigre-cidre",
+  "nom": "Vinaigre de cidre",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "vinaigre-xeres",
+  "nom": "Vinaigre de Xérès",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "vinaigre-riz",
+  "nom": "Vinaigre de riz",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "moutarde",
+  "nom": "Moutarde",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "moutarde-ancienne",
+  "nom": "Moutarde à l'ancienne",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "mayonnaise",
+  "nom": "Mayonnaise",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "ketchup",
+  "nom": "Ketchup",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "sauce-barbecue",
+  "nom": "Sauce barbecue",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "sauce-soja",
+  "nom": "Sauce soja",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "sauce-huitre",
+  "nom": "Sauce d'huître",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "nuoc-mam",
+  "nom": "Nuoc-mâm (sauce poisson)",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "sauce-worcestershire",
+  "nom": "Sauce Worcestershire",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "tabasco",
+  "nom": "Tabasco",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "sriracha",
+  "nom": "Sriracha",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "harissa",
+  "nom": "Harissa",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "pesto",
+  "nom": "Pesto",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "pesto-rouge",
+  "nom": "Pesto rouge",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "pate-curry",
+  "nom": "Pâte de curry",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "tahini",
+  "nom": "Tahini (crème de sésame)",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false,
+  "alias": [
+   "tahin"
+  ]
+ },
+ {
+  "id": "beurre-cacahuete",
+  "nom": "Beurre de cacahuète",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "miso",
+  "nom": "Miso",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "mirin",
+  "nom": "Mirin",
+  "categorie": "Huiles, sauces & condiments",
+  "basique": false
+ },
+ {
+  "id": "bouillon-volaille",
+  "nom": "Bouillon de volaille (cube)",
+  "categorie": "Épicerie salée",
+  "basique": false,
+  "alias": [
+   "bouillon de poule"
+  ]
+ },
+ {
+  "id": "bouillon-legumes",
+  "nom": "Bouillon de légumes (cube)",
+  "categorie": "Épicerie salée",
+  "basique": false,
+  "alias": [
+   "bouillon"
+  ]
+ },
+ {
+  "id": "bouillon-boeuf",
+  "nom": "Bouillon de bœuf (cube)",
+  "categorie": "Épicerie salée",
+  "basique": false
+ },
+ {
+  "id": "fond-veau",
+  "nom": "Fond de veau",
+  "categorie": "Épicerie salée",
+  "basique": false
+ },
+ {
+  "id": "fumet-poisson",
+  "nom": "Fumet de poisson",
+  "categorie": "Épicerie salée",
+  "basique": false
+ },
+ {
+  "id": "chapelure",
+  "nom": "Chapelure",
+  "categorie": "Épicerie salée",
+  "basique": false
+ },
+ {
+  "id": "panko",
+  "nom": "Chapelure panko",
+  "categorie": "Épicerie salée",
+  "basique": false
+ },
+ {
+  "id": "croutons",
+  "nom": "Croûtons",
+  "categorie": "Épicerie salée",
+  "basique": false
+ },
+ {
+  "id": "algues-nori",
+  "nom": "Feuilles d'algue nori",
+  "categorie": "Épicerie salée",
+  "basique": false
+ },
+ {
+  "id": "chips-tortilla",
+  "nom": "Tortilla chips (nachos)",
+  "categorie": "Épicerie salée",
+  "basique": false,
+  "alias": [
+   "nachos"
+  ]
+ },
+ {
+  "id": "amandes",
+  "nom": "Amandes",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "amandes-effilees",
+  "nom": "Amandes effilées",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "amandes-poudre",
+  "nom": "Poudre d'amandes",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "noisettes",
+  "nom": "Noisettes",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "noisettes-poudre",
+  "nom": "Poudre de noisettes",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "noix",
+  "nom": "Cerneaux de noix",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "noix-pecan",
+  "nom": "Noix de pécan",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "noix-cajou",
+  "nom": "Noix de cajou",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "pistaches",
+  "nom": "Pistaches",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "cacahuetes",
+  "nom": "Cacahuètes",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "pignons",
+  "nom": "Pignons de pin",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "noix-coco",
+  "nom": "Noix de coco râpée",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "sesame",
+  "nom": "Graines de sésame",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "graines-tournesol",
+  "nom": "Graines de tournesol",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "graines-courge",
+  "nom": "Graines de courge",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "graines-chia",
+  "nom": "Graines de chia",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "graines-lin",
+  "nom": "Graines de lin",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "raisins-secs",
+  "nom": "Raisins secs",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "pruneaux",
+  "nom": "Pruneaux",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "abricots-secs",
+  "nom": "Abricots secs",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "figues-seches",
+  "nom": "Figues sèches",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "dattes",
+  "nom": "Dattes",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "cranberries",
+  "nom": "Cranberries séchées",
+  "categorie": "Fruits secs & graines",
+  "basique": false
+ },
+ {
+  "id": "farine",
+  "nom": "Farine",
+  "categorie": "Farines & pâtisserie",
+  "basique": true
+ },
+ {
+  "id": "farine-complete",
+  "nom": "Farine complète",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "farine-sarrasin",
+  "nom": "Farine de sarrasin (blé noir)",
+  "categorie": "Farines & pâtisserie",
+  "basique": false,
+  "alias": [
+   "farine de ble noir"
+  ]
+ },
+ {
+  "id": "farine-epeautre",
+  "nom": "Farine d'épeautre",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "farine-seigle",
+  "nom": "Farine de seigle",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "farine-riz",
+  "nom": "Farine de riz",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "farine-pois-chiches",
+  "nom": "Farine de pois chiches",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "farine-mais",
+  "nom": "Farine de maïs",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "maizena",
+  "nom": "Fécule de maïs (Maïzena)",
+  "categorie": "Farines & pâtisserie",
+  "basique": false,
+  "alias": [
+   "maizena"
+  ]
+ },
+ {
+  "id": "fecule-pomme-de-terre",
+  "nom": "Fécule de pomme de terre",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "levure-chimique",
+  "nom": "Levure chimique",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "levure-boulanger",
+  "nom": "Levure de boulanger",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "bicarbonate",
+  "nom": "Bicarbonate de soude",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "gelatine",
+  "nom": "Gélatine (feuilles)",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "agar-agar",
+  "nom": "Agar-agar",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "sucre-vanille",
+  "nom": "Sucre vanillé",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "vanille",
+  "nom": "Vanille (gousse ou extrait)",
+  "categorie": "Farines & pâtisserie",
+  "basique": false,
+  "alias": [
+   "vanille"
+  ]
+ },
+ {
+  "id": "eau-fleur-oranger",
+  "nom": "Eau de fleur d'oranger",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "extrait-amande-amere",
+  "nom": "Extrait d'amande amère",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "chocolat-noir",
+  "nom": "Chocolat noir",
+  "categorie": "Farines & pâtisserie",
+  "basique": false,
+  "alias": [
+   "chocolat"
+  ]
+ },
+ {
+  "id": "chocolat-lait",
+  "nom": "Chocolat au lait",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "chocolat-blanc",
+  "nom": "Chocolat blanc",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "pepites-chocolat",
+  "nom": "Pépites de chocolat",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "cacao",
+  "nom": "Cacao en poudre",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "pate-amandes",
+  "nom": "Pâte d'amandes",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "pralin",
+  "nom": "Pralin",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "sucre-perle",
+  "nom": "Sucre perlé",
+  "categorie": "Farines & pâtisserie",
+  "basique": false
+ },
+ {
+  "id": "sucre",
+  "nom": "Sucre",
+  "categorie": "Épicerie sucrée",
+  "basique": true,
+  "alias": [
+   "sucre en poudre"
+  ]
+ },
+ {
+  "id": "sucre-glace",
+  "nom": "Sucre glace",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "cassonade",
+  "nom": "Cassonade (sucre roux)",
+  "categorie": "Épicerie sucrée",
+  "basique": false,
+  "alias": [
+   "sucre roux"
+  ]
+ },
+ {
+  "id": "vergeoise",
+  "nom": "Vergeoise",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "miel",
+  "nom": "Miel",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "sirop-erable",
+  "nom": "Sirop d'érable",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "sirop-agave",
+  "nom": "Sirop d'agave",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "confiture",
+  "nom": "Confiture",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "pate-tartiner",
+  "nom": "Pâte à tartiner",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "creme-marrons",
+  "nom": "Crème de marrons",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "caramel",
+  "nom": "Sauce caramel",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "compote",
+  "nom": "Compote de pommes",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "lait-concentre",
+  "nom": "Lait concentré sucré",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "biscuits",
+  "nom": "Biscuits secs (petits-beurre, spéculoos)",
+  "categorie": "Épicerie sucrée",
+  "basique": false,
+  "alias": [
+   "speculoos",
+   "petit beurre"
+  ]
+ },
+ {
+  "id": "boudoirs",
+  "nom": "Biscuits à la cuillère (boudoirs)",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "meringues",
+  "nom": "Meringues toutes prêtes",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "muesli",
+  "nom": "Muesli",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "cereales",
+  "nom": "Céréales du petit-déjeuner",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "chocolat-poudre",
+  "nom": "Chocolat en poudre (boisson)",
+  "categorie": "Épicerie sucrée",
+  "basique": false
+ },
+ {
+  "id": "persil",
+  "nom": "Persil",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "ciboulette",
+  "nom": "Ciboulette",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "coriandre",
+  "nom": "Coriandre",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "basilic",
+  "nom": "Basilic",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "menthe",
+  "nom": "Menthe",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "thym",
+  "nom": "Thym",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "laurier",
+  "nom": "Laurier",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "romarin",
+  "nom": "Romarin",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "estragon",
+  "nom": "Estragon",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "aneth",
+  "nom": "Aneth",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "sauge",
+  "nom": "Sauge",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "cerfeuil",
+  "nom": "Cerfeuil",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "oseille",
+  "nom": "Oseille",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "marjolaine",
+  "nom": "Marjolaine",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "sarriette",
+  "nom": "Sarriette",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "citronnelle",
+  "nom": "Citronnelle",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "origan",
+  "nom": "Origan",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "herbes-provence",
+  "nom": "Herbes de Provence",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "bouquet-garni",
+  "nom": "Bouquet garni",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "fines-herbes",
+  "nom": "Fines herbes (mélange)",
+  "categorie": "Herbes aromatiques",
+  "basique": false
+ },
+ {
+  "id": "gingembre",
+  "nom": "Gingembre frais",
+  "categorie": "Herbes aromatiques",
+  "basique": false,
+  "alias": [
+   "gingembre"
+  ]
+ },
+ {
+  "id": "sel",
+  "nom": "Sel",
+  "categorie": "Épices",
+  "basique": true
+ },
+ {
+  "id": "gros-sel",
+  "nom": "Gros sel",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "fleur-de-sel",
+  "nom": "Fleur de sel",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "poivre",
+  "nom": "Poivre",
+  "categorie": "Épices",
+  "basique": true
+ },
+ {
+  "id": "baies-roses",
+  "nom": "Baies roses",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "cumin",
+  "nom": "Cumin",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "curry",
+  "nom": "Curry en poudre",
+  "categorie": "Épices",
+  "basique": false,
+  "alias": [
+   "curry"
+  ]
+ },
+ {
+  "id": "paprika",
+  "nom": "Paprika",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "paprika-fume",
+  "nom": "Paprika fumé",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "piment-espelette",
+  "nom": "Piment d'Espelette",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "piment",
+  "nom": "Piment",
+  "categorie": "Épices",
+  "basique": false,
+  "alias": [
+   "piment rouge"
+  ]
+ },
+ {
+  "id": "piment-cayenne",
+  "nom": "Piment de Cayenne",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "cannelle",
+  "nom": "Cannelle",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "muscade",
+  "nom": "Noix de muscade",
+  "categorie": "Épices",
+  "basique": false,
+  "alias": [
+   "muscade"
+  ]
+ },
+ {
+  "id": "gingembre-poudre",
+  "nom": "Gingembre en poudre",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "curcuma",
+  "nom": "Curcuma",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "ras-el-hanout",
+  "nom": "Ras el hanout",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "garam-masala",
+  "nom": "Garam masala",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "colombo",
+  "nom": "Colombo",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "tandoori",
+  "nom": "Épices tandoori",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "cinq-epices",
+  "nom": "Cinq-épices",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "quatre-epices",
+  "nom": "Quatre-épices",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "clou-girofle",
+  "nom": "Clous de girofle",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "cardamome",
+  "nom": "Cardamome",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "badiane",
+  "nom": "Badiane (anis étoilé)",
+  "categorie": "Épices",
+  "basique": false,
+  "alias": [
+   "anis etoile"
+  ]
+ },
+ {
+  "id": "safran",
+  "nom": "Safran",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "sumac",
+  "nom": "Sumac",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "genievre",
+  "nom": "Baies de genièvre",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "coriandre-graines",
+  "nom": "Coriandre en graines",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "ail-poudre",
+  "nom": "Ail en poudre",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "pavot",
+  "nom": "Graines de pavot",
+  "categorie": "Épices",
+  "basique": false
+ },
+ {
+  "id": "petits-pois",
+  "nom": "Petits pois",
+  "categorie": "Surgelés",
+  "basique": false,
+  "alias": [
+   "petit pois"
+  ]
+ },
+ {
+  "id": "epinards-surgeles",
+  "nom": "Épinards hachés surgelés",
+  "categorie": "Surgelés",
+  "basique": false,
+  "remplace": "epinards"
+ },
+ {
+  "id": "poelee-legumes",
+  "nom": "Poêlée de légumes surgelée",
+  "categorie": "Surgelés",
+  "basique": false
+ },
+ {
+  "id": "edamame",
+  "nom": "Edamame",
+  "categorie": "Surgelés",
+  "basique": false
+ },
+ {
+  "id": "frites",
+  "nom": "Frites surgelées",
+  "categorie": "Surgelés",
+  "basique": false
+ },
+ {
+  "id": "poisson-pane",
+  "nom": "Poisson pané",
+  "categorie": "Surgelés",
+  "basique": false
+ },
+ {
+  "id": "steaks-haches-surgeles",
+  "nom": "Steaks hachés surgelés",
+  "categorie": "Surgelés",
+  "basique": false,
+  "remplace": "boeuf-hache"
+ },
+ {
+  "id": "nuggets",
+  "nom": "Nuggets de poulet",
+  "categorie": "Surgelés",
+  "basique": false
+ },
+ {
+  "id": "fruits-rouges",
+  "nom": "Fruits rouges surgelés",
+  "categorie": "Surgelés",
+  "basique": false
+ },
+ {
+  "id": "glace-vanille",
+  "nom": "Glace à la vanille",
+  "categorie": "Surgelés",
+  "basique": false
+ },
+ {
+  "id": "glace-chocolat",
+  "nom": "Glace au chocolat",
+  "categorie": "Surgelés",
+  "basique": false
+ },
+ {
+  "id": "sorbet",
+  "nom": "Sorbet",
+  "categorie": "Surgelés",
+  "basique": false
+ },
+ {
+  "id": "pain",
+  "nom": "Baguette",
+  "categorie": "Boulangerie",
+  "basique": false,
+  "alias": [
+   "pain"
+  ]
+ },
+ {
+  "id": "pain-campagne",
+  "nom": "Pain de campagne",
+  "categorie": "Boulangerie",
+  "basique": false,
+  "remplace": "pain"
+ },
+ {
+  "id": "pain-complet",
+  "nom": "Pain complet",
+  "categorie": "Boulangerie",
+  "basique": false,
+  "remplace": "pain"
+ },
+ {
+  "id": "pain-mie",
+  "nom": "Pain de mie",
+  "categorie": "Boulangerie",
+  "basique": false
+ },
+ {
+  "id": "pain-burger",
+  "nom": "Pains à burger",
+  "categorie": "Boulangerie",
+  "basique": false
+ },
+ {
+  "id": "pain-hot-dog",
+  "nom": "Pains à hot-dog",
+  "categorie": "Boulangerie",
+  "basique": false
+ },
+ {
+  "id": "pain-pita",
+  "nom": "Pains pita",
+  "categorie": "Boulangerie",
+  "basique": false
+ },
+ {
+  "id": "pain-naan",
+  "nom": "Pains naan",
+  "categorie": "Boulangerie",
+  "basique": false
+ },
+ {
+  "id": "tortillas",
+  "nom": "Tortillas (galettes de blé)",
+  "categorie": "Boulangerie",
+  "basique": false,
+  "alias": [
+   "wraps"
+  ]
+ },
+ {
+  "id": "brioche",
+  "nom": "Brioche",
+  "categorie": "Boulangerie",
+  "basique": false
+ },
+ {
+  "id": "croissants",
+  "nom": "Croissants",
+  "categorie": "Boulangerie",
+  "basique": false
+ },
+ {
+  "id": "pain-epices",
+  "nom": "Pain d'épices",
+  "categorie": "Boulangerie",
+  "basique": false
+ },
+ {
+  "id": "biscottes",
+  "nom": "Biscottes",
+  "categorie": "Boulangerie",
+  "basique": false
+ },
+ {
+  "id": "galettes-sarrasin",
+  "nom": "Galettes de sarrasin",
+  "categorie": "Boulangerie",
+  "basique": false,
+  "alias": [
+   "galette bretonne"
+  ]
+ },
+ {
+  "id": "crepes",
+  "nom": "Crêpes toutes prêtes",
+  "categorie": "Boulangerie",
+  "basique": false
+ },
+ {
+  "id": "blinis",
+  "nom": "Blinis",
+  "categorie": "Boulangerie",
+  "basique": false
+ },
+ {
+  "id": "eau",
+  "nom": "Eau",
+  "categorie": "Boissons",
+  "basique": true
+ },
+ {
+  "id": "eau-gazeuse",
+  "nom": "Eau gazeuse",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "vin-blanc",
+  "nom": "Vin blanc",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "vin-rouge",
+  "nom": "Vin rouge",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "vin-rose",
+  "nom": "Vin rosé",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "porto",
+  "nom": "Porto",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "biere",
+  "nom": "Bière",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "cidre",
+  "nom": "Cidre",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "rhum",
+  "nom": "Rhum",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "calvados",
+  "nom": "Calvados",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "cognac",
+  "nom": "Cognac",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "liqueur-orange",
+  "nom": "Liqueur d'orange (Grand Marnier, Cointreau)",
+  "categorie": "Boissons",
+  "basique": false,
+  "alias": [
+   "grand marnier",
+   "cointreau"
+  ]
+ },
+ {
+  "id": "kirsch",
+  "nom": "Kirsch",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "cafe",
+  "nom": "Café",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "the",
+  "nom": "Thé",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "jus-orange",
+  "nom": "Jus d'orange",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "jus-pomme",
+  "nom": "Jus de pomme",
+  "categorie": "Boissons",
+  "basique": false
+ },
+ {
+  "id": "jus-citron",
+  "nom": "Jus de citron (bouteille)",
+  "categorie": "Boissons",
+  "basique": false
+ }
+]

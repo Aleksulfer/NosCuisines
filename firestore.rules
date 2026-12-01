@@ -1,0 +1,69 @@
+rules_version = '2';
+
+// Règles de sécurité de NosCuisines.
+// À copier-coller dans la console Firebase > Firestore Database > Règles, puis « Publier ».
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function connecte() {
+      return request.auth != null;
+    }
+
+    function estMembre(foyerId) {
+      return connecte()
+        && request.auth.uid in get(/databases/$(database)/documents/foyers/$(foyerId)).data.membres;
+    }
+
+    // ---------- Fiche personnelle : chacun ne voit et ne modifie que la sienne ----------
+    match /users/{uid} {
+      allow read, write: if connecte() && request.auth.uid == uid;
+    }
+
+    // ---------- Foyers (l'identifiant du document = le code à 6 caractères) ----------
+    match /foyers/{foyerId} {
+
+      // Personne ne peut lister les foyers : impossible de découvrir les codes des autres.
+      allow list: if false;
+
+      // Lire un foyer : seulement ses membres.
+      allow get: if connecte() && request.auth.uid in resource.data.membres;
+
+      // Créer un foyer : on en est l'unique membre au départ.
+      allow create: if connecte()
+        && foyerId.matches('^[A-Z0-9]{6}$')
+        && request.resource.data.code == foyerId
+        && request.resource.data.membres == [request.auth.uid]
+        && request.resource.data.prenoms.keys().hasOnly([request.auth.uid]);
+
+      allow update: if connecte() && (
+        // Cas 1 : un membre modifie le foyer (ustensiles, garde-manger, préférences…)
+        // sans toucher au code ni à la liste des membres.
+        (
+          request.auth.uid in resource.data.membres
+          && request.resource.data.code == resource.data.code
+          && request.resource.data.membres == resource.data.membres
+        )
+        ||
+        // Cas 2 : quelqu'un qui connaît le code s'ajoute LUI-MÊME (2 membres maximum),
+        // et ne modifie rien d'autre que son prénom et sa liste « je n'aime pas ».
+        (
+          !(request.auth.uid in resource.data.membres)
+          && resource.data.membres.size() < 2
+          && request.resource.data.membres == resource.data.membres.concat([request.auth.uid])
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['membres', 'prenoms', 'nAimePas'])
+          && request.resource.data.prenoms.diff(resource.data.prenoms).affectedKeys().hasOnly([request.auth.uid])
+          && request.resource.data.nAimePas.diff(resource.data.nAimePas).affectedKeys().hasOnly([request.auth.uid])
+        )
+      );
+
+      allow delete: if false;
+
+      // ---------- Recettes du foyer : réservées aux membres ----------
+      match /recettes/{recetteId} {
+        allow read: if estMembre(foyerId);
+        allow create: if estMembre(foyerId) && request.resource.data.auteurId == request.auth.uid;
+        allow update, delete: if estMembre(foyerId);
+      }
+    }
+  }
+}

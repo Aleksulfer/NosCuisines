@@ -166,3 +166,10 @@ export function htmlCode(code) {
     <button type="button" class="btn btn-secondaire btn-petit" data-partager="${esc(code)}">📤 Partager</button>
   </div>`;
 }
+
+// « ≈ 2,40 €/pers. » (prix estimé par personne) — vide si inconnu
+export function formaterPrix(p) {
+  const n = Number(p);
+  if (!n) return "";
+  return `≈ ${n.toFixed(2).replace(".", ",")} €/pers.`;
+}

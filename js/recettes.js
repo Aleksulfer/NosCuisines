@@ -9,7 +9,7 @@ import {
 import { db } from "./firebase.js";
 import { state, moi, prenomDe, autreMembre } from "./state.js";
 import {
-  esc, normaliser, correspond, memeNom, sansDoublons, ilYa, enDate, formaterTemps,
+  esc, normaliser, correspond, memeNom, sansDoublons, ilYa, enDate, formaterTemps, formaterPrix,
   urlValide, sauver, toast, ouvrirModal, fermerModal, htmlCode, USTENSILES_COURANTS
 } from "./utils.js";
 import { analyserRecette } from "./analyse.js";
@@ -72,6 +72,7 @@ function htmlCarte(r, { boutonCuisine = false, statut = false, avis = false } = 
   const a = analyserRecette(r, state.foyer);
   const meta = [
     formaterTemps(r.tempsMinutes) && `⏱ ${formaterTemps(r.tempsMinutes)}`,
+    formaterPrix(r.prixParPersonne) && `💶 ${formaterPrix(r.prixParPersonne)}`,
     `${(r.ingredients || []).length} ingr.`,
     r.statut === "validee" ? texteCuisinee(r) : `par ${esc(prenomDe(r.auteurId))}`
   ].filter(Boolean).join(" · ");
@@ -118,6 +119,7 @@ const dateTri = (d) => enDate(d)?.getTime() || 0;
 let racineQuoi = null;
 let filtreFaisable = false;
 let recherche = "";
+let ordreQuoi = "faisables"; // « faisables » d'abord, ou « prix » (les moins chères d'abord)
 
 export function mountQuoi(el) {
   racineQuoi = el;
@@ -131,7 +133,14 @@ export function mountQuoi(el) {
       <span class="interrupteur-piste"></span>
       <span>Faisable maintenant</span>
     </label>
+    <div class="filtres">
+      <select id="q-ordre" aria-label="Ordre de tri">
+        <option value="faisables" ${ordreQuoi === "faisables" ? "selected" : ""}>Trier : faisables d'abord</option>
+        <option value="prix" ${ordreQuoi === "prix" ? "selected" : ""}>Trier : les moins chères d'abord</option>
+      </select>
+    </div>
     <div id="q-liste" class="liste-cartes"></div>`;
+  el.querySelector("#q-ordre").addEventListener("change", (e) => { ordreQuoi = e.target.value; updateQuoi(); });
 
   el.querySelector("#q-recherche").addEventListener("input", (e) => { recherche = e.target.value; updateQuoi(); });
   el.querySelector("#q-faisable").addEventListener("change", (e) => { filtreFaisable = e.target.checked; updateQuoi(); });
@@ -159,7 +168,13 @@ export function updateQuoi() {
   if (filtreFaisable) items = items.filter(({ a }) => a.faisable);
 
   // Les faisables d'abord, puis celles qu'on n'a pas faites depuis longtemps.
-  items.sort((x, y) => (y.a.faisable - x.a.faisable) || (dateTri(x.r.cuisineeLe) - dateTri(y.r.cuisineeLe)));
+  // Ou, au choix, les moins chères d'abord (celles sans prix estimé à la fin).
+  const prix = (r) => Number(r.prixParPersonne) || Infinity;
+  if (ordreQuoi === "prix") {
+    items.sort((x, y) => (prix(x.r) - prix(y.r)) || (y.a.faisable - x.a.faisable));
+  } else {
+    items.sort((x, y) => (y.a.faisable - x.a.faisable) || (dateTri(x.r.cuisineeLe) - dateTri(y.r.cuisineeLe)));
+  }
 
   liste.innerHTML = items.length
     ? items.map(({ r }) => htmlCarte(r, { boutonCuisine: true })).join("")
@@ -267,6 +282,7 @@ export function ouvrirDetail(id) {
   const infos = [
     `Proposée par ${esc(prenomDe(r.auteurId))}`,
     formaterTemps(r.tempsMinutes) && `⏱ ${formaterTemps(r.tempsMinutes)}`,
+    formaterPrix(r.prixParPersonne) && `💶 ${formaterPrix(r.prixParPersonne)}`,
     r.statut === "validee" && texteCuisinee(r),
     r.nbFoisCuisinee > 0 && `${r.nbFoisCuisinee} fois au total`
   ].filter(Boolean).join(" · ");
@@ -389,6 +405,10 @@ export function ouvrirFormulaire(r = null) {
         <label class="champ">Temps total (minutes)
           <input name="temps" type="number" inputmode="numeric" min="0" step="5" value="${esc(r?.tempsMinutes ?? "")}">
         </label>
+        <label class="champ">Prix estimé par personne en € (facultatif)
+          <input name="prix" type="number" inputmode="decimal" min="0" step="0.1" placeholder="Ex. : 2,50"
+                 value="${esc(r?.prixParPersonne ?? "")}">
+        </label>
         <label class="champ">Photo (adresse d'une image, facultatif)
           <input name="photoUrl" type="url" inputmode="url" autocapitalize="off" placeholder="https://…" value="${esc(r?.photoUrl)}">
         </label>
@@ -482,6 +502,7 @@ export function ouvrirFormulaire(r = null) {
     const donnees = {
       titre,
       tempsMinutes: Number(form.temps.value) || null,
+      prixParPersonne: Math.round(Number(String(form.prix.value).replace(",", ".")) * 100) / 100 || null,
       photoUrl: photoUrl || "",
       ingredients: ingr,
       ustensiles: [...zoneUst.querySelectorAll("input:checked")].map((c) => c.value),

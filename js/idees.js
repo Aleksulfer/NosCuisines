@@ -10,7 +10,7 @@ import { brancherFiche } from "./fiche.js";
 import {
   htmlChoixCuisine, htmlProprietaires, proprietairesUstensile, nomCuisineActive, tousLesUstensiles, gardeMangerActif
 } from "./possession.js";
-import { esc, normaliser, formaterTemps, toast, ouvrirModal, fermerModal, sauver } from "./utils.js";
+import { esc, normaliser, formaterTemps, formaterPrix, toast, ouvrirModal, fermerModal, sauver } from "./utils.js";
 
 const CATEGORIES = ["Entrée", "Soupe", "Plat", "Accompagnement", "Dessert"];
 const EMOJI = { "Entrée": "🥗", "Soupe": "🍲", "Plat": "🍽️", "Accompagnement": "🥔", "Dessert": "🍰" };
@@ -18,7 +18,9 @@ const TEMPS = [[0, "Peu importe le temps"], [15, "15 min max"], [30, "30 min max
 const STATUTS = { proposee: "en attente d'avis", a_revoir: "changements demandés", refusee: "refusée", validee: "validée" };
 
 // Les filtres sont gardés quand on change d'onglet
-const filtres = { recherche: "", categorie: "", origine: "", tempsMax: 0, vege: false, avecUstensiles: false };
+const filtres = { recherche: "", categorie: "", origine: "", tempsMax: 0, budgetMax: 0, ordre: "pertinence", vege: false, avecUstensiles: false };
+const BUDGETS = [[0, "Tous budgets"], [1, "≤ 1 €/pers."], [2, "≤ 2 €/pers."], [3, "≤ 3 €/pers."], [5, "≤ 5 €/pers."]];
+const ORDRES = [["pertinence", "Trier : le plus adapté"], ["prix", "Trier : le moins cher"], ["temps", "Trier : le plus rapide"]];
 const ORIGINES = [["Française", "🇫🇷"], ["Asiatique", "🥢"], ["Italienne", "🇮🇹"], ["Méditerranée & Orient", "🫒"], ["Amériques", "🌮"], ["Espagnole", "🇪🇸"]];
 const drapeau = (o) => (ORIGINES.find(([n]) => n === o) || [, ""])[1];
 let nbAutres = 20;
@@ -55,6 +57,14 @@ export function mount(el) {
         <option value="">Toutes les cuisines</option>
         ${ORIGINES.map(([o, d]) => `<option value="${o}" ${filtres.origine === o ? "selected" : ""}>${d} ${o}</option>`).join("")}
       </select>
+      <select id="i-budget" aria-label="Budget maximum par personne">
+        ${BUDGETS.map(([v, l]) => `<option value="${v}" ${filtres.budgetMax === v ? "selected" : ""}>💶 ${l}</option>`).join("")}
+      </select>
+    </div>
+    <div class="filtres">
+      <select id="i-ordre" aria-label="Ordre de tri">
+        ${ORDRES.map(([v, l]) => `<option value="${v}" ${filtres.ordre === v ? "selected" : ""}>${l}</option>`).join("")}
+      </select>
     </div>
     <div class="filtres-bascules">
       <label class="interrupteur">
@@ -73,6 +83,8 @@ export function mount(el) {
   el.querySelector("#i-cat").addEventListener("change", changer((t) => { filtres.categorie = t.value; }));
   el.querySelector("#i-temps").addEventListener("change", changer((t) => { filtres.tempsMax = Number(t.value); }));
   el.querySelector("#i-origine").addEventListener("change", changer((t) => { filtres.origine = t.value; }));
+  el.querySelector("#i-budget").addEventListener("change", changer((t) => { filtres.budgetMax = Number(t.value); }));
+  el.querySelector("#i-ordre").addEventListener("change", changer((t) => { filtres.ordre = t.value; }));
   el.querySelector("#i-vege").addEventListener("change", changer((t) => { filtres.vege = t.checked; }));
   el.querySelector("#i-ust").addEventListener("change", changer((t) => { filtres.avecUstensiles = t.checked; }));
 
@@ -104,6 +116,7 @@ export function update() {
   for (const r of ref.recettes) {
     if (filtres.categorie && r.categorie !== filtres.categorie) continue;
     if (filtres.origine && r.origine !== filtres.origine) continue;
+    if (filtres.budgetMax && !(r.prixParPersonne <= filtres.budgetMax)) continue;
     if (filtres.tempsMax && r.temps > filtres.tempsMax) continue;
     if (filtres.vege && !r.vegetarien) continue;
     if (q && !normaliser(r.titre).includes(q) && !r.ingredients.some((i) => normaliser(i.nom).includes(q))) continue;
@@ -112,9 +125,13 @@ export function update() {
     items.push({ r, a });
   }
 
-  // Dans chaque section : sans ingrédient refusé d'abord, puis le moins de manquants, puis le plus rapide.
-  const tri = (x, y) => (x.a.refus.length - y.a.refus.length)
+  // Dans chaque section : selon l'ordre choisi (le moins cher, le plus rapide),
+  // sinon sans ingrédient refusé d'abord, puis le moins de manquants, puis le plus rapide.
+  const pertinence = (x, y) => (x.a.refus.length - y.a.refus.length)
     || (x.a.manquants.length - y.a.manquants.length) || (x.r.temps - y.r.temps);
+  const tri = filtres.ordre === "prix" ? (x, y) => (x.r.prixParPersonne - y.r.prixParPersonne) || pertinence(x, y)
+    : filtres.ordre === "temps" ? (x, y) => (x.r.temps - y.r.temps) || pertinence(x, y)
+    : pertinence;
   const sansUstManquant = (x) => x.a.ustensilesManquants.length === 0;
   const faisables = items.filter((x) => sansUstManquant(x) && x.a.manquants.length === 0).sort(tri);
   const presque = items.filter((x) => sansUstManquant(x) && x.a.manquants.length >= 1 && x.a.manquants.length <= 2).sort(tri);
@@ -165,7 +182,8 @@ function htmlBadges(a) {
 
 function htmlMeta(r) {
   const o = r.origine && r.origine !== "Française" ? ` · ${drapeau(r.origine)} ${esc(r.origine)}` : "";
-  return `⏱ ${formaterTemps(r.temps)} · ${esc(r.difficulte)} · 👥 ${r.personnes} pers.${o}`;
+  const prix = formaterPrix(r.prixParPersonne);
+  return `⏱ ${formaterTemps(r.temps)} · ${esc(r.difficulte)} · 👥 ${r.personnes} pers.${prix ? ` · 💶 ${prix}` : ""}${o}`;
 }
 
 function htmlCarte({ r, a }) {
@@ -247,6 +265,7 @@ function ouvrirIdee(id) {
       sauver(addDoc(collection(db, "foyers", state.foyerId, "recettes"), {
         titre: r.titre,
         tempsMinutes: r.temps,
+        prixParPersonne: r.prixParPersonne || null,
         photoUrl: "",
         ingredients: r.ingredients.map((i) => ({
           nom: i.nom, quantite: i.quantite, ingredientId: i.ingredientId, optionnel: i.optionnel
